@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台中到屏東活動・景點・美食</title>
+<meta name="description" content="台中、彰化、南投、雲林、嘉義、台南、高雄、屏東：未來14天活動、在地景點與美食推薦，一個介面看完。">
+<style>
+:root{
+  --bg:#faf8f5;--card:#ffffff;--ink:#3d3a36;--muted:#8a8578;--line:#e8e2d8;
+  --blue:#8fa6b8;--blue-deep:#5d7488;--blue-soft:#e8eef2;
+  --purple:#a79bb5;--purple-deep:#7d6f92;--purple-soft:#efebf3;
+  --green:#93a98f;--green-deep:#647a60;--green-soft:#ebf0e9;
+  --yellow:#d9c08a;--yellow-deep:#a8894a;--yellow-soft:#f7f0dc;
+  --bluegray:#93a3ad;--bluegray-deep:#64737e;--bluegray-soft:#e9edee;
+  --tealgreen:#84a89b;--tealgreen-deep:#557468;--tealgreen-soft:#e5efeb;
+  --yellowgreen:#b3b98a;--yellowgreen-deep:#7d8455;--yellowgreen-soft:#f0f1e2;
+  --pinkpurple:#c2a3b8;--pinkpurple-deep:#8f6d84;--pinkpurple-soft:#f4ebf1;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 14px 48px}
+header{background:linear-gradient(120deg,var(--blue-soft),var(--purple-soft) 55%,var(--yellow-soft));border-radius:20px;padding:22px 20px;margin-bottom:14px}
+h1{margin:0 0 6px;font-size:26px;letter-spacing:.02em}
+.sub{color:#6b665c;font-size:13.5px;line-height:1.7}
+.head-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.share-btn{background:var(--purple-deep);color:#fff;border:0;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:700;cursor:pointer}
+.share-btn:active{opacity:.85}
+.tabs{display:flex;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;margin-bottom:14px}
+.tab{flex:1;border:0;background:none;border-radius:999px;padding:11px 0;font-size:16px;font-weight:800;color:#6b665c;cursor:pointer}
+.tab.on{background:var(--purple-deep);color:#fff}
+.tab[data-tab="spots"].on{background:var(--green-deep)}
+.tab[data-tab="food"].on{background:var(--yellow-deep)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px}
+.filter-bar{display:flex;gap:8px;align-items:center}
+.filter-toggle{border:1.5px solid var(--purple);background:#fff;color:var(--purple-deep);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:800;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.filter-toggle.open{background:var(--purple-soft)}
+.filter-badge{background:var(--purple-deep);color:#fff;border-radius:999px;min-width:20px;height:20px;padding:0 6px;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.filter-badge[hidden]{display:none}
+.filter-chevron{display:inline-block;transition:transform .2s;font-size:12px}
+.filter-toggle.open .filter-chevron{transform:rotate(180deg)}
+.filter-panel{margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.filter-panel[hidden]{display:none}
+.filter-label{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.08em;margin:2px 2px 7px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.filters:last-child{margin-bottom:0}
+.chip{border:1.5px solid var(--line);background:#fff;color:#6b665c;border-radius:999px;padding:6px 14px;font-size:13.5px;cursor:pointer}
+.chip.on{color:#fff;border-color:transparent;font-weight:700}
+.chip[data-city="全部"].on,.chip[data-cat].on{background:var(--purple-deep)}
+.chip[data-city="台中"].on{background:var(--purple-deep)}
+.chip[data-city="彰化"].on{background:var(--bluegray-deep)}
+.chip[data-city="南投"].on{background:var(--tealgreen-deep)}
+.chip[data-city="雲林"].on{background:var(--yellowgreen-deep)}
+.chip[data-city="嘉義"].on{background:var(--green-deep)}
+.chip[data-city="屏東"].on{background:var(--pinkpurple-deep)}
+.chip[data-city="台南"].on{background:var(--yellow-deep)}
+.chip[data-city="高雄"].on{background:var(--blue-deep)}
+.search{flex:1;min-width:160px;border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;background:#fff;color:var(--ink)}
+.fav-toggle{display:flex;align-items:center;gap:6px;font-size:13.5px;color:#6b665c;cursor:pointer}
+.weekend-toggle{border:1.5px solid var(--purple);background:#fff;color:var(--purple-deep);border-radius:999px;padding:7px 16px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.weekend-toggle.on{background:var(--purple-deep);border-color:var(--purple-deep);color:#fff}
+.quick-toggle{border:1.5px solid;background:#fff;border-radius:999px;padding:7px 16px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+.quick-toggle.free{border-color:var(--green);color:var(--green-deep)}
+.quick-toggle.free.on{background:var(--green-deep);border-color:var(--green-deep);color:#fff}
+.quick-toggle.indoor{border-color:var(--blue);color:var(--blue-deep)}
+.quick-toggle.indoor.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.clear-btn{border:0;background:none;color:var(--muted);font-size:13px;cursor:pointer;text-decoration:underline;white-space:nowrap;padding:7px 4px}
+.cal{display:grid;grid-template-columns:repeat(15,1fr);gap:6px}
+.cal-cell{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:8px 2px 7px;text-align:center;cursor:pointer;min-height:64px}
+.cal-cell .wk{display:block;font-size:11px;color:var(--muted)}
+.cal-cell .day{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:17px;font-weight:800;color:#556355;margin:2px 0}
+.cal-cell.sat .day{color:var(--yellow-deep)}
+.cal-cell.sun .day{color:var(--purple-deep)}
+.cal-cell.today .day{background:var(--purple-deep);color:#fff}
+.cal-cell.sel{background:var(--purple-deep);border-color:var(--purple-deep)}
+.cal-cell.sel .wk{color:#e6dff0}
+.cal-cell.sel .day{background:transparent;color:#fff}
+.cal-cell .all-label{font-size:15px;font-weight:800;color:#556355;line-height:44px}
+.cal-cell.sel .all-label{color:#fff}
+.dots{display:flex;justify-content:center;gap:3px;height:6px}
+.dot{width:6px;height:6px;border-radius:50%}
+.dots.many{gap:2px}.dots.many .dot{width:4px;height:4px}
+.dot.台中{background:var(--purple)}.dot.彰化{background:var(--bluegray)}.dot.南投{background:var(--tealgreen)}.dot.雲林{background:var(--yellowgreen)}.dot.嘉義{background:var(--green)}.dot.台南{background:var(--yellow)}.dot.高雄{background:var(--blue)}.dot.屏東{background:var(--pinkpurple)}
+@media(max-width:900px){.cal{grid-template-columns:repeat(8,1fr)}}
+@media(max-width:560px){.cal{grid-template-columns:repeat(5,1fr)}.cal-cell{min-height:72px}.chip{padding:5px 11px;font-size:13px}}
+.count{color:var(--muted);font-size:13px;margin:4px 2px 12px}
+.view-row{display:flex;gap:8px;align-items:center;margin:0 2px 12px}
+.view-btn{border:1.5px solid var(--purple);background:#fff;color:var(--purple-deep);border-radius:999px;padding:7px 18px;font-size:13.5px;font-weight:700;cursor:pointer}
+.view-btn.on{background:var(--purple-deep);border-color:var(--purple-deep);color:#fff}
+.map-panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px;text-align:center}
+.map-panel svg{max-width:min(480px,94vw);height:auto;width:100%}
+.map-note{color:var(--muted);font-size:12.5px;margin-top:6px}
+.map-city{cursor:pointer}
+.map-city:focus{outline:none}
+.map-city:focus circle{stroke:var(--purple-deep);stroke-width:3}
+.map-city text{pointer-events:none;font-family:inherit}
+h2.group{font-size:18px;color:#556355;margin:22px 2px 10px;display:flex;align-items:center;gap:8px}
+.badge{background:var(--purple-soft);color:var(--purple-deep);font-size:11.5px;font-weight:700;padding:2px 10px;border-radius:999px}
+.badge.today{background:var(--purple-deep);color:#fff}
+.badge.weekend{background:var(--yellow-soft);color:var(--yellow-deep)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 14px 9px;cursor:pointer;box-shadow:0 1px 4px rgba(61,58,54,.05);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--strip,var(--purple))}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-top:2px}
+.tag-city{font-size:11.5px;font-weight:700;padding:2px 10px;border-radius:999px}
+.tag-city.台中{background:var(--purple-soft);color:var(--purple-deep)}
+.tag-city.彰化{background:var(--bluegray-soft);color:var(--bluegray-deep)}
+.tag-city.南投{background:var(--tealgreen-soft);color:var(--tealgreen-deep)}
+.tag-city.雲林{background:var(--yellowgreen-soft);color:var(--yellowgreen-deep)}
+.tag-city.嘉義{background:var(--green-soft);color:var(--green-deep)}
+.tag-city.屏東{background:var(--pinkpurple-soft);color:var(--pinkpurple-deep)}
+.tag-city.台南{background:var(--yellow-soft);color:var(--yellow-deep)}
+.tag-city.高雄{background:var(--blue-soft);color:var(--blue-deep)}
+.star{border:0;background:none;font-size:20px;line-height:1;color:#cfc8ba;cursor:pointer;padding:2px 4px}
+.star.on{color:var(--purple-deep)}
+.card h3{font-size:19px;font-weight:800;line-height:1.35;margin:5px 0 3px}
+.one-line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.desc{font-size:13.5px;color:var(--muted)}
+.meta{font-size:13px;color:#6b665c;margin-top:3px}
+.tags{margin-top:7px;display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11px;padding:2px 9px;border-radius:999px;background:var(--purple-soft);color:var(--purple-deep)}
+.src{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:11.5px;color:var(--muted)}
+.src a{color:var(--blue-deep);text-decoration:none;font-size:13px;white-space:nowrap}
+.grating{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:#6b665c;background:var(--yellow-soft);border-radius:999px;padding:2px 10px;margin-top:6px}
+.grating .gstar{color:var(--yellow-deep);font-size:14px}
+.grating .greviews{color:var(--muted);font-weight:600}
+.sort-select{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;background:#fff;color:var(--ink);cursor:pointer}
+.empty{text-align:center;color:var(--muted);padding:48px 0;font-size:15px;line-height:1.8}
+.load-more{display:block;margin:22px auto 6px;border:1.5px solid var(--purple);background:#fff;color:var(--purple-deep);border-radius:999px;padding:10px 26px;font-size:14.5px;font-weight:700;cursor:pointer}
+.load-more:hover{background:var(--purple-soft)}
+footer{color:var(--muted);font-size:12px;line-height:1.8;margin-top:28px;text-align:center}
+.backdrop{position:fixed;inset:0;background:rgba(61,58,54,.45);display:none;z-index:50}
+.backdrop.open{display:flex;align-items:center;justify-content:center}
+.sheet{background:#fff;width:min(560px,94vw);max-height:88vh;overflow:auto;border-radius:20px;padding:22px 22px 18px;position:relative}
+.sheet::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--strip,var(--purple));border-radius:20px 20px 0 0}
+@media(max-width:560px){
+  .backdrop.open{align-items:flex-end}
+  .sheet{width:100vw;max-height:90vh;border-radius:20px 20px 0 0}
+}
+.x{position:absolute;top:12px;right:14px;border:0;background:var(--purple-soft);color:var(--purple-deep);width:32px;height:32px;border-radius:50%;font-size:16px;cursor:pointer}
+.sheet h3{font-size:22px;font-weight:800;line-height:1.4;margin:8px 36px 10px 0}
+.kv{font-size:14.5px;line-height:1.9;color:#4c4841}
+.kv b{color:var(--muted);font-weight:600;display:inline-block;width:52px}
+.sheet h4{font-size:15px;color:#556355;margin:18px 0 8px}
+.lineup{display:flex;flex-wrap:wrap;gap:6px}
+.lineup span{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--purple-soft)}
+.timeline li{position:relative;padding:5px 0 5px 10px;font-size:14px;line-height:1.6}
+.timeline li::before{content:"";position:absolute;left:-20px;top:13px;width:8px;height:8px;border-radius:50%;background:var(--purple)}
+ul.points{margin:0;padding-left:20px;font-size:14px;line-height:1.8;color:#4c4841}
+.sheet-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid var(--line);flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn-fav{background:var(--purple-soft);color:var(--purple-deep)}
+.btn-src{background:var(--purple-deep);color:#fff}
+.btn-nav{background:var(--purple);color:#fff}
+.btn-share{background:#f7f0dc;color:#a8894a}
+.src-note{font-size:12px;color:var(--muted);width:100%}
+.route-open-btn{margin-left:auto;border:0;background:var(--green-deep);color:#fff;border-radius:999px;padding:9px 20px;font-size:14px;font-weight:800;cursor:pointer;white-space:nowrap}
+.route-open-btn:active{opacity:.85}
+.route-panel{background:linear-gradient(180deg,#fff,var(--green-soft));border:1.5px solid var(--green);border-radius:16px;padding:16px;margin-bottom:14px}
+.route-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.route-head h2{margin:0;font-size:19px;color:#556355}
+.route-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 6px}
+.route-controls label{font-size:13.5px;color:#6b665c;font-weight:700}
+.route-select{border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;background:#fff;color:var(--ink);cursor:pointer}
+.route-gen-btn{border:0;background:var(--green-deep);color:#fff;border-radius:999px;padding:9px 20px;font-size:14px;font-weight:800;cursor:pointer}
+.route-sub-btn{border:1.5px solid var(--purple);background:#fff;color:var(--purple-deep);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;cursor:pointer}
+.route-sub-btn:disabled{opacity:.45;cursor:default}
+.route-msg{font-size:13px;color:var(--yellow-deep);min-height:18px;margin:2px 2px 8px}
+.route-list{position:relative;margin-top:6px}
+.route-list::before{content:"";position:absolute;left:63px;top:14px;bottom:14px;width:2px;background:var(--green);opacity:.45}
+.route-stop{display:flex;gap:12px;position:relative;margin-bottom:10px}
+.route-time{flex:0 0 52px;text-align:right;font-weight:800;color:#556355;font-size:15px;padding-top:14px}
+.route-dot{flex:0 0 14px;width:14px;height:14px;border-radius:50%;background:var(--green-deep);border:3px solid #fff;box-shadow:0 0 0 2px var(--green);margin-top:16px;z-index:1}
+.route-card{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 14px 10px;box-shadow:0 1px 4px rgba(61,58,54,.05);min-width:0}
+.route-card.locked{border-color:var(--purple);background:var(--purple-soft)}
+.route-card.removed{border-style:dashed;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.route-slot-label{font-size:11.5px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--green-soft);color:var(--green-deep)}
+.route-slot-label.event{background:var(--purple-soft);color:var(--purple-deep)}
+.route-slot-label.food{background:var(--yellow-soft);color:var(--yellow-deep)}
+.route-card h3{font-size:18px;font-weight:800;line-height:1.35;margin:5px 0 3px}
+.route-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.route-act{border:1.5px solid var(--line);background:#fff;color:#6b665c;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none}
+.route-act.nav{border-color:var(--purple);color:var(--purple-deep)}
+.route-act.swap{border-color:var(--green);color:var(--green-deep)}
+.route-act.lock.on{background:var(--purple-deep);border-color:var(--purple-deep);color:#fff}
+.route-act:disabled{opacity:.45;cursor:default}
+.route-note{color:var(--muted);font-size:12.5px;margin-top:4px;line-height:1.7}
+@media(max-width:560px){.route-list::before{left:55px}.route-time{flex-basis:44px;font-size:13.5px}.route-open-btn{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-row">
+      <div>
+        <h1>台中到屏東每週活動</h1>
+        <div class="sub">台中、彰化、南投、雲林、嘉義、台南、高雄、屏東｜未來 14 天活動每天自動更新，另有在地景點與美食私藏清單，一個介面看完。<br><span id="updated">資料載入中…</span></div>
+      </div>
+      <button class="share-btn" id="shareBtn" type="button">複製連結分享</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="活動景點美食分頁">
+    <button class="tab on" data-tab="events" type="button" aria-pressed="true">活動</button>
+    <button class="tab" data-tab="spots" type="button" aria-pressed="false">景點</button>
+    <button class="tab" data-tab="food" type="button" aria-pressed="false">美食</button>
+  </nav>
+
+  <div class="panel">
+    <div class="filter-bar">
+      <input class="search" id="search" type="search" placeholder="搜尋活動、地點或歌手卡司…">
+      <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterPanel">篩選<span class="filter-badge" id="filterBadge" hidden>0</span><span class="filter-chevron" aria-hidden="true">▾</span></button>
+    </div>
+    <div class="filter-panel" id="filterPanel" hidden>
+      <div class="filter-label">城市</div>
+      <div class="filters" id="cityFilters"></div>
+      <div id="catWrap">
+        <div class="filter-label">分類</div>
+        <div class="filters" id="catFilters"></div>
+      </div>
+      <div class="filters">
+        <button class="weekend-toggle" id="weekendOnly" type="button" aria-pressed="false">週末模式（含假日）</button>
+        <button class="quick-toggle free" id="freeOnly" type="button" aria-pressed="false">只看免費</button>
+        <button class="quick-toggle indoor" id="indoorOnly" type="button" aria-pressed="false">室內／遮蔭</button>
+        <select class="sort-select" id="placeSort" aria-label="景點美食排序" style="display:none"><option value="default">預設排序</option><option value="rating">評價最高</option><option value="reviews">評論最多</option></select>
+        <label class="fav-toggle"><input type="checkbox" id="favOnly"> 只看收藏 ☆</label>
+        <button class="clear-btn" id="clearFilters" type="button">清除篩選</button>
+      </div>
+      <div id="calPanel">
+        <div class="filter-label">日期</div>
+        <div class="cal" id="cal"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="count" id="count"></div>
+  <div class="view-row">
+    <button class="view-btn on" id="viewList" type="button" aria-pressed="true">清單模式</button>
+    <button class="view-btn" id="viewMap" type="button" aria-pressed="false">地圖模式</button>
+    <button class="route-open-btn" id="routeOpen" type="button">生成一日遊</button>
+  </div>
+  <section class="map-panel" id="mapPanel" hidden>
+    <div id="mapSvg"></div>
+    <div class="map-note">台灣地形圖（輪廓：geoBoundaries 開放資料）｜圓圈數字為目前篩選下的筆數，點城市看該城市清單</div>
+  </section>
+  <section class="route-panel" id="routePanel" hidden>
+    <div class="route-head">
+      <h2>一日遊路線</h2>
+      <button class="clear-btn" id="routeClose" type="button">收起</button>
+    </div>
+    <div class="route-controls">
+      <label for="routeCity">城市</label>
+      <select class="route-select" id="routeCity"></select>
+      <label for="routeDate">日期</label>
+      <select class="route-select" id="routeDate"></select>
+      <button class="route-gen-btn" id="routeGen" type="button">生成路線</button>
+      <button class="route-sub-btn" id="routeRegen" type="button">重新生成</button>
+      <button class="route-sub-btn" id="routeShare" type="button">分享路線</button>
+    </div>
+    <div class="route-msg" id="routeMsg" role="status"></div>
+    <div class="route-list" id="routeList"></div>
+    <div class="route-note">收藏的地點會優先排入；鎖定的站重新生成不會換；「換一個」換同城同類型其他地點。營業與活動時間出發前請再確認。</div>
+  </section>
+  <main id="list"><div class="empty">活動載入中…</div></main>
+
+  <footer>活動點卡片看重點與卡司節目表；景點與美食點卡片看介紹、營業時間與導航。<br>Google 評價為 2026-12-21 查證之星等與評論則數，會隨時間變動。資料來源：文化部開放資料與人工查證整理，時間與內容以官方公告為準，營業時間出發前請再確認。</footer>
+</div>
+
+<div class="backdrop" id="backdrop">
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
+</div>
+
+<script>
+"use strict";
+var CITIES=["全部","台中","彰化","南投","雲林","嘉義","台南","高雄","屏東"];
+var CATS=["全部","市集","展覽","音樂","美食","燈飾","其他"];
+var STRIP=["#8fa6b8","#a79bb5","#93a98f","#d9c08a"];
+var WK=["日","一","二","三","四","五","六"];
+// 國定假日（含補假）清單，每年依行政院人事行政總處辦公日曆表更新一次
+var HOLIDAYS=new Set(["2026-12-25","2027-01-01","2027-02-04","2027-02-05","2027-02-08","2027-02-09","2027-02-10","2027-03-01","2027-04-05","2027-04-06","2027-04-30","2027-06-09","2027-09-15","2027-09-28","2027-10-11","2027-10-25","2027-12-24","2027-12-31"]);
+var viewMode="list";
+var tab="events";
+var places=[];
+var state={city:"全部",cat:"全部",q:"",favOnly:false,date:null,weekendOnly:false,freeOnly:false,indoorOnly:false,placeSort:"default"};
+var events=[],focusIds=new Set(),todayStr="",windowEnd="";
+var favs=new Set(JSON.parse(localStorage.getItem("south-events-favs")||"[]"));
+var filterOpen=false;
+try{filterOpen=localStorage.getItem("south-events-filter-open")==="1";}catch(e){}
+function activeFilterCount(){
+  var n=0;
+  if(state.city!=="全部")n++;
+  if(state.favOnly)n++;
+  if(tab==="events"){
+    if(state.cat!=="全部")n++;
+    if(state.date)n++;
+    if(state.weekendOnly)n++;
+    if(state.freeOnly)n++;
+    if(state.indoorOnly)n++;
+  }else if(state.placeSort!=="default")n++;
+  return n;
+}
+function updateFilterBadge(){
+  var n=activeFilterCount(),b=document.getElementById("filterBadge");
+  if(!b)return;
+  b.textContent=n;b.hidden=n===0;
+  document.getElementById("filterToggle").setAttribute("aria-label","篩選"+(n?"，目前啟用 "+n+" 個":""));
+}
+function setFilterOpen(open,save){
+  filterOpen=!!open;
+  document.getElementById("filterPanel").hidden=!filterOpen;
+  var t=document.getElementById("filterToggle");
+  t.classList.toggle("open",filterOpen);
+  t.setAttribute("aria-expanded",filterOpen?"true":"false");
+  if(save!==false){try{localStorage.setItem("south-events-filter-open",filterOpen?"1":"0");}catch(e){}}
+}
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function parseDate(s){var p=s.split("-");return new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));}
+function fmtDate(d){return d.getUTCFullYear()+"-"+String(d.getUTCMonth()+1).padStart(2,"0")+"-"+String(d.getUTCDate()).padStart(2,"0");}
+function addDays(s,n){var d=parseDate(s);d.setUTCDate(d.getUTCDate()+n);return fmtDate(d);}
+function diffDays(a,b){return Math.round((parseDate(b)-parseDate(a))/86400000);}
+function md(s){var p=s.split("-");return (+p[1])+"/"+(+p[2]);}
+function wkOf(s){return WK[parseDate(s).getUTCDay()];}
+function idOf(e){return e.title+"|"+e.city+"|"+e.startDate;}
+function shareKey(e){
+  var s=e.title+"|"+e.startDate,h1=5381,h2=0;
+  for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);h1=((h1*33)^c)>>>0;h2=(c+h2*65599)>>>0;}
+  return h1.toString(36)+"-"+h2.toString(36);
+}
+function shareUrl(e){return location.origin+location.pathname+"?event="+shareKey(e);}
+function shareText(e){
+  var dateText=e.startDate===e.endDate
+    ? e.startDate.replace(/-/g,"/")+"（週"+wkOf(e.startDate)+"）"
+    : e.startDate.replace(/-/g,"/")+"（週"+wkOf(e.startDate)+"）– "+e.endDate.replace(/-/g,"/")+"（週"+wkOf(e.endDate)+"）";
+  var lines=["【"+e.title+"】",
+    "📅 "+dateText+" "+timeOf(e),
+    "📍 "+e.city+(e.venue?"・"+e.venue:""),
+    "🎟 "+feeOf(e)];
+  if(e.category==="音樂"){
+    lines.push("🎤 卡司："+((e.lineup&&e.lineup.length)?e.lineup.join("、"):"以官方公告為準"));
+    if(e.schedule&&e.schedule.length){
+      lines.push("🗓 節目表：");
+      e.schedule.forEach(function(line){lines.push("・"+line);});
+    }
+  }
+  lines.push("✨ 活動重點：");
+  highlights(e).forEach(function(p){lines.push("・"+p);});
+  return lines.join("\n");
+}
+function shareEvent(e,btn){
+  var url=shareUrl(e);
+  var text=shareText(e);
+  var full=text+"\n🔗 "+url;
+  function copied(){
+    if(!btn)return;
+    var old=btn.textContent;btn.textContent="已複製活動資訊 ✓";
+    setTimeout(function(){btn.textContent=old;},2000);
+  }
+  function copy(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(full).then(copied,function(){prompt("複製這段活動資訊分享給朋友：",full);});
+    }else{prompt("複製這段活動資訊分享給朋友：",full);}
+  }
+  if(navigator.share){
+    navigator.share({title:e.title,text:text,url:url}).catch(function(err){
+      if(err&&err.name==="AbortError")return;
+      copy();
+    });
+  }else{copy();}
+}
+function stripColor(e){
+  var s=idOf(e),h=0;
+  for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))>>>0;}
+  return STRIP[h%4];
+}
+function isLong(e){return diffDays(e.startDate,e.endDate)>=30||e.title.indexOf("常設展")>=0;}
+function feeOf(e){return e.feeText||"費用未公布";}
+function timeOf(e){return e.timeText||"時間未公布";}
+function srcLabel(e){return (e.sourceKind==="official"?"官方來源":"第三方整理")+(e.sourceName?"・"+e.sourceName:"");}
+
+function score(e){
+  var s=0,t=e.title,d=e.description||"";
+  if(e.curated||e.sourceType==="curated"||e.sourceName!=="文化部全國藝文活動資訊系統")s+=30;
+  if(e.lineup&&e.lineup.length)s+=10;
+  var kw=[["跨年",20],["演唱會",20],["音樂節",20],["管樂節",20],["燈會",18],["燈節",16],["生活節",16],["嘉年華",16],["好Young",14],["森之市",14],["晚會",12],["煙火",12],["國際",10],["黃金週",10],["聖誕",8],["耶誕",8],["無人機",8],["市集",6]];
+  var ksum=0;
+  kw.forEach(function(pair){
+    if(t.indexOf(pair[0])>=0)ksum+=pair[1];
+    else if(d.indexOf(pair[0])>=0)ksum+=pair[1]*0.3;
+  });
+  s+=Math.min(ksum,44);
+  s+={"音樂":14,"市集":8,"燈飾":8,"美食":6,"展覽":2,"其他":2}[e.category]||0;
+  if(/免費|不售票/.test(e.feeText||""))s+=10;
+  if((e.tags||[]).indexOf("傍晚")>=0)s+=6;
+  if((e.tags||[]).indexOf("好拍照")>=0)s+=3;
+  var dur=diffDays(e.startDate,e.endDate);
+  if(dur<=1)s+=12;else if(dur<=3)s+=10;else if(dur<=7)s+=7;else if(dur<=14)s+=4;
+  if(dur>30)s-=10;if(dur>60)s-=18;
+  var m=(d+" "+t).match(/(\d+)\s*(組|攤|家|品牌|團隊)/g);
+  if(m){var mx=Math.max.apply(null,m.map(function(x){return parseInt(x,10);}));if(mx>=100)s+=16;else if(mx>=30)s+=10;else if(mx>=10)s+=6;}
+  if(/百場|百攤|百組/.test(d))s+=12;
+  if(e.sourceKind==="official")s+=3;
+  if(isLong(e))s-=40;
+  if(e.isPier2||/駁二/.test(e.venue||""))s-=25;
+  return s;
+}
+function startKey(e){return e.startDate<todayStr?todayStr:e.startDate;}
+
+function coversWeekend(e){
+  var from=e.startDate<todayStr?todayStr:e.startDate;
+  var to=windowEnd&&e.endDate>windowEnd?windowEnd:e.endDate;
+  for(var s=from;s<=to;s=addDays(s,1)){
+    var w=parseDate(s).getUTCDay();
+    if(w===0||w===6||HOLIDAYS.has(s))return true;
+  }
+  return false;
+}
+function isFree(e){return /免費|(?<![0-9,])0\s*元|NT\$\s*0(?![0-9])/.test(e.feeText||"");}
+function isIndoor(e){var t=e.tags||[];return t.indexOf("室內")>=0||t.indexOf("遮蔭")>=0;}
+function passes(e,ignoreDate,ignoreCity){
+  if(state.weekendOnly&&!coversWeekend(e))return false;
+  if(state.freeOnly&&!isFree(e))return false;
+  if(state.indoorOnly&&!isIndoor(e))return false;
+  if(!ignoreCity&&state.city!=="全部"&&e.city!==state.city)return false;
+  if(state.cat!=="全部"&&e.category!==state.cat)return false;
+  if(state.favOnly&&!favs.has(idOf(e)))return false;
+  if(state.q){
+    var hay=(e.title+" "+(e.venue||"")+" "+(e.lineup||[]).join(" ")+" "+(e.schedule||[]).join(" ")).toLowerCase();
+    if(hay.indexOf(state.q.toLowerCase())<0)return false;
+  }
+  if(!ignoreDate&&state.date&&!(e.startDate<=state.date&&state.date<=e.endDate))return false;
+  return true;
+}
+
+function ratingText(p){
+  if(!p||typeof p.rating!=="number"||!isFinite(p.rating))return "";
+  var t="★"+p.rating.toFixed(1);
+  if(typeof p.reviews==="number"&&isFinite(p.reviews))t+="／"+p.reviews.toLocaleString("en-US")+"則";
+  return t;
+}
+function ratingHtml(p){
+  var t=ratingText(p);if(!t)return "";
+  var parts=t.split("／");
+  return '<span class="grating" title="Google 地圖評價（2026-12-21 查證）"><span class="gstar">★</span>'+esc(parts[0].slice(1))+(parts[1]?'<span class="greviews">／'+esc(parts[1])+"</span>":"")+"</span>";
+}
+function cardHtml(e){
+  var id=idOf(e),fav=favs.has(id);
+  var meta=(e.startDate!==e.endDate?md(e.startDate)+"–"+md(e.endDate)+"・":"")+timeOf(e)+"・"+(e.venue||"地點未公布")+"・"+feeOf(e);
+  var tags=(e.tags||[]).map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("");
+  return '<article class="card" tabindex="0" data-id="'+esc(id)+'" style="--strip:'+stripColor(e)+'">'
+    +'<div class="card-top"><span class="tag-city '+esc(e.city)+'">'+esc(e.city)+"・"+esc(e.category)+"</span>"
+    +'<button class="star'+(fav?" on":"")+'" data-fav="'+esc(id)+'" aria-label="收藏">'+(fav?"★":"☆")+"</button></div>"
+    +"<h3>"+esc(e.title)+"</h3>"
+    +(e.description?'<div class="desc one-line" title="'+esc(e.description)+'">'+esc(e.description)+"</div>":"")
+    +'<div class="meta one-line" title="'+esc(meta)+'">'+esc(meta)+"</div>"
+    +(tags?'<div class="tags">'+tags+"</div>":"")
+    +(ratingHtml(e)?"<div>"+ratingHtml(e)+"</div>":"")
+    +'<div class="src"><span>'+esc(srcLabel(e))+'</span>'
+    +(e.sourceUrl?'<a href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener" data-src="1">查看來源 ↗</a>':"")
+    +"</div></article>";
+}
+function groupHtml(title,badge,items){
+  if(!items.length)return "";
+  return '<h2 class="group">'+esc(title)+(badge||"")+'</h2><div class="grid">'+items.map(cardHtml).join("")+"</div>";
+}
+function dateBadge(s){
+  if(s===todayStr)return '<span class="badge today">今天</span>';
+  if(s===addDays(todayStr,1))return '<span class="badge">明天</span>';
+  var w=parseDate(s).getUTCDay();
+  if(w===0||w===6)return '<span class="badge weekend">週末</span>';
+  return "";
+}
+
+function renderCal(){
+  var base=events.filter(function(e){return passes(e,true);});
+  var html='<div class="cal-cell'+(state.date?"":" sel")+'" data-date=""><span class="all-label">全部</span><div class="dots"></div></div>';
+  for(var i=0;i<14;i++){
+    var s=addDays(todayStr,i),d=parseDate(s),w=d.getUTCDay();
+    var cities=[];
+    base.forEach(function(e){if(e.startDate<=s&&s<=e.endDate&&cities.indexOf(e.city)<0)cities.push(e.city);});
+    cities.sort(function(a,b){return CITIES.indexOf(a)-CITIES.indexOf(b);});
+    var wkLabel=(d.getUTCDate()===1&&i>0)?(d.getUTCMonth()+1)+"月・"+WK[w]:WK[w];
+    html+='<div class="cal-cell'+(w===6?" sat":"")+(w===0?" sun":"")+(s===todayStr?" today":"")+(state.date===s?" sel":"")+'" data-date="'+s+'">'
+      +'<span class="wk">週'+wkLabel+'</span><span class="day">'+d.getUTCDate()+"</span>"
+      +'<div class="dots'+(cities.length>4?" many":"")+'">'+cities.map(function(c){return '<span class="dot '+c+'"></span>';}).join("")+"</div></div>";
+  }
+  document.getElementById("cal").innerHTML=html;
+}
+
+// 台灣本島與澎湖輪廓：geoBoundaries (gbOpen) TWN ADM0 開放資料簡化後內嵌，離線可顯示
+var TW_MAIN="M388.6 61.9 L379.4 47.0 L369.3 46.1 L364.2 47.8 L348.9 62.0 L355.4 70.4 L353.1 75.2 L349.9 69.6 L320.0 76.9 L292.8 88.9 L281.0 104.6 L279.0 111.2 L273.0 115.8 L270.1 129.9 L258.2 147.7 L258.1 153.1 L248.1 154.9 L238.2 164.9 L235.2 174.3 L208.8 215.1 L204.7 230.1 L194.2 241.3 L191.9 252.3 L181.7 260.6 L175.8 275.6 L144.3 327.0 L143.1 350.7 L148.3 358.1 L145.5 360.9 L146.9 384.5 L136.2 403.4 L138.9 408.0 L133.1 414.6 L139.5 424.2 L136.6 428.2 L133.1 428.1 L132.7 433.6 L135.4 434.8 L140.3 431.1 L141.1 438.9 L151.1 450.9 L151.0 461.1 L155.5 469.3 L153.8 474.7 L164.4 495.8 L160.9 501.0 L175.8 520.0 L175.1 524.2 L164.1 509.4 L162.1 509.8 L166.3 518.5 L181.1 532.8 L189.2 532.6 L211.3 552.1 L223.0 566.3 L232.1 588.3 L233.6 596.4 L230.3 614.0 L236.3 622.7 L233.9 628.1 L237.9 632.2 L241.1 632.4 L243.5 625.4 L257.7 635.3 L255.9 623.8 L263.3 614.6 L264.6 557.9 L268.3 552.3 L270.7 537.5 L274.5 533.6 L276.5 524.2 L284.5 515.5 L287.3 505.5 L301.6 494.1 L314.6 478.8 L314.5 470.5 L325.1 462.1 L339.0 431.9 L345.7 426.4 L349.8 416.0 L349.9 412.3 L347.7 411.3 L349.1 403.6 L357.6 387.8 L357.8 379.9 L361.7 375.6 L364.7 363.4 L370.4 322.7 L377.5 298.2 L378.6 280.8 L385.4 269.2 L382.0 256.0 L387.9 245.9 L389.9 236.6 L408.2 217.9 L407.6 203.7 L411.7 192.5 L418.4 186.2 L416.5 181.4 L421.3 175.8 L419.6 169.2 L422.5 165.6 L416.0 161.7 L415.3 146.8 L411.7 141.9 L415.9 120.4 L428.4 106.8 L443.7 95.7 L440.0 92.0 L430.8 92.8 L427.0 75.8 L404.1 72.6 L394.1 66.9 L392.5 62.1 L389.5 64.0 Z";
+var TW_PENGHU="M32.6 405.3 L33.3 402.7 L31.2 400.3 L27.8 403.9 L29.5 406.2 Z M42.4 376.9 L43.1 375.0 L42.1 373.2 L40.3 375.3 L41.1 377.8 Z M45.5 349.8 L43.8 348.4 L42.5 349.5 L43.7 351.5 Z M128.7 355.0 L133.6 347.4 L131.6 346.7 L125.9 354.7 L128.4 365.0 Z M60.9 333.0 L51.4 340.2 L51.2 345.2 L49.5 346.9 L51.1 349.1 L53.2 346.9 L55.0 347.1 L54.9 349.7 L59.7 350.0 L63.9 343.3 L69.3 341.8 L71.2 343.7 L72.8 342.4 L68.5 336.9 L62.9 335.2 Z M46.0 329.9 L47.8 327.9 L47.0 327.1 L45.9 326.4 L43.9 327.8 L42.0 337.3 L36.2 340.8 L39.9 342.1 L44.7 338.2 Z M59.5 329.5 L60.4 324.8 L57.2 321.6 L54.8 321.4 L52.7 325.1 L57.8 329.9 Z";
+var TW_SPINE="M366.6 89.2 L339.7 141.1 L314.3 193.0 L298.5 244.9 L282.6 296.8 L271.5 348.6 L260.4 400.5 L250.9 452.4 L235.1 504.3 L228.7 556.2 L250.9 608.1";
+// 經緯度投影（等距圓柱，經度乘 cos23.6° 修正）至 viewBox 480x680
+function projMap(lat,lng){return [(lng-119.3)*158.5+10,(25.45-lat)*172.97+20];}
+// [緯度,經度,氣泡偏移x,偏移y]：小點為真實位置，氣泡偏移避免重疊，以虛線連接
+var MAP_POS={"台中":[24.14,120.68,-46,-26],"彰化":[24.07,120.54,-56,8],"南投":[23.91,120.69,52,-14],"雲林":[23.71,120.43,-58,2],"嘉義":[23.48,120.45,-58,16],"台南":[22.99,120.21,-60,4],"高雄":[22.62,120.31,-62,18],"屏東":[22.55,120.55,56,26]};
+var MAP_COLOR={"台中":"#a79bb5","彰化":"#93a3ad","南投":"#84a89b","雲林":"#b3b98a","嘉義":"#93a98f","台南":"#d9c08a","高雄":"#8fa6b8","屏東":"#c2a3b8"};
+function renderMap(){
+  var counts={};
+  if(tab==="events"){
+    events.forEach(function(e){if(passes(e,false,true))counts[e.city]=(counts[e.city]||0)+1;});
+  }else{
+    places.forEach(function(p){if(passesPlace(p,true))counts[p.city]=(counts[p.city]||0)+1;});
+  }
+  var max=Math.max.apply(null,Object.values(counts).concat([1]));
+  var markers=Object.keys(MAP_POS).map(function(c){
+    var p=MAP_POS[c],t=projMap(p[0],p[1]),x=t[0]+p[2],y=t[1]+p[3];
+    var n=counts[c]||0,r=15+Math.round(6*Math.sqrt(n/max));
+    return '<g class="map-city" data-map-city="'+c+'" role="button" tabindex="0" aria-label="'+c+' '+n+'筆">'
+      +'<line x1="'+t[0].toFixed(1)+'" y1="'+t[1].toFixed(1)+'" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+MAP_COLOR[c]+'" stroke-width="1.6" stroke-dasharray="3 3" opacity=".85"/>'
+      +'<circle cx="'+t[0].toFixed(1)+'" cy="'+t[1].toFixed(1)+'" r="3.6" fill="#fff" stroke="'+MAP_COLOR[c]+'" stroke-width="2.2"/>'
+      +'<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r+'" fill="'+MAP_COLOR[c]+'" fill-opacity="'+(n?".95":".35")+'" stroke="#fff" stroke-width="2.5" filter="url(#bubbleShadow)"/>'
+      +'<text x="'+x.toFixed(1)+'" y="'+(y+5).toFixed(1)+'" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">'+n+'</text>'
+      +'<text x="'+x.toFixed(1)+'" y="'+(y+r+16).toFixed(1)+'" text-anchor="middle" font-size="14" font-weight="700" fill="#3f4a3c" style="paint-order:stroke" stroke="rgba(255,255,255,.75)" stroke-width="3">'+c+'</text></g>';
+  }).join("");
+  document.getElementById("mapSvg").innerHTML=
+    '<svg viewBox="0 0 480 680" role="img" aria-label="台灣地形活動地圖">'
+    +'<defs>'
+    +'<linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3eef4"/><stop offset="1" stop-color="#bfd8e6"/></linearGradient>'
+    +'<linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef0cd"/><stop offset=".45" stop-color="#bccfa2"/><stop offset="1" stop-color="#7ea383"/></linearGradient>'
+    +'<filter id="soft18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>'
+    +'<filter id="soft10" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10"/></filter>'
+    +'<filter id="soft5" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>'
+    +'<filter id="landShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="3" dy="5" stdDeviation="6" flood-color="#5d7488" flood-opacity=".35"/></filter>'
+    +'<filter id="bubbleShadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#3d3a36" flood-opacity=".3"/></filter>'
+    +'<clipPath id="landClip"><path d="'+TW_MAIN+'"/></clipPath>'
+    +'</defs>'
+    +'<rect x="2" y="2" width="476" height="676" rx="18" fill="url(#seaGrad)"/>'
+    +'<g fill="none" stroke="#ffffff" stroke-width="1.4" opacity=".35"><path d="M28 120 q18 -10 36 0"/><path d="M40 560 q18 -10 36 0"/><path d="M392 610 q18 -10 36 0"/><path d="M404 150 q18 -10 36 0"/></g>'
+    +'<path d="'+TW_PENGHU+'" fill="#c9d6ae" stroke="#7d9a72" stroke-width="1"/>'
+    +'<path d="'+TW_MAIN+'" fill="url(#landGrad)" stroke="#64805f" stroke-width="1.6" stroke-linejoin="round" filter="url(#landShadow)"/>'
+    +'<g clip-path="url(#landClip)">'
+    +'<ellipse cx="185" cy="360" rx="70" ry="190" fill="#f4eec4" opacity=".55" filter="url(#soft18)"/>'
+    +'<path d="'+TW_SPINE+'" fill="none" stroke="#8aa578" stroke-width="96" stroke-linecap="round" opacity=".45" filter="url(#soft18)"/>'
+    +'<path d="'+TW_SPINE+'" fill="none" stroke="#6f8f66" stroke-width="58" stroke-linecap="round" opacity=".5" filter="url(#soft10)"/>'
+    +'<path d="'+TW_SPINE+'" fill="none" stroke="#55704f" stroke-width="28" stroke-linecap="round" opacity=".55" filter="url(#soft5)"/>'
++'<path d="M319.1 89.2 L292.1 141.1 L266.8 193.0 L250.9 244.9 L235.1 296.8 L224.0 348.6 L212.9 400.5 L203.4 452.4 L187.5 504.3 L181.2 556.2 L203.4 608.1" fill="none" stroke="#ffffff" stroke-width="1.1" opacity=".32"/>'
+    +'<path d="M334.9 89.2 L308.0 141.1 L282.6 193.0 L266.8 244.9 L250.9 296.8 L239.8 348.6 L228.7 400.5 L219.2 452.4 L203.4 504.3 L197.0 556.2 L219.2 608.1" fill="none" stroke="#5d7a58" stroke-width="1.1" opacity=".22"/>'
+    +'<path d="M349.2 89.2 L322.3 141.1 L296.9 193.0 L281.0 244.9 L265.2 296.8 L254.1 348.6 L243.0 400.5 L233.5 452.4 L217.6 504.3 L211.3 556.2 L233.5 608.1" fill="none" stroke="#ffffff" stroke-width="1.1" opacity=".32"/>'
+    +'<path d="M384.1 89.2 L357.1 141.1 L331.8 193.0 L315.9 244.9 L300.1 296.8 L289.0 348.6 L277.9 400.5 L268.4 452.4 L252.5 504.3 L246.2 556.2 L268.4 608.1" fill="none" stroke="#5d7a58" stroke-width="1.1" opacity=".22"/>'
+    +'<path d="M398.3 89.2 L371.4 141.1 L346.0 193.0 L330.2 244.9 L314.3 296.8 L303.2 348.6 L292.1 400.5 L282.6 452.4 L266.8 504.3 L260.4 556.2 L282.6 608.1" fill="none" stroke="#ffffff" stroke-width="1.1" opacity=".32"/>'
+    +'<path d="M414.2 89.2 L387.2 141.1 L361.9 193.0 L346.0 244.9 L330.2 296.8 L319.1 348.6 L308.0 400.5 L298.5 452.4 L282.6 504.3 L276.3 556.2 L298.5 608.1" fill="none" stroke="#5d7a58" stroke-width="1.1" opacity=".22"/>'
+        +'<path d="'+TW_SPINE+'" fill="none" stroke="#47603f" stroke-width="2.4" stroke-linecap="round" opacity=".5"/>'
+    +'</g>'
+    +'<path d="'+TW_MAIN+'" fill="none" stroke="#64805f" stroke-width="1.4" stroke-linejoin="round" opacity=".8"/>'
+    +'<g font-size="13" font-weight="700" fill="#5d7488"><path d="M442 58 L442 30 M436 40 L442 28 L448 40" fill="none" stroke="#5d7488" stroke-width="2" stroke-linecap="round"/><text x="442" y="76" text-anchor="middle">北</text></g>'
+    +markers+'</svg>';
+}
+function setView(mode){
+  viewMode=mode;
+  document.getElementById("mapPanel").hidden=mode!=="map";
+  document.getElementById("list").hidden=mode==="map";
+  [["viewList","list"],["viewMap","map"]].forEach(function(pair){
+    var b=document.getElementById(pair[0]),on=mode===pair[1];
+    b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");
+  });
+  if(mode==="map")renderMap();
+}
+
+function placeId(p){return "place|"+p.city+"|"+p.name;}
+function placeType(){return tab==="spots"?"景點":"美食";}
+function passesPlace(p,ignoreCity){
+  if(p.type!==placeType())return false;
+  if(!ignoreCity&&state.city!=="全部"&&p.city!==state.city)return false;
+  if(state.favOnly&&!favs.has(placeId(p)))return false;
+  if(state.q){
+    var hay=(p.name+" "+(p.category||"")+" "+(p.area||"")+" "+(p.desc||"")+" "+(p.tags||[]).join(" ")).toLowerCase();
+    if(hay.indexOf(state.q.toLowerCase())<0)return false;
+  }
+  return true;
+}
+function placeStrip(p){
+  var str=placeId(p),h=0;
+  for(var i=0;i<str.length;i++){h=(h*31+str.charCodeAt(i))>>>0;}
+  return STRIP[h%4];
+}
+function placeCardHtml(p){
+  var id=placeId(p),fav=favs.has(id);
+  var meta=(p.area||"")+"・"+(p.hours||"時間未公布")+"・"+(p.price||"未公布");
+  var tags=(p.tags||[]).map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("");
+  return '<article class="card" tabindex="0" data-place-id="'+esc(id)+'" style="--strip:'+placeStrip(p)+'">'
+    +'<div class="card-top"><span class="tag-city '+esc(p.city)+'">'+esc(p.city)+"・"+esc(p.category||p.type)+"</span>"
+    +'<button class="star'+(fav?" on":"")+'" data-fav="'+esc(id)+'" aria-label="收藏">'+(fav?"★":"☆")+"</button></div>"
+    +"<h3>"+esc(p.name)+"</h3>"
+    +(p.desc?'<div class="desc one-line" title="'+esc(p.desc)+'">'+esc(p.desc)+"</div>":"")
+    +'<div class="meta one-line" title="'+esc(meta)+'">'+esc(meta)+"</div>"
+    +(tags?'<div class="tags">'+tags+"</div>":"")
+    +(ratingHtml(p)?"<div>"+ratingHtml(p)+"</div>":"")
+    +'<div class="src"><span>'+esc(p.type)+"推薦整理"+'</span>'
+    +(p.sourceUrl?'<a href="'+esc(p.sourceUrl)+'" target="_blank" rel="noopener" data-src="1">查看來源 ↗</a>':"")
+    +"</div></article>";
+}
+var placesLimit=50,placesKey="";
+function renderPlaces(){
+  if(viewMode==="map")renderMap();
+  var key=tab+"|"+state.city+"|"+state.q+"|"+state.favOnly+"|"+state.placeSort;
+  if(key!==placesKey){placesKey=key;placesLimit=50;}
+  var filtered=places.filter(function(p){return passesPlace(p,false);});
+  // 依城市順序排列後分頁，每次渲染50筆，避免350+筆一次全渲染太慢
+  var order={};CITIES.slice(1).forEach(function(c,i){order[c]=i;});
+  filtered=filtered.slice().sort(function(a,b){
+    if(state.placeSort==="rating"||state.placeSort==="reviews"){
+      var ka=state.placeSort==="rating"?(typeof a.rating==="number"?a.rating:-1):(typeof a.reviews==="number"?a.reviews:-1);
+      var kb=state.placeSort==="rating"?(typeof b.rating==="number"?b.rating:-1):(typeof b.reviews==="number"?b.reviews:-1);
+      if(kb!==ka)return kb-ka;
+      var ra=typeof a.reviews==="number"?a.reviews:-1,rb=typeof b.reviews==="number"?b.reviews:-1;
+      if(rb!==ra)return rb-ra;
+    }
+    return (order[a.city]||99)-(order[b.city]||99);
+  });
+  var shown=filtered.slice(0,placesLimit);
+  document.getElementById("count").textContent="共 "+filtered.length+" 處"+placeType()+(state.city!=="全部"?"（"+state.city+"）":"（台中到屏東）")+"・在地私藏與多人推薦優先・點卡片看介紹與導航";
+  if(!places.length){
+    document.getElementById("list").innerHTML='<div class="empty">'+placeType()+'資料載入中…若一直沒出現請重新整理。</div>';
+    return;
+  }
+  if(!filtered.length){
+    document.getElementById("list").innerHTML='<div class="empty">這個條件下沒有'+placeType()+'，換個城市或關鍵字看看。</div>';
+    return;
+  }
+  var html="";
+  if(state.city==="全部"&&state.placeSort==="default"){
+    CITIES.slice(1).forEach(function(c){
+      var items=shown.filter(function(p){return p.city===c;});
+      var total=filtered.filter(function(p){return p.city===c;}).length;
+      if(items.length)html+='<h2 class="group">'+esc(c)+'<span class="badge">'+total+" 處</span></h2>"
+        +'<div class="grid">'+items.map(placeCardHtml).join("")+"</div>";
+    });
+  }else{
+    html='<div class="grid">'+shown.map(placeCardHtml).join("")+"</div>";
+  }
+  if(filtered.length>shown.length){
+    html+='<button class="load-more" type="button" data-load-more="1">載入更多（已顯示 '+shown.length+" / "+filtered.length+" 處）</button>";
+  }
+  document.getElementById("list").innerHTML=html;
+}
+function placeShareText(p){
+  var lines=["【"+p.name+"】"+p.city+"・"+(p.category||p.type),
+    "📍 "+(p.area||p.city),
+    "🕐 "+(p.hours||"時間未公布"),
+    "🎟 "+(p.price||"未公布")];
+  if(ratingText(p))lines.push("⭐ Google 評價 "+ratingText(p));
+  if(p.desc)lines.push("✨ "+p.desc);
+  if((p.tags||[]).length)lines.push("🏷 "+p.tags.join("、"));
+  return lines.join("\n");
+}
+function sharePlace(p,btn){
+  var url=location.origin+location.pathname+"?tab="+(p.type==="景點"?"spots":"food");
+  var text=placeShareText(p),full=text+"\n🔗 "+url;
+  function copied(){if(!btn)return;var old=btn.textContent;btn.textContent="已複製資訊 ✓";setTimeout(function(){btn.textContent=old;},2000);}
+  function copy(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(full).then(copied,function(){prompt("複製這段資訊分享給朋友：",full);});
+    }else{prompt("複製這段資訊分享給朋友：",full);}
+  }
+  if(navigator.share){
+    navigator.share({title:p.name,text:text,url:url}).catch(function(err){
+      if(err&&err.name==="AbortError")return;copy();
+    });
+  }else{copy();}
+}
+function openPlaceDetail(p){
+  var id=placeId(p),fav=favs.has(id);
+  var navUrl="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.city+" "+p.name);
+  var html='<button class="x" id="closeBtn" aria-label="關閉">✕</button>'
+    +'<span class="tag-city '+esc(p.city)+'">'+esc(p.city)+"・"+esc(p.category||p.type)+'</span> <span class="badge">'+esc(p.type)+"</span>"
+    +"<h3>"+esc(p.name)+"</h3>"
+    +'<div class="kv"><b>地點</b>'+esc(p.area||p.city)+"<br><b>時間</b>"+esc(p.hours||"未公布")+"<br><b>費用</b>"+esc(p.price||"未公布")+(ratingText(p)?"<br><b>評價</b>Google 地圖 "+esc(ratingText(p))+"（2026-12-21 查證）":"")+"</div>";
+  if((p.tags||[]).length)html+='<div class="tags">'+p.tags.map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("")+"</div>";
+  if(p.desc)html+="<h4>介紹</h4><ul class=\"points\"><li>"+esc(p.desc)+"</li></ul>";
+  html+='<div class="sheet-foot"><span class="src-note">'+esc(p.type)+"推薦整理・營業時間出發前請再確認"+'</span>'
+    +'<a class="btn btn-nav" href="'+esc(navUrl)+'" target="_blank" rel="noopener">導航到這裡 ↗</a>'
+    +'<button class="btn btn-fav" data-fav="'+esc(id)+'">'+(fav?"★ 已收藏":"☆ 收藏")+"</button>"
+    +'<button class="btn btn-share" data-share-place="'+esc(id)+'">分享這處</button>'
+    +(p.sourceUrl?'<a class="btn btn-src" href="'+esc(p.sourceUrl)+'" target="_blank" rel="noopener">查看來源 ↗</a>':"")
+    +"</div>";
+  var sheet=document.getElementById("sheet");
+  sheet.style.setProperty("--strip",placeStrip(p));
+  sheet.innerHTML=html;
+  document.getElementById("backdrop").classList.add("open");
+  document.getElementById("closeBtn").addEventListener("click",closeDetail);
+}
+function setTab(t){
+  tab=t;
+  document.querySelectorAll(".tab").forEach(function(b){
+    var on=b.getAttribute("data-tab")===t;
+    b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");
+  });
+  var isEvents=t==="events";
+  document.getElementById("catWrap").style.display=isEvents?"":"none";
+  document.getElementById("calPanel").style.display=isEvents?"":"none";
+  ["weekendOnly","freeOnly","indoorOnly"].forEach(function(id){
+    document.getElementById(id).style.display=isEvents?"":"none";
+  });
+  document.getElementById("placeSort").style.display=isEvents?"none":"";
+  document.getElementById("search").placeholder=isEvents?"搜尋活動、地點或歌手卡司…":(t==="spots"?"搜尋景點、地區或標籤…":"搜尋美食、店名或類型…");
+  render();
+}
+
+// ===== 一日遊路線 =====
+var ROUTE_SLOTS=[
+{key:"breakfast",time:"08:00",mins:480,label:"早餐",kind:"breakfast"},
+{key:"morning",time:"09:30",mins:570,label:"上午景點",kind:"spot"},
+{key:"lunch",time:"12:00",mins:720,label:"午餐美食",kind:"lunch"},
+{key:"afternoon",time:"14:00",mins:840,label:"下午景點",kind:"spot"},
+{key:"dessert",time:"16:00",mins:960,label:"咖啡甜點",kind:"dessert"},
+{key:"evening",time:"18:30",mins:1110,label:"晚餐或傍晚活動",kind:"evening"}
+];
+var routeState=null;
+var routeInited=false;
+
+function nearestSaturday(){
+var w=parseDate(todayStr).getUTCDay();
+return addDays(todayStr,(6-w+7)%7);
+}
+function closedWeekdays(hours){
+var closed=new Set(),h=hours||"";
+var re=/週([一二三四五六日](?:[、，,至\-－~～]週?[一二三四五六日])*)[^，。；;（）()]{0,8}?(公休|休館|休息|定休|店休|休)(?![息假日])/g,m;
+while((m=re.exec(h))!==null){
+var expr=m[1].replace(/週/g,""),range=expr.match(/^([一二三四五六日])[至\-－~～]([一二三四五六日])$/);
+if(range){
+var a=WK.indexOf(range[1]),b=WK.indexOf(range[2]);
+for(var i=a;;i=(i+1)%7){closed.add(i);if(i===b)break;}
+}else{
+expr.split("").forEach(function(ch){if(WK.indexOf(ch)>=0)closed.add(WK.indexOf(ch));});
+}
+}
+return closed;
+}
+function isClosedOn(place,dateStr){
+return closedWeekdays(place.hours).has(parseDate(dateStr).getUTCDay());
+}
+function timeRanges(hours){
+var ranges=[],re=/(\d{1,2}):(\d{2})\s*[-－~～至]\s*(\d{1,2}):(\d{2})/g,m;
+while((m=re.exec(hours||""))!==null){
+var s=(+m[1])*60+(+m[2]),e=(+m[3])*60+(+m[4]);
+if(e<=s)e+=1440;
+ranges.push([s,e]);
+}
+return ranges;
+}
+function openAt(place,mins){
+var h=place.hours||"";
+if(/24\s*小時|全天|全年開放/.test(h))return true;
+var ranges=timeRanges(h);
+if(!ranges.length)return null;
+return ranges.some(function(r){return mins>=r[0]&&mins<r[1];});
+}
+function isDessertPlace(p){
+return /甜點|豆花|冰|芋圓|麻糬|湯圓|蔴薯|手搖|飲|咖啡|紅茶|吐司/.test((p.category||"")+" "+p.name);
+}
+function routeItemKey(item){
+return item.kind==="place"?placeId(item.ref):"event|"+idOf(item.ref);
+}
+function routeItemName(item){
+return item.kind==="place"?item.ref.name:item.ref.title;
+}
+function routeItemCity(item){return item.ref.city;}
+function eveningEventScore(e,dateStr){
+var t=e.timeText||"",tags=e.tags||[];
+var explicit=/晚上|晚間|夜間|17:|18:|19:|20:|21:/.test(t)||/夜遊|夜市|跨年|煙火|燈/.test(e.title);
+var qualified=tags.indexOf("傍晚")>=0||explicit||["音樂","市集","燈飾","美食"].indexOf(e.category)>=0;
+if(!qualified||isLong(e))return null;
+var ranges=timeRanges(t);
+if(ranges.length&&Math.max.apply(null,ranges.map(function(r){return r[1];}))<=1050&&tags.indexOf("傍晚")<0&&!explicit)return null;
+var s=35+score(e)*0.6;
+if(tags.indexOf("傍晚")>=0)s+=25;
+if(explicit)s+=20;
+if(["音樂","市集","燈飾"].indexOf(e.category)>=0)s+=14;
+if(e.startDate===dateStr)s+=10;
+if(e.endDate===dateStr)s+=5;
+if(favs.has(idOf(e)))s+=60;
+return s;
+}
+function routeCandidateScore(slot,item,city,dateStr){
+if(item.kind==="event")return eveningEventScore(item.ref,dateStr);
+var p=item.ref,tags=p.tags||[],s=0;
+if(favs.has(placeId(p)))s+=60;
+if(tags.indexOf("多人推薦")>=0)s+=6;
+if(tags.indexOf("在地私藏")>=0)s+=6;
+if(tags.indexOf("好拍照")>=0)s+=3;
+var open=openAt(p,slot.mins);
+if(open===true)s+=20;else if(open===false)s-=slot.kind==="evening"?35:25;
+if(slot.kind==="breakfast"){
+if(p.category==="早餐")s+=30;
+}else if(slot.key==="morning"){
+if(tags.indexOf("室內")>=0||tags.indexOf("遮蔭")>=0)s+=4;
+}else if(slot.key==="afternoon"){
+if(tags.indexOf("室內")>=0)s+=18;
+if(tags.indexOf("遮蔭")>=0)s+=12;
+if(tags.indexOf("傍晚")>=0)s+=2;
+}else if(slot.kind==="lunch"){
+if(p.category==="餐廳")s+=8;
+if(/夜市/.test(p.category||""))s-=40;
+if(isDessertPlace(p))s-=30;
+}else if(slot.kind==="dessert"){
+if(isDessertPlace(p)||p.category==="咖啡廳")s+=30;
+if(tags.indexOf("室內")>=0)s+=6;
+}else if(slot.kind==="evening"){
+if(p.category==="餐廳")s+=10;
+if(/夜市/.test(p.category||""))s+=20;
+if(isDessertPlace(p))s-=25;
+if(tags.indexOf("傍晚")>=0)s+=8;
+}
+return s;
+}
+function routePool(slot,city,dateStr){
+var spots=places.filter(function(p){return p.city===city&&p.type==="景點";});
+var foods=places.filter(function(p){return p.city===city&&p.type==="美食";});
+var items=[];
+function addPlaces(list){list.forEach(function(p){items.push({kind:"place",ref:p});});}
+if(slot.kind==="breakfast"){
+var bf=foods.filter(function(p){return p.category==="早餐";});
+addPlaces(bf.length?bf:foods);
+}
+else if(slot.kind==="spot"){addPlaces(spots);}
+else if(slot.kind==="lunch"||slot.kind==="evening"){
+var meals=foods.filter(function(p){return!isDessertPlace(p)&&p.category!=="早餐";});
+addPlaces(slot.kind==="evening"?foods.filter(function(p){return p.category!=="早餐";}):(meals.length>=2?meals:foods));
+if(slot.kind==="evening"){
+events.filter(function(e){
+return e.city===city&&e.startDate<=dateStr&&dateStr<=e.endDate&&eveningEventScore(e,dateStr)!==null;
+}).forEach(function(e){items.push({kind:"event",ref:e});});
+}
+}else if(slot.kind==="dessert"){
+var sweets=foods.filter(function(p){return isDessertPlace(p)&&p.category!=="早餐";}).concat(spots.filter(function(p){return p.category==="咖啡廳";}));
+addPlaces(sweets.length?sweets:foods.concat(spots));
+}
+return items;
+}
+function pickRouteItem(slot,city,dateStr,usedKeys,triedKeys,randomize){
+var pool=routePool(slot,city,dateStr).filter(function(item){
+var k=routeItemKey(item);
+if(usedKeys.has(k)||(triedKeys&&triedKeys.has(k)))return false;
+if(item.kind==="place"&&isClosedOn(item.ref,dateStr))return false;
+return true;
+});
+if(!pool.length&&triedKeys&&triedKeys.size){
+return pickRouteItem(slot,city,dateStr,usedKeys,new Set(),randomize);
+}
+if(!pool.length){
+pool=routePool(slot,city,dateStr).filter(function(item){return!usedKeys.has(routeItemKey(item));});
+}
+if(!pool.length)return null;
+var scored=pool.map(function(item){
+var s=routeCandidateScore(slot,item,city,dateStr);
+return {item:item,score:(s===null?-999:s)+(randomize?Math.random()*18:0)};
+}).sort(function(a,b){return b.score-a.score;});
+return scored[0].item;
+}
+function routeUsedKeys(exceptIdx){
+var used=new Set();
+if(!routeState)return used;
+routeState.slots.forEach(function(s,i){
+if(i!==exceptIdx&&s.item&&!s.removed)used.add(routeItemKey(s.item));
+});
+return used;
+}
+function generateRoute(keepLocked){
+var city=document.getElementById("routeCity").value||"嘉義";
+var dateStr=document.getElementById("routeDate").value||nearestSaturday();
+var old=keepLocked&&routeState?routeState.slots:[];
+var slots=ROUTE_SLOTS.map(function(def,i){
+var prev=old[i];
+var keep=prev&&prev.locked&&prev.item&&!prev.removed&&routeItemCity(prev.item)===city
+&&(prev.item.kind!=="event"||(prev.item.ref.startDate<=dateStr&&dateStr<=prev.item.ref.endDate));
+return {def:def,item:keep?prev.item:null,locked:!!keep,removed:false,tried:keep?(prev.tried||[]):[]};
+});
+routeState={city:city,date:dateStr,slots:slots};
+slots.forEach(function(s,i){
+if(!s.item)s.item=pickRouteItem(s.def,city,dateStr,routeUsedKeys(i),new Set(s.tried),true);
+});
+renderRoute();
+}
+function routeMsg(text){document.getElementById("routeMsg").textContent=text||"";}
+function swapRouteSlot(idx){
+var s=routeState.slots[idx];
+if(!s||s.locked)return;
+if(s.item)s.tried.push(routeItemKey(s.item));
+var next=pickRouteItem(s.def,routeState.city,routeState.date,routeUsedKeys(idx),new Set(s.tried),false);
+if(!next||(s.item&&routeItemKey(next)===routeItemKey(s.item))){
+s.tried=s.item?[routeItemKey(s.item)]:[];
+next=pickRouteItem(s.def,routeState.city,routeState.date,routeUsedKeys(idx),new Set(s.tried),false);
+}
+if(!next||(s.item&&routeItemKey(next)===routeItemKey(s.item))){
+routeMsg("這一站同城同類型沒有其他可換的地點了。");
+return;
+}
+s.item=next;s.removed=false;
+routeMsg("");
+renderRoute();
+}
+function routeNavUrl(item){
+var q=item.kind==="place"
+? item.ref.city+" "+item.ref.name
+: item.ref.city+" "+(item.ref.venue||item.ref.title);
+return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+}
+function routeStopHtml(s,idx){
+var head='<div class="route-time">'+s.def.time+'</div><div class="route-dot"></div>';
+if(s.removed||!s.item){
+return '<div class="route-stop">'+head+'<div class="route-card removed"><span>'+esc(s.def.label)+'（已移除）</span>'
++'<button class="route-act swap" data-route-act="restore" data-idx="'+idx+'" type="button">加回這一站</button></div></div>';
+}
+var item=s.item,isEvent=item.kind==="event";
+var typeLabel=isEvent?"活動・"+item.ref.category:item.ref.type+"・"+(item.ref.category||"");
+var fav=favs.has(isEvent?idOf(item.ref):placeId(item.ref));
+var desc=isEvent?(item.ref.description||""):item.ref.desc;
+var meta=isEvent
+? (item.ref.venue||"地點未公布")+"・"+timeOf(item.ref)+"・"+feeOf(item.ref)
+: (item.ref.area||"")+"・"+(item.ref.hours||"時間未公布")+"・"+(item.ref.price||"未公布");
+var closed=!isEvent&&isClosedOn(item.ref,routeState.date);
+return '<div class="route-stop">'+head+'<div class="route-card'+(s.locked?" locked":"")+'">'
++'<span class="route-slot-label '+(isEvent?"event":(item.ref.type==="美食"?"food":""))+'">'+esc(s.def.label)+"｜"+esc(typeLabel)+(fav?"｜★收藏":"")+(closed?"｜當日可能公休":"")+"</span>"
++"<h3>"+esc(routeItemName(item))+"</h3>"
+ +(desc?'<div class="desc one-line" title="'+esc(desc)+'">'+esc(desc)+"</div>":"")
++(!isEvent&&ratingHtml(item.ref)?"<div>"+ratingHtml(item.ref)+"</div>":"")
++'<div class="meta one-line" title="'+esc(meta)+'">'+esc(meta)+"</div>"
++'<div class="route-actions">'
++'<a class="route-act nav" href="'+esc(routeNavUrl(item))+'" target="_blank" rel="noopener">導航 ↗</a>'
++'<button class="route-act swap" data-route-act="swap" data-idx="'+idx+'" type="button"'+(s.locked?" disabled":"")+">換一個</button>"
++'<button class="route-act lock'+(s.locked?" on":"")+'" data-route-act="lock" data-idx="'+idx+'" type="button" aria-pressed="'+(s.locked?"true":"false")+'">'+(s.locked?"🔒 已鎖定":"鎖定")+"</button>"
++'<button class="route-act" data-route-act="remove" data-idx="'+idx+'" type="button"'+(s.locked?" disabled":"")+">移除</button>"
++"</div></div></div>";
+}
+function renderRoute(){
+var list=document.getElementById("routeList");
+if(!routeState){list.innerHTML="";return;}
+list.innerHTML=routeState.slots.map(routeStopHtml).join("");
+}
+function routeShareText(){
+var lines=["["+routeState.city+"一日遊] "+routeState.date.replace(/-/g,"/")+"（週"+wkOf(routeState.date)+"）"];
+routeState.slots.forEach(function(s){
+if(s.removed||!s.item){lines.push(s.def.time+" "+s.def.label+"：（略過）");return;}
+var item=s.item;
+var where=item.kind==="place"?(item.ref.area||""):(item.ref.venue||"");
+lines.push(s.def.time+" "+s.def.label+"："+routeItemName(item)+(where?"（"+where+"）":""));
+if(item.kind==="place"&&item.ref.desc)lines.push("　"+item.ref.desc);
+if(item.kind==="event")lines.push("　"+timeOf(item.ref)+"・"+feeOf(item.ref));
+});
+lines.push("🔗 "+location.origin+location.pathname);
+return lines.join("\n");
+}
+function shareRoute(btn){
+if(!routeState){routeMsg("先生成一條路線再分享。");return;}
+var text=routeShareText();
+function copied(){
+var old=btn.textContent;btn.textContent="已複製路線 ✓";
+setTimeout(function(){btn.textContent=old;},2000);
+}
+function copy(){
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(text).then(copied,function(){prompt("複製這段行程分享給朋友：",text);});
+}else{prompt("複製這段行程分享給朋友：",text);}
+}
+if(navigator.share){
+navigator.share({title:routeState.city+"一日遊路線",text:text}).catch(function(err){
+if(err&&err.name==="AbortError")return;copy();
+});
+}else{copy();}
+}
+function initRouteControls(){
+if(routeInited)return;
+routeInited=true;
+var citySel=document.getElementById("routeCity"),dateSel=document.getElementById("routeDate");
+citySel.innerHTML=CITIES.slice(1).map(function(c){return '<option value="'+c+'">'+c+"</option>";}).join("");
+citySel.value=state.city!=="全部"?state.city:"嘉義";
+var opts="";
+for(var i=0;i<14;i++){
+var s=addDays(todayStr,i);
+opts+='<option value="'+s+'">'+md(s)+" 週"+wkOf(s)+(HOLIDAYS.has(s)?"・假日":"")+(s===todayStr?"・今天":"")+"</option>";
+}
+dateSel.innerHTML=opts;
+dateSel.value=nearestSaturday();
+function onChange(){
+if(places.length)generateRoute(true);
+}
+citySel.addEventListener("change",onChange);
+dateSel.addEventListener("change",onChange);
+document.getElementById("routeGen").addEventListener("click",function(){
+if(!places.length){routeMsg("景點美食資料載入中，稍等一下再按生成。");return;}
+routeMsg("");generateRoute(false);
+});
+document.getElementById("routeRegen").addEventListener("click",function(){
+if(!places.length){routeMsg("景點美食資料載入中，稍等一下再按生成。");return;}
+routeMsg("");generateRoute(true);
+});
+document.getElementById("routeShare").addEventListener("click",function(){shareRoute(this);});
+document.getElementById("routeClose").addEventListener("click",function(){
+document.getElementById("routePanel").hidden=true;
+});
+document.getElementById("routeList").addEventListener("click",function(ev){
+var btn=ev.target.closest("[data-route-act]");
+if(!btn||!routeState)return;
+var idx=+btn.getAttribute("data-idx"),act=btn.getAttribute("data-route-act"),s=routeState.slots[idx];
+if(act==="swap")swapRouteSlot(idx);
+else if(act==="lock"){s.locked=!s.locked;routeMsg(s.locked?"已鎖定這一站，重新生成不會換。":"已解除鎖定。");renderRoute();}
+else if(act==="remove"){s.removed=true;routeMsg("");renderRoute();}
+else if(act==="restore"){
+s.removed=false;
+if(!s.item)s.item=pickRouteItem(s.def,routeState.city,routeState.date,routeUsedKeys(idx),new Set(s.tried),true);
+renderRoute();
+}
+});
+}
+function openRoutePanel(){
+initRouteControls();
+var panel=document.getElementById("routePanel");
+panel.hidden=false;
+if(!routeState&&places.length)generateRoute(false);
+if(!places.length)routeMsg("景點美食資料載入中，稍等一下再按生成路線。");
+panel.scrollIntoView({behavior:"smooth",block:"start"});
+}
+// ===== 一日遊路線結束 =====
+
+function render(){
+  updateFilterBadge();
+  if(tab!=="events"){renderPlaces();return;}
+  renderCal();
+  var filtered=events.filter(function(e){return passes(e,false);});
+  if(viewMode==="map")renderMap();
+  document.getElementById("count").textContent="共 "+filtered.length+" 場活動"+(state.date?"（"+md(state.date)+" 週"+wkOf(state.date)+"）":"（未來 14 天）")+(state.weekendOnly?"・週末模式（含假日）":"")+(state.freeOnly?"・只看免費":"")+(state.indoorOnly?"・室內／遮蔭":"")+"・點卡片看活動重點";
+  if(!filtered.length){
+    document.getElementById("list").innerHTML='<div class="empty">這個條件下沒有活動，換個城市、分類或日期看看。</div>';
+    return;
+  }
+  var focus=events.filter(function(e){return focusIds.has(idOf(e))&&passes(e,false);})
+    .sort(function(a,b){return score(b)-score(a)||startKey(a).localeCompare(startKey(b));});
+  var rest=filtered.filter(function(e){return !focusIds.has(idOf(e));});
+  var html=groupHtml("本週焦點",'<span class="badge">最大型活動</span>',focus);
+  if(state.date){
+    var day=rest.filter(function(e){return !isLong(e);});
+    var longs=rest.filter(isLong);
+    html+=groupHtml(md(state.date)+" 週"+wkOf(state.date),dateBadge(state.date),day);
+    html+=groupHtml("常設展・長期活動","",longs);
+  }else{
+    var ongoing=rest.filter(function(e){return e.startDate<todayStr&&!isLong(e);})
+      .sort(function(a,b){return a.endDate.localeCompare(b.endDate);});
+    html+=groupHtml("進行中",'<span class="badge">已開始</span>',ongoing);
+    for(var i=0;i<14;i++){
+      var s=addDays(todayStr,i);
+      var items=rest.filter(function(e){return e.startDate===s&&!isLong(e);})
+        .sort(function(a,b){return score(b)-score(a);});
+      html+=groupHtml(md(s)+" 週"+wkOf(s),dateBadge(s),items);
+    }
+    var longs2=rest.filter(isLong).sort(function(a,b){return score(b)-score(a);});
+    html+=groupHtml("常設展・長期活動","",longs2);
+  }
+  document.getElementById("list").innerHTML=html||'<div class="empty">這個條件下沒有活動。</div>';
+}
+
+function highlights(e){
+  var pts=[];
+  (e.description||"").split(/[。；;\n]/).forEach(function(seg){
+    seg.split(/，|,/).forEach(function(clause){
+      clause=clause.trim();
+      if(clause.length>=5&&pts.indexOf(clause)<0)pts.push(clause);
+    });
+  });
+  pts=pts.slice(0,5);
+  var tagMean={"室內":"室內活動，不怕曬不怕雨","傍晚":"傍晚時段，適合下班後去","好拍照":"好拍照，適合打卡"};
+  (e.tags||[]).forEach(function(t){if(pts.length<5&&tagMean[t]&&pts.indexOf(tagMean[t])<0)pts.push(tagMean[t]);});
+  if(pts.length<5&&/免費|不售票/.test(e.feeText||""))pts.push("免費參加");
+  var dur=diffDays(e.startDate,e.endDate)+1;
+  if(pts.length<5&&dur>1&&dur<=31)pts.push("共 "+dur+" 天，可挑一天去");
+  if(!pts.length)pts.push(e.city+"的"+e.category+"活動，地點在"+(e.venue||"未公布"));
+  return pts.slice(0,5);
+}
+function statusBadge(e){
+  if(e.startDate<=todayStr&&todayStr<=e.endDate){
+    if(e.endDate===todayStr)return "今天最後一天";
+    return "進行中";
+  }
+  var n=diffDays(todayStr,e.startDate);
+  if(n===1)return "明天開始";
+  return n+" 天後開始";
+}
+var LINEUP_BG=["#e8eef2","#efebf3","#ebf0e9","#f7f0dc"];
+var LINEUP_FG=["#5d7488","#7d6f92","#647a60","#a8894a"];
+function openDetail(e){
+  var id=idOf(e),fav=favs.has(id);
+  var dur=diffDays(e.startDate,e.endDate)+1;
+  var dateText=e.startDate===e.endDate
+    ? e.startDate.replace(/-/g,"/")+"（週"+wkOf(e.startDate)+"）"
+    : e.startDate.replace(/-/g,"/")+"（週"+wkOf(e.startDate)+"）– "+e.endDate.replace(/-/g,"/")+"（週"+wkOf(e.endDate)+"）"+(dur<=31?"・共 "+dur+" 天":"");
+  var html='<button class="x" id="closeBtn" aria-label="關閉">✕</button>'
+    +'<span class="tag-city '+esc(e.city)+'">'+esc(e.city)+"・"+esc(e.category)+'</span> <span class="badge">'+esc(statusBadge(e))+"</span>"
+    +"<h3>"+esc(e.title)+"</h3>"
+    +'<div class="kv"><b>日期</b>'+esc(dateText)+"<br><b>時間</b>"+esc(timeOf(e))+"<br><b>地點</b>"+esc(e.venue||"未公布")+"<br><b>費用</b>"+esc(feeOf(e))+"</div>";
+  if((e.tags||[]).length)html+='<div class="tags">'+e.tags.map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("")+"</div>";
+  if(e.category==="音樂"){
+    html+="<h4>卡司</h4>";
+    if(e.lineup&&e.lineup.length){
+      html+='<div class="lineup">'+e.lineup.map(function(name,i){
+        return '<span style="background:'+LINEUP_BG[i%4]+";color:"+LINEUP_FG[i%4]+'">'+esc(name)+"</span>";
+      }).join("")+"</div>";
+    }else{
+      html+='<div class="kv">卡司以官方公告為準</div>';
+    }
+    if(e.schedule&&e.schedule.length){
+      html+="<h4>節目表</h4><ul class=\"timeline\">"+e.schedule.map(function(line){
+        var m=line.match(/^(\d{1,2}\/\d{1,2}[^0-9]*\d{0,2}:?\d{0,2}|[^，、]{0,14}?\d{1,2}:\d{2})/);
+        if(m&&m[1].trim())return "<li><b>"+esc(m[1].trim())+"</b>"+esc(line.slice(m[1].length))+"</li>";
+        return "<li>"+esc(line)+"</li>";
+      }).join("")+"</ul>";
+    }
+  }
+  var venue=(e.venue||"").trim();
+  var navUrl=(venue&&!/線上|未公布|網路直播/.test(venue))
+    ? "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent((venue.indexOf(e.city)>=0?venue:e.city+" "+venue))
+    : "";
+  html+="<h4>活動重點</h4><ul class=\"points\">"+highlights(e).map(function(p){return "<li>"+esc(p)+"</li>";}).join("")+"</ul>"
+    +'<div class="sheet-foot"><span class="src-note">'+esc(srcLabel(e))+'</span>'
+    +(navUrl?'<a class="btn btn-nav" href="'+esc(navUrl)+'" target="_blank" rel="noopener">導航到會場 ↗</a>':"")
+    +'<button class="btn btn-fav" data-fav="'+esc(id)+'">'+(fav?"★ 已收藏":"☆ 收藏")+"</button>"
+    +'<button class="btn btn-share" data-share="'+esc(id)+'">分享這場</button>'
+    +(e.sourceUrl?'<a class="btn btn-src" href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener">查看來源 ↗</a>':"")
+    +"</div>";
+  var sheet=document.getElementById("sheet");
+  sheet.style.setProperty("--strip",stripColor(e));
+  sheet.innerHTML=html;
+  document.getElementById("backdrop").classList.add("open");
+  document.getElementById("closeBtn").addEventListener("click",closeDetail);
+}
+function closeDetail(){document.getElementById("backdrop").classList.remove("open");}
+
+function toggleFav(id){
+  if(favs.has(id))favs.delete(id);else favs.add(id);
+  localStorage.setItem("south-events-favs",JSON.stringify(Array.from(favs)));
+  render();
+  var sheet=document.getElementById("sheet");
+  if(document.getElementById("backdrop").classList.contains("open")){
+    if(id.indexOf("place|")===0){
+      var pp=places.find(function(x){return placeId(x)===id;});
+      if(pp)openPlaceDetail(pp);
+    }else{
+      var e=events.find(function(x){return idOf(x)===id;});
+      if(e)openDetail(e);
+    }
+  }
+}
+
+function buildFilters(){
+  document.getElementById("cityFilters").innerHTML=CITIES.map(function(c){
+    return '<button class="chip'+(state.city===c?" on":"")+'" data-city="'+c+'">'+(c==="全部"?"全部城市":c)+"</button>";
+  }).join("");
+  document.getElementById("catFilters").innerHTML=CATS.map(function(c){
+    return '<button class="chip'+(state.cat===c?" on":"")+'" data-cat="'+c+'">'+(c==="全部"?"全部分類":c)+"</button>";
+  }).join("");
+}
+
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("[data-load-more]")){placesLimit+=50;renderPlaces();return;}
+  var favBtn=ev.target.closest("[data-fav]");
+  if(favBtn){ev.stopPropagation();toggleFav(favBtn.getAttribute("data-fav"));return;}
+  var tabBtn=ev.target.closest("[data-tab]");
+  if(tabBtn){setTab(tabBtn.getAttribute("data-tab"));return;}
+  var sharePlaceBtn=ev.target.closest("[data-share-place]");
+  if(sharePlaceBtn){
+    ev.stopPropagation();
+    var sp=places.find(function(x){return placeId(x)===sharePlaceBtn.getAttribute("data-share-place");});
+    if(sp)sharePlace(sp,sharePlaceBtn);
+    return;
+  }
+  var shareBtn=ev.target.closest("[data-share]");
+  if(shareBtn){
+    ev.stopPropagation();
+    var se=events.find(function(x){return idOf(x)===shareBtn.getAttribute("data-share");});
+    if(se)shareEvent(se,shareBtn);
+    return;
+  }
+  if(ev.target.closest("[data-src]"))return;
+  var mapCity=ev.target.closest("[data-map-city]");
+  if(mapCity){state.city=mapCity.getAttribute("data-map-city");buildFilters();setView("list");render();document.getElementById("list").scrollIntoView({behavior:"smooth"});return;}
+  var cityBtn=ev.target.closest("[data-city]");
+  if(cityBtn){state.city=cityBtn.getAttribute("data-city");buildFilters();render();return;}
+  var catBtn=ev.target.closest("[data-cat]");
+  if(catBtn){state.cat=catBtn.getAttribute("data-cat");buildFilters();render();return;}
+  var cell=ev.target.closest(".cal-cell");
+  if(cell){
+    var d=cell.getAttribute("data-date");
+    state.date=(!d||state.date===d)?null:d;
+    render();return;
+  }
+  if(ev.target.id==="backdrop"){closeDetail();return;}
+  var card=ev.target.closest(".card");
+  if(card){
+    var pid=card.getAttribute("data-place-id");
+    if(pid){
+      var pp2=places.find(function(x){return placeId(x)===pid;});
+      if(pp2)openPlaceDetail(pp2);
+      return;
+    }
+    var e=events.find(function(x){return idOf(x)===card.getAttribute("data-id");});
+    if(e)openDetail(e);
+  }
+});
+document.addEventListener("keydown",function(ev){
+  if(ev.key==="Escape")closeDetail();
+  if((ev.key==="Enter"||ev.key===" ")&&ev.target.getAttribute&&ev.target.getAttribute("data-map-city")){
+    ev.preventDefault();state.city=ev.target.getAttribute("data-map-city");buildFilters();setView("list");render();return;
+  }
+  if((ev.key==="Enter"||ev.key===" ")&&ev.target.classList&&ev.target.classList.contains("card")){
+    ev.preventDefault();
+    var kpid=ev.target.getAttribute("data-place-id");
+    if(kpid){
+      var kpp=places.find(function(x){return placeId(x)===kpid;});
+      if(kpp)openPlaceDetail(kpp);
+      return;
+    }
+    var e=events.find(function(x){return idOf(x)===ev.target.getAttribute("data-id");});
+    if(e)openDetail(e);
+  }
+});
+document.getElementById("filterToggle").addEventListener("click",function(){setFilterOpen(!filterOpen);});
+setFilterOpen(filterOpen,false);
+updateFilterBadge();
+document.getElementById("routeOpen").addEventListener("click",openRoutePanel);
+document.getElementById("viewList").addEventListener("click",function(){setView("list");});
+document.getElementById("viewMap").addEventListener("click",function(){setView("map");});
+document.getElementById("search").addEventListener("input",function(ev){state.q=ev.target.value.trim();render();});
+document.getElementById("placeSort").addEventListener("change",function(ev){state.placeSort=ev.target.value;render();});
+document.getElementById("favOnly").addEventListener("change",function(ev){state.favOnly=ev.target.checked;render();});
+document.getElementById("weekendOnly").addEventListener("click",function(){
+  state.weekendOnly=!state.weekendOnly;
+  this.classList.toggle("on",state.weekendOnly);
+  this.setAttribute("aria-pressed",state.weekendOnly?"true":"false");
+  render();
+});
+function bindToggle(id,key){
+  document.getElementById(id).addEventListener("click",function(){
+    state[key]=!state[key];
+    this.classList.toggle("on",state[key]);
+    this.setAttribute("aria-pressed",state[key]?"true":"false");
+    render();
+  });
+}
+bindToggle("freeOnly","freeOnly");
+bindToggle("indoorOnly","indoorOnly");
+document.getElementById("clearFilters").addEventListener("click",function(){
+  state={city:"全部",cat:"全部",q:"",favOnly:false,date:null,weekendOnly:false,freeOnly:false,indoorOnly:false,placeSort:"default"};
+  document.getElementById("placeSort").value="default";
+  document.getElementById("search").value="";
+  document.getElementById("favOnly").checked=false;
+  ["weekendOnly","freeOnly","indoorOnly"].forEach(function(id){
+    var b=document.getElementById(id);b.classList.remove("on");b.setAttribute("aria-pressed","false");
+  });
+  buildFilters();
+  render();
+});
+document.getElementById("shareBtn").addEventListener("click",function(){
+  var btn=this,url=location.href;
+  function done(){btn.textContent="已複製連結 ✓";setTimeout(function(){btn.textContent="複製連結分享";},2000);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done,function(){prompt("複製這個連結分享給朋友：",url);});
+  }else{prompt("複製這個連結分享給朋友：",url);}
+});
+
+todayStr=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+windowEnd=addDays(todayStr,13);
+buildFilters();
+fetch("data/places.json",{cache:"no-cache"})
+  .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(function(data){
+    places=Array.isArray(data)?data:(data.places||[]);
+    if(tab!=="events")render();
+  })
+  .catch(function(){places=[];});
+fetch("data/events.json",{cache:"no-cache"})
+  .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(function(data){
+    events=(data.events||[]).filter(function(e){return e.endDate>=todayStr&&e.startDate<=windowEnd;});
+    var top=events.slice().sort(function(a,b){return score(b)-score(a)||startKey(a).localeCompare(startKey(b));}).slice(0,5);
+    focusIds=new Set(top.map(idOf));
+    var upd=data.updatedAt?data.updatedAt.replace("T"," ").slice(0,16):"";
+    document.getElementById("updated").textContent="資料更新："+upd+"・共 "+events.length+" 場（"+md(todayStr)+"–"+md(windowEnd)+"）";
+    render();
+    var tabParam=new URLSearchParams(location.search).get("tab");
+    if(tabParam==="spots"||tabParam==="food")setTab(tabParam);
+    var sharedKey=new URLSearchParams(location.search).get("event");
+    if(sharedKey){
+      var shared=(data.events||[]).find(function(e){return shareKey(e)===sharedKey;});
+      if(shared)openDetail(shared);
+    }
+  })
+  .catch(function(){
+    document.getElementById("updated").textContent="資料載入失敗，請稍後重新整理。";
+    document.getElementById("list").innerHTML='<div class="empty">活動資料載入失敗，請稍後再試。</div>';
+  });
+</script>
+</body>
+</html>

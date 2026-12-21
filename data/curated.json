@@ -1,0 +1,1180 @@
+{
+ "events": [
+  {
+   "category": "展覽",
+   "city": "台南",
+   "description": "奇美博物館特展《埃及之王：法老》展出中。",
+   "endDate": "2027-01-10",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "jiexiangradio.com",
+   "sourceUrl": "https://jiexiangradio.com/tainan/events/tainan-events-202701/",
+   "startDate": "2026-01-29",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "9:30-17:30（特展最後入場16:30）",
+   "title": "奇美博物館《埃及之王：法老》",
+   "venue": "奇美博物館"
+  },
+  {
+   "category": "展覽",
+   "city": "高雄",
+   "description": "麥可．克雷格-馬丁特展《日常・解碼》。",
+   "endDate": "2027-03-07",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "tw.trip.com",
+   "sourceUrl": "https://tw.trip.com/events/150325-kaohsiung-exhibitions-collection/",
+   "startDate": "2026-10-03",
+   "tags": [
+    "室內"
+   ],
+   "timeText": null,
+   "title": "市立美術館特展《麥可．克雷格-馬丁：日常・解碼》",
+   "venue": "高雄市立美術館"
+  },
+  {
+   "category": "燈飾",
+   "city": "台南",
+   "description": "13米TOMICA聖誕樹在南紡購物中心展出。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "jiexiangradio.com",
+   "sourceUrl": "https://jiexiangradio.com/tainan/events/tainan-events-202701/",
+   "startDate": "2026-11-09",
+   "tags": [
+    "好拍照",
+    "室內"
+   ],
+   "timeText": null,
+   "title": "南紡購物中心 13 米 TOMICA 聖誕樹",
+   "venue": "南紡購物中心"
+  },
+  {
+   "category": "燈飾",
+   "city": "高雄",
+   "description": "26公尺「星光之冠」聖誕樹與主題燈飾。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "gliserland.com",
+   "sourceUrl": "https://www.gliserland.com/2026-%e9%ab%98%e9%9b%84-%e8%81%96%e8%aa%95%e7%af%80-%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c%e4%b8%ad%e5%a4%ae%e5%85%ac%e5%9c%92%e8%81%96%e8%aa%95%e7%94%9f%e6%b4%bb%e7%af%80%e3%80%81%e9%ab%98/",
+   "startDate": "2026-11-13",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "每日17:30-24:00",
+   "title": "2026高雄聖誕生活節",
+   "venue": "高雄中央公園"
+  },
+  {
+   "category": "展覽",
+   "city": "嘉義",
+   "description": "嘉義文學館推出的「嘉義時光旅行案內所」特展。",
+   "endDate": "2027-03-28",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "goevent.tw",
+   "sourceUrl": "https://goevent.tw/monthly/2027-01",
+   "startDate": "2026-11-17",
+   "tags": [
+    "室內"
+   ],
+   "timeText": null,
+   "title": "嘉義時光旅行案內所",
+   "venue": "嘉義文學館"
+  },
+  {
+   "category": "展覽",
+   "city": "嘉義",
+   "description": "從物產、農牧與環境變遷重新觀看嘉義風土。",
+   "endDate": "2027-03-07",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "cna.com.tw",
+   "sourceUrl": "https://www.cna.com.tw/postwrite/chi/450781",
+   "startDate": "2026-11-20",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "週二至週日9:00-17:00（週一休館）",
+   "title": "觀物視野―從物產至風景的生成",
+   "venue": "嘉義市立美術館本館棟1-3樓"
+  },
+  {
+   "category": "燈飾",
+   "city": "台南",
+   "description": "雙生聖誕樹主題，河樂廣場夜間亮燈。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "storm.mg",
+   "sourceUrl": "https://japan.storm.mg/articles/1192186",
+   "startDate": "2026-11-27",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "每日17:30-22:30",
+   "title": "2026台南聖誕燈節",
+   "venue": "河樂廣場"
+  },
+  {
+   "category": "燈飾",
+   "city": "嘉義",
+   "description": "嘉義大林民間場館推出的粉紅耶誕主題活動。",
+   "endDate": "2027-01-03",
+   "feeText": "收費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "life.tw",
+   "sourceUrl": "https://life.tw/christmas",
+   "startDate": "2026-12-01",
+   "tags": [],
+   "timeText": "09:00-17:30",
+   "title": "歐樂沃築夢城堡「粉紅耶誕」",
+   "venue": "歐樂沃築夢城堡（嘉義縣大林鎮大埔美園區九路18號）"
+  },
+  {
+   "category": "展覽",
+   "city": "高雄",
+   "description": "探索六大生態展區的自然史特展。",
+   "endDate": "2027-03-07",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "ctwant.com",
+   "sourceUrl": "https://www.ctwant.com/search/%E7%A7%91%E5%B7%A5%E9%A4%A8/",
+   "startDate": "2026-12-12",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "每日09:00-17:00",
+   "title": "動物王國大探險－比薩大學自然史博物館",
+   "venue": "國立科學工藝博物館"
+  },
+  {
+   "category": "市集",
+   "city": "台南",
+   "description": "新光三越台南西門新天地6F的聖誕跨年檔市集。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "jstmarket.tw",
+   "sourceUrl": "https://jstmarket.tw/news/monthly-markets-202701",
+   "startDate": "2026-12-12",
+   "tags": [
+    "室內"
+   ],
+   "timeText": null,
+   "title": "風尚市集",
+   "venue": "新光三越台南西門新天地6F"
+  },
+  {
+   "category": "展覽",
+   "city": "台南",
+   "description": "以吉訶德文學冒險為主題的展覽。",
+   "endDate": "2027-03-21",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "jiexiangradio.com",
+   "sourceUrl": "https://jiexiangradio.com/tainan/events/tainan-events-202701/",
+   "startDate": "2026-12-15",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "週二至週日9:00-18:00（週一休館）",
+   "title": "紙上征途：吉訶德大人的文學冒險",
+   "venue": "國立臺灣文學館"
+  },
+  {
+   "category": "音樂",
+   "city": "台南",
+   "description": "薩克斯風與彈唱街藝在東區公園輪番演出。",
+   "endDate": "2026-12-31",
+   "feeText": "不售票",
+   "isPier2": false,
+   "sourceKind": "official",
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/search-2897136.html",
+   "startDate": "2026-12-16",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "場次時間不一，含18:30-21:00場次",
+   "title": "2026.12月東區公園街藝演出",
+   "venue": "臺南市東區公園"
+  },
+  {
+   "category": "音樂",
+   "city": "嘉義",
+   "description": "11國16團隊與5位國際音樂大師帶來百場演出。",
+   "endDate": "2027-01-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "cna.com.tw",
+   "sourceUrl": "https://www.cna.com.tw/postwrite/chi/453402",
+   "startDate": "2026-12-18",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "室內與戶外音樂會場次時間不一",
+   "title": "2026嘉義市國際管樂節",
+   "venue": "嘉義市音樂廳、中正公園及文化公園",
+   "lineup": [
+    "11國16個管樂團隊",
+    "5位國際音樂大師"
+   ],
+   "schedule": [
+    "12/18–1/1 室內音樂會、戶外演出與城市巡演，百場演出"
+   ]
+  },
+  {
+   "category": "展覽",
+   "city": "高雄",
+   "description": "皮克斯世界巡迴展台灣站。",
+   "endDate": "2027-04-18",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "tw.trip.com",
+   "sourceUrl": "https://tw.trip.com/events/150325-kaohsiung-exhibitions-collection/",
+   "startDate": "2026-12-18",
+   "tags": [],
+   "timeText": null,
+   "title": "《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
+   "venue": null
+  },
+  {
+   "category": "美食",
+   "city": "台南",
+   "description": "18大品牌集結美食、甜點、遊戲與拍照樂趣。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "yam.com",
+   "sourceUrl": "https://n.yam.com/Article/20261218508258",
+   "startDate": "2026-12-18",
+   "tags": [
+    "好拍照"
+   ],
+   "timeText": null,
+   "title": "南紡「冬日聖誕遊樂園」",
+   "venue": "南紡購物中心A2館1F南紡廣場"
+  },
+  {
+   "category": "燈飾",
+   "city": "嘉義",
+   "description": "六大主題燈區打造沉浸式冬夜光影遊樂園。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "moneyweekly.com.tw",
+   "sourceUrl": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/271623",
+   "startDate": "2026-12-18",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": null,
+   "title": "夜遊嘉城・冬夜奇境",
+   "venue": "嘉義市文化公園"
+  },
+  {
+   "category": "燈飾",
+   "city": "台南",
+   "description": "10件裝置藝術點亮虎形山，周邊有崎聚美食市集。",
+   "endDate": "2027-02-14",
+   "feeText": "門票100元",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "supertaste.tvbs.com.tw",
+   "sourceUrl": "https://supertaste.tvbs.com.tw/travel/363032",
+   "startDate": "2026-12-19",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "每週四至週日18:00-22:00",
+   "title": "2027龍崎空山祭",
+   "venue": "虎形山公園"
+  },
+  {
+   "category": "其他",
+   "city": "嘉義",
+   "description": "運用植物與種子手作森林祝福卡，並可欣賞冬候鳥。",
+   "endDate": "2027-01-03",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "cna.com.tw",
+   "sourceUrl": "https://www.cna.com.tw/postwrite/chi/453025",
+   "startDate": "2026-12-25",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "12月25日至27日及1月1日至3日，每日10:00-12:00、14:00-16:00",
+   "title": "2026繽紛綠聖誕－森林祝福卡",
+   "venue": "鰲鼓濕地生態展示館"
+  },
+  {
+   "category": "音樂",
+   "city": "高雄",
+   "description": "17公尺粉紅聖誕樹旁有15組藝人免費演出。",
+   "endDate": "2026-12-27",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "gliserland.com",
+   "sourceUrl": "https://www.gliserland.com/2026-%e9%ab%98%e9%9b%84-%e8%81%96%e8%aa%95%e7%af%80-%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c%e4%b8%ad%e5%a4%ae%e5%85%ac%e5%9c%92%e8%81%96%e8%aa%95%e7%94%9f%e6%b4%bb%e7%af%80%e3%80%81%e9%ab%98/",
+   "startDate": "2026-12-25",
+   "tags": [
+    "好拍照"
+   ],
+   "timeText": null,
+   "title": "2026高流聖誕趴 KMC XMAS",
+   "venue": "高雄流行音樂中心",
+   "lineup": [
+    "麋先生MIXER",
+    "洪佩瑜",
+    "鼓鼓呂思緯",
+    "魏嘉瑩",
+    "小男孩樂團",
+    "babyMINT",
+    "等15組"
+   ],
+   "schedule": [
+    "12/25（五）16:00 Juice Boy、17:00 someshiit山姆、18:00 FunkyMo、19:00 巴大雄、20:00 麋先生",
+    "12/26（六）16:00 babyMINT、17:00 Sabrina胡恂舞、18:00 打倒三明治、19:00 小男孩樂團、20:00 洪佩瑜",
+    "12/27（日）16:00 鄒序、17:00 西屯純愛組、18:00 魏嘉瑩、19:00 hue、20:00 鼓鼓呂思緯"
+   ]
+  },
+  {
+   "category": "展覽",
+   "city": "高雄",
+   "description": "高雄市國際文化藝術協會會員聯展。",
+   "endDate": "2027-01-05",
+   "feeText": "不售票",
+   "isPier2": false,
+   "sourceKind": "official",
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/search-2882337.html",
+   "startDate": "2026-12-25",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "週二至週四、週日10:30-17:30；週五、週六10:30-20:00；週一休館",
+   "title": "山海匯藝-高雄市國際文化藝術協會會員聯展",
+   "venue": "高雄市文化中心至美軒"
+  },
+  {
+   "category": "音樂",
+   "city": "嘉義",
+   "description": "英國鋼琴家史蒂芬・賀夫與小提琴家黃俊文同台。",
+   "endDate": "2026-12-26",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "linego.me",
+   "sourceUrl": "https://www.linego.me/news/6795",
+   "startDate": "2026-12-26",
+   "tags": [
+    "室內"
+   ],
+   "timeText": null,
+   "title": "史蒂芬・賀夫和小提琴家黃俊文同台",
+   "venue": "嘉義縣表演藝術中心"
+  },
+  {
+   "category": "音樂",
+   "city": "嘉義",
+   "description": "嘉義愛樂管弦樂團演出的新年音樂會。",
+   "endDate": "2026-12-27",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "linego.me",
+   "sourceUrl": "https://www.linego.me/news/6795",
+   "startDate": "2026-12-27",
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "timeText": "晚上",
+   "title": "2027嘉義新年音樂會",
+   "venue": "嘉義縣表演藝術中心"
+  },
+  {
+   "category": "音樂",
+   "city": "嘉義",
+   "description": "9m88、白安等演出，並有90攤特色市集。",
+   "endDate": "2027-01-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "ftvnews.com.tw",
+   "sourceUrl": "https://www.ftvnews.com.tw/news/detail/2026C17W0546",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "18:00至翌日00:30",
+   "title": "2027嘉義市跨年晚會",
+   "venue": "嘉義市立體育場",
+   "lineup": [
+    "9m88",
+    "U:NUS",
+    "羅時豐",
+    "梁文音",
+    "白安",
+    "張文綺",
+    "Sabrina胡恂舞",
+    "香蕉哥哥",
+    "禾羽",
+    "Saturnday",
+    "RAY黃霆睿",
+    "Angie安吉",
+    "ACE",
+    "BK&Vigoz",
+    "金志遙",
+    "SVETA心動女孩",
+    "Milly楊婷婭"
+   ],
+   "schedule": [
+    "18:00–00:30 跨年晚會（出場順序以官方公告為準）"
+   ]
+  },
+  {
+   "category": "其他",
+   "city": "台南",
+   "description": "風車市集、臺式辦桌、營火晚會與草地野營迎新年。",
+   "endDate": "2027-01-03",
+   "feeText": "營火晚會免費參加；辦桌每人1,000元",
+   "isPier2": false,
+   "sourceKind": "official",
+   "sourceName": "臺南市政府",
+   "sourceUrl": "https://medicaltour-tainan.tncghb.gov.tw/news/page/zh/10493",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "12月31日19:00、1月1日18:00辦桌；營火晚會於晚間舉行",
+   "title": "2027相聚好Young｜跨年迎新生活節",
+   "venue": "臺南柳營德元埤荷蘭村"
+  },
+  {
+   "category": "音樂",
+   "city": "高雄",
+   "description": "FLOW、TRASH、宇宙人等11組藝人接力演出。",
+   "endDate": "2027-01-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "applealmond.com",
+   "sourceUrl": "https://applealmond.com/posts/336233",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "19:00開始",
+   "title": "2027雄嗨趴－高雄跨年晚會",
+   "venue": "高雄夢時代前時代大道",
+   "lineup": [
+    "FLOW（日本）",
+    "TRASH",
+    "宇宙人",
+    "彭佳慧",
+    "孫淑媚",
+    "許富凱",
+    "Bii畢書盡",
+    "Janice閻奕格",
+    "Ozone",
+    "HUR+",
+    "台鋼雄鷹Wing Stars"
+   ],
+   "schedule": [
+    "19:00起演出，00:00倒數後亞灣跨年花火",
+    "主持：木木林葦妮、黃偉晉",
+    "FLOW與TRASH跨國限定合作"
+   ]
+  },
+  {
+   "category": "市集",
+   "city": "高雄",
+   "description": "80家青創攤車與130攤傳統市集陪民眾跨年。",
+   "endDate": "2027-01-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "taiwannews.com.tw",
+   "sourceUrl": "https://www.taiwannews.com.tw/zh/news/6481358",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "16:00至翌日01:00",
+   "title": "今晚不關燈・高雄跨年青創市集",
+   "venue": "時代大道周邊"
+  },
+  {
+   "category": "音樂",
+   "city": "台南",
+   "description": "14組海內外陣容演出，玖壹壹壓軸跨年。",
+   "endDate": "2027-01-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "smiletaiwan.cw.com.tw",
+   "sourceUrl": "https://smiletaiwan.cw.com.tw/article/9692",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "18:00至翌日00:30",
+   "title": "台南好Young跨年晚會",
+   "venue": "永華市政中心西側廣場",
+   "lineup": [
+    "Solar頌樂",
+    "玖壹壹（壓軸）",
+    "SHIN WON HO申原昊",
+    "艾怡良",
+    "邱鋒澤",
+    "陳華",
+    "小宇宋念宇",
+    "康康",
+    "Dwagie",
+    "AcQUA源少年",
+    "ARKis",
+    "Saturnday",
+    "曾瑋中",
+    "Dena"
+   ],
+   "schedule": [
+    "18:00–00:30 跨年晚會，玖壹壹壓軸跨年",
+    "主持：吳建恆、徐凱希"
+   ]
+  },
+  {
+   "category": "其他",
+   "city": "高雄",
+   "description": "420秒無人機展演與999秒跨年煙火。",
+   "endDate": "2027-01-01",
+   "feeText": "指定觀賞區免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "gliserland.com",
+   "sourceUrl": "https://www.gliserland.com/2027-%e9%ab%98%e9%9b%84-%e8%b7%a8%e5%b9%b4%e6%b4%bb%e5%8b%95-%e6%8e%a8%e8%96%a6%ef%bd%9c%e5%a4%a2%e6%99%82%e4%bb%a3%e9%9b%84%e5%97%a8%e8%b6%b4%e5%8d%a1%e5%8f%b8%e3%80%81%e7%be%a9%e5%a4%a7999%e7%a7%92/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "23:52至翌日00:17",
+   "title": "紫耀義大・樂享飛揚",
+   "venue": "義大世界"
+  },
+  {
+   "category": "市集",
+   "city": "高雄",
+   "description": "文創、餐車品牌展出並有街藝演出。",
+   "endDate": "2027-01-03",
+   "feeText": null,
+   "isPier2": true,
+   "sourceKind": "info",
+   "sourceName": "khh.tainanoutlook.com",
+   "sourceUrl": "https://khh.tainanoutlook.com/events/8d6a83976ee7",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "12月31日17:00-00:30；1月1日至3日14:00-21:00",
+   "title": "邊緣人市集 EDGEMAN MARKET｜DANCE 又何奈",
+   "venue": "駁二藝術特區大義區紅磚廊道暨大義公園"
+  },
+  {
+   "category": "音樂",
+   "city": "高雄",
+   "description": "宇宙人全新巡迴演唱會高雄場。",
+   "endDate": "2027-01-02",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "news.tvbs.com.tw",
+   "sourceUrl": "https://news.tvbs.com.tw/entertainment/music/4043515",
+   "startDate": "2027-01-01",
+   "tags": [],
+   "timeText": null,
+   "title": "宇宙人《Dear You》Live Tour",
+   "venue": "高雄LIVE WAREHOUSE"
+  },
+  {
+   "category": "展覽",
+   "city": "台南",
+   "description": "以鳥居龍藏調查資料對話當代臺灣原住民族。",
+   "endDate": "2027-03-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "official",
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/search-2875362.html",
+   "startDate": "2027-01-01",
+   "tags": [
+    "室內"
+   ],
+   "timeText": null,
+   "title": "斷與續：鳥居龍藏與當代臺灣原住民族的對話",
+   "venue": "國立臺灣史前文化博物館南科考古館2樓特展廳"
+  },
+  {
+   "category": "展覽",
+   "city": "高雄",
+   "description": "洪怡晴與沈美玲的雙個展。",
+   "endDate": "2027-01-19",
+   "feeText": "不售票",
+   "isPier2": false,
+   "sourceKind": "official",
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/search-2894062.html",
+   "startDate": "2027-01-01",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "週二至週四、週日10:30-17:30；週五、週六10:30-20:00；週一休館",
+   "title": "痕跡之外－洪怡晴、沈美玲雙個展",
+   "venue": "高雄市文化中心至上館"
+  },
+  {
+   "category": "市集",
+   "city": "嘉義",
+   "description": "在檜意森活村舉行的元旦假期市集。",
+   "endDate": "2027-01-02",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "jstmarket.tw",
+   "sourceUrl": "https://jstmarket.tw/news/monthly-markets-202701",
+   "startDate": "2027-01-01",
+   "tags": [],
+   "timeText": null,
+   "title": "貓來起大厝・檜意森活村",
+   "venue": "檜意森活村"
+  },
+  {
+   "title": "台南好Young搖滾耶誕演唱會",
+   "city": "台南",
+   "category": "音樂",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-24",
+   "timeText": "18:00-22:30",
+   "venue": "永華市政中心西側廣場",
+   "feeText": "免費",
+   "description": "玉澤演、周湯豪、彭佳慧、麋先生等演出，徐凱希、籃籃、李多慧主持。",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "sourceName": "businessweekly.com.tw",
+   "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3023694",
+   "sourceKind": "info",
+   "isPier2": false,
+   "lineup": [
+    "玉澤演",
+    "周湯豪",
+    "彭佳慧",
+    "麋先生MIXER",
+    "THE BEAT GARDEN",
+    "Sabrina胡恂舞",
+    "公館青少年",
+    "Martin Hurkens",
+    "張羽靚"
+   ],
+   "schedule": [
+    "18:00–22:30 演出（出場順序官方尚未公布）",
+    "主持：徐凱希、籃籃、李多慧"
+   ]
+  },
+  {
+   "title": "森之市「森誕小村」聖誕市集",
+   "city": "台南",
+   "category": "市集",
+   "startDate": "2026-12-24",
+   "endDate": "2026-12-27",
+   "timeText": "每日14:00-20:00",
+   "venue": "水交社文化園區戶外園區",
+   "feeText": "免費入場",
+   "description": "超過300組品牌與創作者，設計選物、手作、咖啡甜點與聖誕燈飾。",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "sourceName": "lantis.tw",
+   "sourceUrl": "https://lantis.tw/tainan-mori-christmas-village-2026/",
+   "sourceKind": "info",
+   "isPier2": false
+  },
+  {
+   "title": "高雄聖誕生活節・聖誕黃金週演唱會與市集",
+   "city": "高雄",
+   "category": "音樂",
+   "startDate": "2026-12-19",
+   "endDate": "2026-12-27",
+   "timeText": "演唱會晚間演出；市集平日17:00-21:30、週末14:30開始（12/25市集不營業）",
+   "venue": "高雄中央公園",
+   "feeText": null,
+   "description": "32組歌手樂團接力，12/24滅火器、12/26 ABAO阿爆、12/27美秀集團；百攤聖誕市集。",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "sourceName": "businessweekly.com.tw",
+   "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3023609",
+   "sourceKind": "info",
+   "isPier2": false,
+   "lineup": [
+    "滅火器",
+    "美秀集團",
+    "ABAO阿爆",
+    "宇宙人",
+    "Tizzy Bac",
+    "拍謝少年",
+    "許富凱",
+    "Gummy B",
+    "等32組"
+   ],
+   "schedule": [
+    "12/21（一）17:50 DJ MR. GIN、19:10 馬克SAVAGE.M、20:30 李英宏",
+    "12/22（二）17:50 邱淑蟬、19:10 吳汶芳、20:30 Tizzy Bac",
+    "12/23（三）18:10 粗大Band、19:20 無妄合作社、20:30 宇宙人",
+    "12/24（四）18:10 拍謝少年、19:20 PiA吳蓓雅、20:30 滅火器",
+    "12/25（五）聖誕節限定活動（無演唱會）",
+    "12/26（六）15:50 逆行後室、17:00 INFERNAL CHAOS、18:10 漂流出口、19:20 大象體操、20:30 ABAO阿爆",
+    "12/27（日）15:50 蕨鳴子、17:00 等阮返來、18:10 羊駝小姐、19:20 公館青少年、20:30 美秀集團"
+   ]
+  },
+  {
+   "title": "衛武營黃昏市集－遇見冬日「聖誕夢」",
+   "city": "高雄",
+   "category": "市集",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "timeText": null,
+   "venue": "衛武營國家藝術文化中心",
+   "feeText": null,
+   "description": "冬季童話小鎮主題，藝術裝置、特色品牌、手作與節慶美食。",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "sourceName": "gliserland.com",
+   "sourceUrl": "https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e9%ab%98%e9%9b%84%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c2026%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e7%94%9f%e6%b4%bb%e7%af%80%e3%80%81%e9%ab%98/",
+   "sourceKind": "info",
+   "isPier2": false
+  },
+  {
+   "title": "2026世界耶誕・異國風味嘉年華",
+   "city": "嘉義",
+   "category": "美食",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-26",
+   "timeText": "每日11:00-17:00；12/25 14:00-15:00耶誕音樂會",
+   "venue": "嘉義市立博物館戶外廣場",
+   "feeText": null,
+   "description": "25國異國美食市集與多元文化體驗。",
+   "tags": [],
+   "sourceName": "嘉義市立博物館",
+   "sourceUrl": "https://www.facebook.com/cymmuseum/posts/pfbid02M1NSvCsD9jYcc9139m3z36auGoP6jmZv9tJjcXiYWmLF6ttfrE9MnQP5ks5oxpKil",
+   "sourceKind": "official",
+   "isPier2": false
+  },
+  {
+   "title": "小日市集冬日祭典",
+   "city": "嘉義",
+   "category": "市集",
+   "startDate": "2026-12-25",
+   "endDate": "2026-12-27",
+   "timeText": "首日13:00開始，每日時段未公布",
+   "venue": "遠東百貨嘉義店陽光廣場",
+   "feeText": null,
+   "description": "冬季生活風格、特色品牌與節慶購物主題市集。",
+   "tags": [],
+   "sourceName": "udn.com",
+   "sourceUrl": "https://udn.com/news/story/124378/9918483?from=searchresult",
+   "sourceKind": "info",
+   "isPier2": false
+  },
+  {
+   "title": "2026第30屆桃城美展",
+   "city": "嘉義",
+   "category": "展覽",
+   "startDate": "2026-12-03",
+   "endDate": "2026-12-27",
+   "timeText": null,
+   "venue": "嘉義文化創意產業園區",
+   "feeText": "免費",
+   "description": "藝術創作者以不同媒材、攝影與雕塑探索生活與自然，12/27最後一天。",
+   "tags": [
+    "室內"
+   ],
+   "sourceName": "wekengo.tw",
+   "sourceUrl": "https://www.wekengo.tw/city/chiayi/weekend?when=all",
+   "sourceKind": "info",
+   "isPier2": false
+  },
+  {
+   "category": "燈飾",
+   "city": "台中",
+   "description": "17公尺主燈、柳川水舞與發光玫瑰，柳川水舞平日17:30起每半小時一場、週末19:30起。",
+   "endDate": "2027-01-03",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://content.talmudhotel.com.tw/9836/",
+   "startDate": "2026-12-14",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "17:30–22:00亮燈",
+   "title": "台中耶誕嘉年華「夢幻童話」",
+   "venue": "舊台中火車站前廣場、綠川、柳川"
+  },
+  {
+   "category": "市集",
+   "city": "台中",
+   "description": "聖誕村市集25至30攤，12/25有Ugly Sweater Party，串聯勤美術館、誠品與草悟道光之道。",
+   "endDate": "2026-12-27",
+   "feeText": "免費入場",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://content.talmudhotel.com.tw/9836/",
+   "startDate": "2026-12-25",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "15:00–22:00",
+   "title": "勤美草悟聖誕村市集",
+   "venue": "PARK2草悟廣場"
+  },
+  {
+   "category": "音樂",
+   "city": "台中",
+   "description": "白日夢廚房、PIZZALI＋林可綸、婁峻碩SHOU輪番上台，現場有風格市集。",
+   "endDate": "2026-12-24",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://content.talmudhotel.com.tw/9836/",
+   "startDate": "2026-12-24",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "17:30開始",
+   "title": "漢神洲際 聖誕夜。潮音樂祭",
+   "venue": "漢神洲際6F琉光花園",
+   "lineup": [
+    "婁峻碩SHOU",
+    "PIZZALI＋林可綸",
+    "白日夢廚房"
+   ]
+  },
+  {
+   "category": "音樂",
+   "city": "台中",
+   "description": "周湯豪、理想混蛋、美秀集團、icyball冰球樂團演出，高空煙火跨年。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://niniandblue.com/blog/post/206836879",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "晚間起",
+   "title": "台中最強跨年夜",
+   "venue": "水湳中央公園",
+   "lineup": [
+    "周湯豪",
+    "理想混蛋",
+    "美秀集團",
+    "icyball冰球樂團"
+   ],
+   "schedule": [
+    "12/31晚間演出，00:00高空煙火（出場順序以官方公告為準）"
+   ]
+  },
+  {
+   "category": "其他",
+   "city": "彰化",
+   "description": "田中聖誕踩街嘉年華，站前廣場集合。",
+   "endDate": "2026-12-24",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/christmas-2026/",
+   "startDate": "2026-12-24",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": null,
+   "title": "2026田中閃亮聖誕踩街嘉年華",
+   "venue": "田中站前廣場"
+  },
+  {
+   "category": "音樂",
+   "city": "彰化",
+   "description": "秀蘭瑪雅、小男孩樂團等演出，在地展演與家電摸彩。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "19:30起",
+   "title": "2027彰化市跨年晚會",
+   "venue": "彰化市旭光西路",
+   "lineup": [
+    "秀蘭瑪雅",
+    "小男孩樂團",
+    "黃挺瑋",
+    "陳佩賢",
+    "陳宇祥",
+    "康庭瑋",
+    "ZORN"
+   ]
+  },
+  {
+   "category": "音樂",
+   "city": "彰化",
+   "description": "羅時豐、Kimberley陳芳語、吳汶芳等演出，結合市集、抽獎與購物節。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "19:00起",
+   "title": "2027田中鎮跨年晚會",
+   "venue": "田中鎮",
+   "lineup": [
+    "羅時豐",
+    "Kimberley陳芳語",
+    "吳汶芳",
+    "吳勇濱",
+    "申力安",
+    "林琇琪",
+    "Hot Shock樂團"
+   ]
+  },
+  {
+   "category": "其他",
+   "city": "南投",
+   "description": "草屯聖誕煙火嘉年華，連續三天。",
+   "endDate": "2026-12-26",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/christmas-2026/",
+   "startDate": "2026-12-24",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": null,
+   "title": "2026草屯聖誕煙火嘉年華",
+   "venue": "台灣演藝坊（草屯）"
+  },
+  {
+   "category": "音樂",
+   "city": "南投",
+   "description": "全台最高海拔跨年，海拔1,750公尺高山星空煙火。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "18:00–00:10",
+   "title": "清境銀河跨年祭",
+   "venue": "清境農場遊客中心停車場",
+   "lineup": [
+    "草屯囝仔",
+    "王艷薇",
+    "李杰明",
+    "莊蕎嫣",
+    "隨性樂團",
+    "等阮返來",
+    "IRIS賴儀雯"
+   ]
+  },
+  {
+   "category": "燈飾",
+   "city": "南投",
+   "description": "雙碼頭同步施放約3分鐘湖景煙火。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "00:00煙火",
+   "title": "日月潭跨年煙火",
+   "venue": "日月潭水社／伊達邵碼頭"
+  },
+  {
+   "category": "燈飾",
+   "city": "雲林",
+   "description": "串聯斗六、斗南、虎尾十大光環境，大型魔法禮物盒與原創IP，聖誕夜蕭煌奇、韋禮安開唱。",
+   "endDate": "2027-01-03",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/christmas-2026/",
+   "startDate": "2026-11-14",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "夜間亮燈",
+   "title": "2026雲林Holy High聖誕月",
+   "venue": "斗六人文親水公園等十大光環境展區"
+  },
+  {
+   "category": "音樂",
+   "city": "雲林",
+   "description": "蕭秉治、陳勢安、理想混蛋等演出，210秒跨年煙火。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "19:00–00:40",
+   "title": "2027雲林跨年晚會 Holy High音浪全開",
+   "venue": "斗六膨鼠森林公園",
+   "lineup": [
+    "蕭秉治",
+    "陳勢安",
+    "理想混蛋",
+    "小男孩樂團",
+    "李千娜",
+    "卓文萱",
+    "李子森",
+    "阿跨面",
+    "BK"
+   ]
+  },
+  {
+   "category": "音樂",
+   "city": "雲林",
+   "description": "888秒煙火、600架無人機與摩天輪跨年。",
+   "endDate": "2027-01-01",
+   "feeText": "需購票入園（全日優惠票499元）",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "19:20起",
+   "title": "劍湖山世界跨年夜狂歡",
+   "venue": "劍湖山世界",
+   "lineup": [
+    "翁立友",
+    "李子森",
+    "杜忻恬",
+    "林姍",
+    "陳淑萍",
+    "黃霆睿",
+    "琳誼"
+   ]
+  },
+  {
+   "category": "燈飾",
+   "city": "屏東",
+   "description": "屏東公園聖誕燈飾與魔法販賣屋，週末有泡泡秀與聖誕遊行。",
+   "endDate": "2027-01-03",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://www.gliserland.com/12-19%e3%80%8112-20-%e5%b1%8f%e6%9d%b1%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c2026%e5%a4%a7%e9%b5%ac%e7%81%a3%e6%9a%96%e5%86%ac%e6%b4%be%e5%b0%8d%e3%80%81%e7%84%a1%e4%ba%ba/",
+   "startDate": "2026-11-06",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "17:30–22:00",
+   "title": "2026屏東聖誕節",
+   "venue": "屏東公園"
+  },
+  {
+   "category": "燈飾",
+   "city": "屏東",
+   "description": "大鵬灣跨年540秒煙火，海灣夜空倒數。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "第三方整理",
+   "sourceUrl": "https://yummylist.tw/south-taiwan-new-year-eve-2027/",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "00:00煙火",
+   "title": "大鵬灣跨年煙火",
+   "venue": "大鵬灣"
+  }
+ ],
+ "note": "人工查證的種子活動；自動更新時會保留尚未結束者，並與文化部開放資料合併去重。"
+}
