@@ -425,6 +425,9 @@ const STOP_DEFS=[["早餐","croissant",60],["上午景點","camera",90],["午餐
 function stopMeta(s,i){if(s&&s.label)return[s.label,s.icon||"map-pin",s.dur||60];
  const d=STOP_DEFS[Math.min(i,5)];return[d[0],d[1],(s&&s.dur)||d[2]]}
 function stopDur(s,i){return (s&&s.dur)||STOP_DEFS[Math.min(i,5)][2]}
+const GEO_TYPE_ZH={attraction:"景點",museum:"博物館",gallery:"藝廊",restaurant:"餐廳",cafe:"咖啡廳",fast_food:"速食店",bar:"酒吧",pub:"酒吧",bakery:"烘焙店",marketplace:"市集",park:"公園",garden:"花園",zoo:"動物園",aquarium:"水族館",theme_park:"遊樂園",viewpoint:"觀景點",castle:"古蹟",ruins:"遺跡",monument:"紀念碑",memorial:"紀念地",artwork:"公共藝術",hotel:"旅館",hostel:"青年旅館",guest_house:"民宿",camp_site:"露營區",beach:"海灘",peak:"山峰",waterfall:"瀑布",lake:"湖泊",river:"河川",island:"島嶼",station:"車站",bus_station:"客運站",ferry_terminal:"渡輪碼頭",aerodrome:"機場",school:"學校",university:"大學",college:"學院",library:"圖書館",theatre:"劇場",cinema:"電影院",stadium:"體育場",sports_centre:"運動中心",place_of_worship:"宗教場所",townhall:"公所",hospital:"醫院",pharmacy:"藥局",shop:"商店",supermarket:"超市",convenience:"超商",mall:"購物中心",department_store:"百貨公司",bicycle_rental:"自行車租賃站",bicycle_parking:"自行車停車處",parking:"停車場",atm:"提款機",vending_machine:"販賣機",charging_station:"充電站",bus_stop:"公車站牌",bench:"長椅",toilets:"洗手間",post_office:"郵局",bank:"銀行",police:"警察局",fire_station:"消防局",administrative:"行政區",city:"城市",town:"鄉鎮",village:"村里",suburb:"市郊",neighbourhood:"街區",hamlet:"聚落",yes:"地標",building:"建築物",house:"建築物",commercial:"商業區",retail:"商業區",industrial:"工業區",residential:"住宅區"};
+const GEO_DEMOTE=new Set(["bicycle_rental","bicycle_parking","parking","atm","vending_machine","charging_station","bus_stop","bench","toilets","waste_basket","post_box","telephone","drinking_water"]);
+function geoTypeZh(t){if(!t)return"地標";if(/[\u4e00-\u9fff]/.test(t))return t;return GEO_TYPE_ZH[t]||"地標"}
 function computeTimes(){const times=[];let clock=8*60,first=true;
  trip.stops.forEach((s,i)=>{if(!s.item||s.removed){times.push(clock);return}
   const leg=trip.legs.find(l=>l.to===i);
@@ -559,17 +562,21 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
   if(q.length<2){box.innerHTML="";return}
   box.innerHTML='<p class="meta" style="margin:4px 2px">地圖地標搜尋中…</p>';
   if(geoCtl)geoCtl.abort();geoCtl=new AbortController();
-  const url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=8&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(trip.city+" "+q);
+  const url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=15&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(trip.city+" "+q);
   fetch(url,{signal:geoCtl.signal,headers:{"Accept-Language":"zh-TW"}}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(list=>{if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改用下方自訂地點加入。</p>';return}
+  .then(raw=>{const nameOf=g=>(g.name||g.display_name.split(",")[0]).trim();
+   const bodyNames=new Set(raw.filter(g=>!GEO_DEMOTE.has(g.type)).map(g=>nameOf(g)));
+   const list=raw.filter(g=>!(GEO_DEMOTE.has(g.type)&&bodyNames.has(nameOf(g))))
+    .sort((a,b)=>(GEO_DEMOTE.has(a.type)?1:0)-(GEO_DEMOTE.has(b.type)?1:0)).slice(0,8);
+   if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改用下方自訂地點加入。</p>';return}
    box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OpenStreetMap）</b></p>'+list.map((g,i)=>
-    `<button class="addres" data-geo="${i}"><span class="tag b">地標</span><b>${esc(g.name||g.display_name.split(",")[0])}</b>
-     <span class="meta">${esc(g.display_name)}${g.type?"・"+esc(g.type):""}</span>
+    `<button class="addres" data-geo="${i}"><span class="tag b">${esc(geoTypeZh(g.type))}</span><b>${esc(nameOf(g))}</b>
+     <span class="meta">${esc(g.display_name)}</span>
      <span class="plus"><i data-lucide="plus"></i>加入</span></button>`).join("");
    icons();
    box.querySelectorAll("[data-geo]").forEach(b=>b.onclick=()=>{const g=list[+b.dataset.geo];
-    addItemToTrip({name:g.name||g.display_name.split(",")[0],city:trip.city,area:g.display_name,
-     category:g.type||"地標",type:"地標",desc:g.display_name,hours:"",price:"",tags:[],
+    addItemToTrip({name:nameOf(g),city:trip.city,area:g.display_name,
+     category:geoTypeZh(g.type),type:"地標",desc:"",hours:"",price:"",tags:[],
      coord:[parseFloat(g.lat),parseFloat(g.lon)],landmark:true});
     renderAddPanel()})})
   .catch(e=>{if(e.name!=="AbortError")box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>'})};
@@ -593,10 +600,10 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
   const it=s.item,isEv=!!it.title,name=isEv?it.title:it.name;
   h+=`<div class="stop ${s.locked?"locked":""}" data-idx="${i}">
    <div class="stop-head"><span class="timepill">${fmtTime(start)}</span>
-   <span class="stopkind"><i data-lucide="${meta[1]}"></i>${meta[0]}・${esc(isEv?it.category:it.category||it.type)}</span>
+   <span class="stopkind"><i data-lucide="${meta[1]}"></i>${meta[0]}・${esc(isEv?it.category:geoTypeZh(it.category||it.type))}</span>
    <span class="drag" aria-label="拖曳排序"><i data-lucide="grip-vertical"></i></span></div>
    <h3>${esc(name)}</h3>${!isEv?ratingHtml(it):""}
-   <p class="desc">${esc(isEv?it.description||"":it.desc||"")}</p>
+   ${(!isEv&&(it.desc||"")&&(it.desc===it.area))?"":`<p class="desc">${esc(isEv?it.description||"":it.desc||"")}</p>`}
    <div class="meta"><i data-lucide="map-pin"></i><span>${esc(isEv?it.venue||"":it.area||"")}・${esc(isEv?it.timeText||"":it.hours||"時間未公布")}・${esc(isEv?it.feeText||"費用未公布":it.price||"價格未公布")}</span></div>
    <div class="timeedit">
    <label><i data-lucide="clock"></i>開始 <input type="time" data-start="${i}" value="${fmtTime(start)}" aria-label="第 ${i+1} 站開始時間"></label>
