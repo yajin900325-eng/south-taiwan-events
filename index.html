@@ -104,6 +104,14 @@ cursor:pointer;transition:transform .2s,box-shadow .2s;display:flex;flex-directi
 .stopkind svg{width:14px;height:14px}
 .drag{margin-left:auto;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--muted);cursor:grab;border-radius:12px}
 .stop h3{margin:9px 0 4px;font-size:18px;overflow-wrap:anywhere}
+.stop-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%;min-height:48px;margin:5px 0 2px;padding:6px 8px;margin-left:-8px;border:0;border-radius:12px;background:transparent;text-align:left;font:inherit;font-size:18px;font-weight:800;color:inherit;cursor:pointer;overflow-wrap:anywhere}
+.stop-title:hover{background:var(--purple-l)}
+.stop-title:hover .stop-name{text-decoration:underline;text-underline-offset:3px}
+.stop-title:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.stop-title svg{width:16px;height:16px;color:var(--purple);flex:none}
+.stop-title .change-hint{font-size:12px;font-weight:800;color:var(--purple);background:var(--purple-l);padding:3px 9px;border-radius:999px;flex:none}
+.addpanel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.addpanel-head h3{margin:0}
 .stop .actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
 .stop .actions .btn{min-height:44px;padding:8px 14px;border-radius:999px;font-size:14px}
 .leg{display:flex;align-items:center;gap:9px;padding:9px 6px 9px 18px;color:var(--muted);font-size:13.5px;font-weight:600;flex-wrap:wrap}
@@ -420,7 +428,7 @@ function renderMap(){const type=state.mapType;
    if(bounds.length)map.fitBounds(bounds,{padding:[46,46],maxZoom:11})}},80)}
 /* ---------- day trip ---------- */
 const TRANSPORTS=[["car","開車","car"],["scooter","機車","bike"],["transit","大眾運輸","bus"],["walk","步行","footprints"]];
-let trip={city:"嘉義",date:null,transport:"car",stops:[],legs:[],autoShift:true,addOpen:false};
+let trip={city:"嘉義",date:null,transport:"car",stops:[],legs:[],autoShift:true,addOpen:false,replaceIdx:null};
 const STOP_DEFS=[["早餐","croissant",60],["上午景點","camera",90],["午餐","utensils",75],["下午景點","landmark",105],["咖啡甜點","coffee",60],["晚餐／晚間活動","moon-star",105]];
 function stopMeta(s,i){if(s&&s.label)return[s.label,s.icon||"map-pin",s.dur||60];
  const d=STOP_DEFS[Math.min(i,5)];return[d[0],d[1],(s&&s.dur)||d[2]]}
@@ -512,13 +520,20 @@ function renderTrip(){if(!trip.date)trip.date=nearestSaturday();
  $("#genBtn").onclick=()=>{generateTrip(false);renderTripBody()};
  $("#regenBtn").onclick=()=>{generateTrip(true);renderTripBody()};
  $("#shareRoute").onclick=shareRoute;
- $("#addStopBtn").onclick=()=>{trip.addOpen=!trip.addOpen;renderTrip()};
+ $("#addStopBtn").onclick=()=>{trip.replaceIdx=null;trip.addOpen=!trip.addOpen;renderTrip()};
  $("#autoShiftBtn").onclick=()=>{trip.autoShift=!trip.autoShift;renderTrip()};
  $("#tripMapBtn").onclick=()=>{state.showTrip=true;state.tab="events";state.view="map";state.mapType="events";refresh()};
  $$("[data-transport]").forEach(b=>b.onclick=()=>{trip.transport=b.dataset.transport;
   $$("[data-transport]").forEach(x=>x.setAttribute("aria-pressed",x===b));computeLegs()});
  renderAddPanel();renderTripBody()}
-function addItemToTrip(item){const posEl=$("#addPos");const pos=posEl?posEl.value:"end";
+function addItemToTrip(item){
+ if(trip.replaceIdx!=null&&trip.stops[trip.replaceIdx]){const idx=trip.replaceIdx;
+  if(!trip.autoShift)freezeAfter(idx);
+  trip.stops[idx].item=item;trip.stops[idx].removed=false;
+  trip.replaceIdx=null;trip.addOpen=false;computeLegs();
+  const t=document.createElement("div");t.className="toast";t.textContent="已更換此站為："+(item.title||item.name);
+  document.body.appendChild(t);setTimeout(()=>t.remove(),2200);return}
+ const posEl=$("#addPos");const pos=posEl?posEl.value:"end";
  const isEv=!!item.title;
  const label=item.landmark?"地標":item.custom?"自訂地點":isEv?"活動":item.type==="景點"?"景點":isBreakfast(item)?"早餐":"美食";
  const icon=item.landmark?"landmark":item.custom?"map-pin":isEv?"calendar-days":item.type==="景點"?"camera":"utensils";
@@ -528,17 +543,22 @@ function addItemToTrip(item){const posEl=$("#addPos");const pos=posEl?posEl.valu
  document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
 function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  if(!trip.addOpen){el.innerHTML="";return}
+ const replacing=trip.replaceIdx!=null&&trip.stops[trip.replaceIdx]?trip.stops[trip.replaceIdx]:null;
+ const act=replacing?"更換":"加入";
  const posOpts=trip.stops.map((s,i)=>`<option value="${i}">插在第 ${i+1} 站前（${esc(s.item?(s.item.title||s.item.name):"已移除")}）</option>`).join("");
- el.innerHTML=`<div class="addpanel"><h3><i data-lucide="plus"></i>新增地點</h3>
- <div class="addrow"><div class="search"><i data-lucide="search"></i><input id="addQ" type="search" placeholder="打地點名稱搜尋地標，或搜尋景點美食活動" aria-label="搜尋要加入的地點"></div>
- <label style="font-weight:700;font-size:14px">插入位置 <select id="addPos"><option value="end">加到最後</option>${posOpts}</select></label></div>
+ el.innerHTML=`<div class="addpanel"><div class="addpanel-head"><h3><i data-lucide="${replacing?"repeat":"plus"}"></i>${replacing?`更換第 ${trip.replaceIdx+1} 站（目前：${esc(replacing.item?(replacing.item.title||replacing.item.name):"已移除")}）`:"新增地點"}</h3>
+ <button class="btn" id="addCancel" type="button"><i data-lucide="x"></i>取消</button></div>
+ ${replacing?'<p class="meta" style="margin:0 0 10px">選一個新地點原地取代此站，開始時間、停留時長與鎖定狀態會保留。</p>':""}
+ <div class="addrow"><div class="search"><i data-lucide="search"></i><input id="addQ" type="search" placeholder="打地點名稱搜尋地標，或搜尋景點美食活動" aria-label="搜尋要${act}的地點"></div>
+ ${replacing?"":`<label style="font-weight:700;font-size:14px">插入位置 <select id="addPos"><option value="end">加到最後</option>${posOpts}</select></label>`}</div>
  <div class="addresults" id="addResults"></div><div class="addresults" id="geoResults"></div>
  <div class="custombox"><h3><i data-lucide="pencil"></i>自訂地點</h3>
  <div class="addrow"><input type="text" id="customName" placeholder="地點名稱（必填）" aria-label="自訂地點名稱" style="flex:1 1 170px">
  <input type="text" id="customArea" placeholder="區域／地址（例：東區文化路）" aria-label="自訂地點區域或地址" style="flex:1 1 190px">
- <button class="btn primary" id="customAdd"><i data-lucide="plus"></i>加入自訂地點</button></div>
+ <button class="btn primary" id="customAdd"><i data-lucide="plus"></i>${act}自訂地點</button></div>
  <p class="meta" style="margin-top:8px"><i data-lucide="info"></i><span>自訂地點座標以${trip.city}所選行政區中心估算（區域估算），通勤為估算值，實際以導航為準。</span></p></div></div>`;
  icons();
+ $("#addCancel").onclick=()=>{trip.replaceIdx=null;trip.addOpen=false;renderTrip()};
  const draw=()=>{const q=($("#addQ").value||"").trim().toLowerCase();
   const evs=windowEvents().filter(e=>e.startDate<=trip.date&&trip.date<=e.endDate)
    .filter(e=>!q||(e.title+e.city+(e.venue||"")).toLowerCase().includes(q))
@@ -549,7 +569,7 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
    <span class="tag ${isEv?"p":it.type==="景點"?"b":"y"}">${isEv?"活動":esc(it.type)}</span>
    <b>${esc(isEv?it.title:it.name)}</b>
    <span class="meta">${esc(it.city)}・${esc(isEv?(it.venue||""):it.area||"")}${!isEv&&it.rating?"・★"+it.rating:""}${isEv?"・"+esc(it.timeText||""):""}</span>
-   <span class="plus"><i data-lucide="plus"></i>加入</span></button>`;
+   <span class="plus"><i data-lucide="plus"></i>${act}</span></button>`;
   $("#addResults").innerHTML='<p class="meta" style="margin:4px 2px"><b>資料庫景點美食與當日活動</b></p>'+(evs.map(e=>row(e,true)).join("")+pls.map(p=>row(p,false)).join(""))
    ||'<div class="empty">找不到，換個關鍵字或用下方自訂地點</div>';
   icons();
@@ -572,7 +592,7 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
    box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OpenStreetMap）</b></p>'+list.map((g,i)=>
     `<button class="addres" data-geo="${i}"><span class="tag b">${esc(geoTypeZh(g.type))}</span><b>${esc(nameOf(g))}</b>
      <span class="meta">${esc(g.display_name)}</span>
-     <span class="plus"><i data-lucide="plus"></i>加入</span></button>`).join("");
+     <span class="plus"><i data-lucide="plus"></i>${act}</span></button>`).join("");
    icons();
    box.querySelectorAll("[data-geo]").forEach(b=>b.onclick=()=>{const g=list[+b.dataset.geo];
     addItemToTrip({name:nameOf(g),city:trip.city,area:g.display_name,
@@ -589,7 +609,7 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
  const totalLeg=trip.legs.reduce((a,l)=>a+l.min,0);
  const times=computeTimes();let h="";
  if(totalLeg>150)h+=`<div class="warn">⚠ 總通勤約 ${totalLeg} 分鐘偏長，建議換近一點的站或改開車。通勤以行政區中心估算，實際以導航為準。</div>`;
- h+=`<p class="count">${trip.city}・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・總通勤約 ${totalLeg} 分鐘（區域估算）・共 ${trip.stops.filter(s=>s.item&&!s.removed).length} 站・可拖曳排序、改時間</p><div class="stops" id="stops">`;
+ h+=`<p class="count">${trip.city}・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・總通勤約 ${totalLeg} 分鐘（區域估算）・共 ${trip.stops.filter(s=>s.item&&!s.removed).length} 站・可拖曳排序、改時間、點站名更換地點</p><div class="stops" id="stops">`;
  trip.stops.forEach((s,i)=>{const leg=trip.legs.find(l=>l.to===i);
   if(leg&&s.item&&!s.removed){
    h+=`<div class="leg"><i data-lucide="${TRANSPORTS.find(t=>t[0]===trip.transport)[2]}"></i>通勤約 ${leg.min} 分鐘・${leg.km.toFixed(1)} km（${leg.label}）</div>`}
@@ -602,7 +622,7 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
    <div class="stop-head"><span class="timepill">${fmtTime(start)}</span>
    <span class="stopkind"><i data-lucide="${meta[1]}"></i>${meta[0]}・${esc(isEv?it.category:geoTypeZh(it.category||it.type))}</span>
    <span class="drag" aria-label="拖曳排序"><i data-lucide="grip-vertical"></i></span></div>
-   <h3>${esc(name)}</h3>${!isEv?ratingHtml(it):""}
+   <h3><button type="button" class="stop-title" data-change="${i}" aria-label="更換第 ${i+1} 站地點：${esc(name)}" title="點擊更換地點"><span class="stop-name">${esc(name)}</span><i data-lucide="pencil"></i><span class="change-hint">點擊更換</span></button></h3>${!isEv?ratingHtml(it):""}
    ${(!isEv&&(it.desc||"")&&(it.desc===it.area))?"":`<p class="desc">${esc(isEv?it.description||"":it.desc||"")}</p>`}
    <div class="meta"><i data-lucide="map-pin"></i><span>${esc(isEv?it.venue||"":it.area||"")}・${esc(isEv?it.timeText||"":it.hours||"時間未公布")}・${esc(isEv?it.feeText||"費用未公布":it.price||"價格未公布")}</span></div>
    <div class="timeedit">
@@ -628,6 +648,9 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
  el.querySelectorAll("[data-fixed]").forEach(b=>b.onclick=()=>{const i=+b.dataset.fixed;const s=trip.stops[i];
   if(s.fixed){s.fixed=false;s.startMin=null}else{s.fixed=true;s.startMin=computeTimes()[i]}
   renderTripBody()});
+ el.querySelectorAll("[data-change]").forEach(b=>b.onclick=()=>{trip.replaceIdx=+b.dataset.change;trip.addOpen=true;renderTrip();
+  setTimeout(()=>{const panel=$("#addPanel");if(panel)panel.scrollIntoView({behavior:REDUCED?"auto":"smooth",block:"start"});
+   const q=$("#addQ");if(q)q.focus({preventScroll:true})},60)});
  el.querySelectorAll("[data-swap]").forEach(b=>b.onclick=()=>{const i=+b.dataset.swap;
   const used=new Set(trip.stops.filter((s,j)=>j!==i&&s.item).map(s=>s.item.title?evId(s.item):plId(s.item)));
   const prevStop=[...trip.stops.slice(0,i)].reverse().find(x=>x.item&&!x.removed);const prev=prevStop?itemCoord(prevStop.item):null;
