@@ -618,7 +618,11 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
    "https://api.codetabs.com/v1/proxy?quest="+enc,
    "https://corsproxy.io/?url="+enc,
    "https://r.jina.ai/"+url,
-   "https://api.allorigins.win/get?url="+enc];
+   "https://api.allorigins.win/get?url="+enc,
+   "https://test.cors.workers.dev/?"+url,
+   "https://cors.eu.org/"+url,
+   "https://cors.lol/?url="+enc,
+   "https://proxy.corsfix.com/?"+url];
   for(const px of proxies){
    try{
     const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),10000);
