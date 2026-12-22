@@ -412,7 +412,7 @@ function renderMap(){const type=state.mapType;
    L.marker(pt,{icon:dotIcon(CITY_COLOR[e.city])})
    .addTo(mapLayer).bindPopup(`<b>${esc(e.title)}</b><br>${esc(e.city)}・${esc(e.category)}<br>${fmtD(e.startDate)} ${esc(e.timeText||"")}<br>${esc(e.venue||"")}<br><button class="btn" style="margin-top:8px" onclick="openEvent('${evId(e)}')">看詳情</button>`)})}
  else{const t=type==="spots"?"景點":"美食";
-  PLACES.filter(p=>p.type===t&&passPlace(p)).forEach(p=>{const c=coordOf(p.city,p.area),j=jitter(plId(p));
+  PLACES.filter(p=>p.type===t&&passPlace(p)).forEach(p=>{const hasReal=p.lat!=null&&p.lng!=null;const c=hasReal?[p.lat,p.lng]:coordOf(p.city,p.area),j=hasReal?[0,0]:jitter(plId(p));
    const pt=[c[0]+j[0],c[1]+j[1]];bounds.push(pt);
    L.marker(pt,{icon:dotIcon(CITY_COLOR[p.city])})
    .addTo(mapLayer).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.city)}・${esc(p.area||"")}${p.rating?`<br>★ ${p.rating}／${p.reviews}則`:""}<br><button class="btn" style="margin-top:8px" onclick="openPlace('${plId(p)}')">看詳情</button>`)})}
@@ -457,7 +457,7 @@ function poolFor(idx,city,date){const inCity=PLACES.filter(p=>p.city===city&&!cl
  if(idx===2)return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p)&&!isDessert(p));
  if(idx===4)return inCity.filter(p=>p.type==="美食"&&isDessert(p));
  return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p))}
-function itemCoord(item){if(item.coord)return item.coord;const c=coordOf(item.city,item.area||item.venue||"");const h=hash(item.name||item.title||"");
+function itemCoord(item){if(item.coord)return item.coord;if(item.lat!=null&&item.lng!=null)return[item.lat,item.lng];const c=coordOf(item.city,item.area||item.venue||"");const h=hash(item.name||item.title||"");
  return[c[0]+(((h%100)/100)-.5)*.016,c[1]+((((h>>7)%100)/100)-.5)*.016]}
 function pickStop(idx,prevCoord,used,lockedItem){if(lockedItem)return lockedItem;
  let pool=poolFor(idx,trip.city,trip.date).filter(p=>!used.has(plId(p)));
@@ -549,7 +549,7 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  el.innerHTML=`<div class="addpanel"><div class="addpanel-head"><h3><i data-lucide="${replacing?"repeat":"plus"}"></i>${replacing?`更換第 ${trip.replaceIdx+1} 站（目前：${esc(replacing.item?(replacing.item.title||replacing.item.name):"已移除")}）`:"新增地點"}</h3>
  <button class="btn" id="addCancel" type="button"><i data-lucide="x"></i>取消</button></div>
  ${replacing?'<p class="meta" style="margin:0 0 10px">選一個新地點原地取代此站，開始時間、停留時長與鎖定狀態會保留。</p>':""}
- <div class="addrow"><div class="search"><i data-lucide="search"></i><input id="addQ" type="search" placeholder="打地點名稱搜尋地標，或搜尋景點美食活動" aria-label="搜尋要${act}的地點"></div>
+ <div class="addrow"><div class="search"><i data-lucide="search"></i><input id="addQ" type="search" placeholder="打店名、店名+地址，或貼 Google 地圖完整連結" aria-label="搜尋要${act}的地點"></div>
  ${replacing?"":`<label style="font-weight:700;font-size:14px">插入位置 <select id="addPos"><option value="end">加到最後</option>${posOpts}</select></label>`}</div>
  <div class="addresults" id="addResults"></div><div class="addresults" id="geoResults"></div>
  <div class="custombox"><h3><i data-lucide="pencil"></i>自訂地點</h3>
@@ -563,7 +563,8 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
   const evs=windowEvents().filter(e=>e.startDate<=trip.date&&trip.date<=e.endDate)
    .filter(e=>!q||(e.title+e.city+(e.venue||"")).toLowerCase().includes(q))
    .sort((a,b)=>(b.city===trip.city)-(a.city===trip.city)).slice(0,8);
-  const pls=PLACES.filter(p=>!q||(p.name+p.city+(p.area||"")+(p.category||"")).toLowerCase().includes(q))
+  const toks=q.split(/\s+/).filter(Boolean);
+  const pls=PLACES.filter(p=>!q||toks.every(t=>(p.name+p.city+(p.area||"")+(p.category||"")).toLowerCase().includes(t)))
    .sort((a,b)=>((b.city===trip.city)-(a.city===trip.city))||((b.rating||0)-(a.rating||0))).slice(0,q?24:12);
   const row=(it,isEv)=>`<button class="addres" data-add="${isEv?"e:"+evId(it):"p:"+plId(it)}">
    <span class="tag ${isEv?"p":it.type==="景點"?"b":"y"}">${isEv?"活動":esc(it.type)}</span>
@@ -578,28 +579,60 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
    if(item){addItemToTrip(item);renderAddPanel()}})};
  $("#addQ").addEventListener("input",draw);draw();
  let geoTimer=null,geoCtl=null;
+ function parseGoogleLink(q){
+  if(/share\.google\/|maps\.app\.goo\.gl\/|goo\.gl\/maps/.test(q))return{short:true};
+  if(!/google\.[^/]+\/maps|maps\.google\./.test(q))return null;
+  let name="",lat=null,lng=null;
+  const pm=q.match(/\/maps\/place\/([^/@]+)/);
+  if(pm){try{name=decodeURIComponent(pm[1].replace(/\+/g," "))}catch(e){name=pm[1]}}
+  const d=q.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/);
+  const at=q.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);
+  const qq=q.match(/[?&]q=(-?\d+\.\d+),(-?\d+\.\d+)/);
+  const m=d||at||qq;
+  if(m){lat=parseFloat(m[1]);lng=parseFloat(m[2])}
+  if(!name){const nq=q.match(/[?&]q=([^&]+)/);if(nq&&!/^-?\d/.test(nq[1])){try{name=decodeURIComponent(nq[1].replace(/\+/g," "))}catch(e){}}}
+  if(lat==null&&!name)return null;
+  return{name:name||"Google 地圖地點",lat,lng}}
  const drawGeo=()=>{const q=($("#addQ").value||"").trim();const box=$("#geoResults");if(!box)return;
   if(q.length<2){box.innerHTML="";return}
+  const gLink=parseGoogleLink(q);
+  if(gLink&&gLink.short){box.innerHTML='<p class="meta" style="margin:4px 2px"><b>這是 Google 短連結，網頁無法直接解析。</b>請在 Google 地圖開啟後複製完整連結再貼上，或直接打「店名＋地址」搜尋（例：無名早餐店 金華路四段46號）。</p>';return}
+  if(gLink&&(gLink.lat!=null)){const item={name:gLink.name,city:trip.city,area:"Google 地圖連結地點",category:"地標",type:"地標",desc:"",hours:"",price:"",tags:[],coord:[gLink.lat,gLink.lng],landmark:true};
+   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>Google 地圖連結</b></p><button class="addres" data-glink="1"><span class="tag b">地標</span><b>'+esc(item.name)+'</b><span class="meta">座標 '+gLink.lat.toFixed(5)+", "+gLink.lng.toFixed(5)+'</span><span class="plus"><i data-lucide="plus"></i>'+act+'</span></button>';
+   icons();box.querySelector("[data-glink]").onclick=()=>{addItemToTrip(item);renderAddPanel()};return}
+  const query=(gLink&&gLink.name)?gLink.name:q;
   box.innerHTML='<p class="meta" style="margin:4px 2px">地圖地標搜尋中…</p>';
-  if(geoCtl)geoCtl.abort();geoCtl=new AbortController();
-  const url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=15&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(trip.city+" "+q);
-  fetch(url,{signal:geoCtl.signal,headers:{"Accept-Language":"zh-TW"}}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(raw=>{const nameOf=g=>(g.name||g.display_name.split(",")[0]).trim();
-   const bodyNames=new Set(raw.filter(g=>!GEO_DEMOTE.has(g.type)).map(g=>nameOf(g)));
-   const list=raw.filter(g=>!(GEO_DEMOTE.has(g.type)&&bodyNames.has(nameOf(g))))
-    .sort((a,b)=>(GEO_DEMOTE.has(a.type)?1:0)-(GEO_DEMOTE.has(b.type)?1:0)).slice(0,8);
-   if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改用下方自訂地點加入。</p>';return}
-   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OpenStreetMap）</b></p>'+list.map((g,i)=>
-    `<button class="addres" data-geo="${i}"><span class="tag b">${esc(geoTypeZh(g.type))}</span><b>${esc(nameOf(g))}</b>
-     <span class="meta">${esc(g.display_name)}</span>
+  if(geoCtl)geoCtl.abort();geoCtl=new AbortController();const sig=geoCtl.signal;
+  const nomUrl="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=15&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(trip.city+" "+query);
+  const phoUrl="https://photon.komoot.io/api/?limit=8&lang=zh&bbox=119.3,21.8,122.1,25.4&q="+encodeURIComponent(trip.city+" "+query);
+  const pNom=fetch(nomUrl,{signal:sig,headers:{"Accept-Language":"zh-TW"}}).then(r=>{if(!r.ok)throw 0;return r.json()})
+   .then(raw=>raw.map(g=>({name:(g.name||g.display_name.split(",")[0]).trim(),addr:g.display_name,type:g.type,lat:parseFloat(g.lat),lng:parseFloat(g.lon),src:"OSM"}))).catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
+  const pPho=fetch(phoUrl,{signal:sig}).then(r=>{if(!r.ok)throw 0;return r.json()})
+   .then(j=>(j.features||[]).map(f=>{const p=f.properties||{},c=(f.geometry&&f.geometry.coordinates)||[];
+    const addr=[p.street&&(p.street+(p.housenumber||"")),p.district,p.city,p.state,p.country].filter(Boolean).join("，");
+    return{name:(p.name||addr||"地標").trim(),addr:addr||p.name||"",type:p.osm_value||p.type||"",lat:c[1],lng:c[0],src:"Photon"}})
+    .filter(g=>g.lat!=null&&g.lng!=null)).catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
+  Promise.all([pNom,pPho]).then(([nom,pho])=>{
+   if(nom===null&&pho===null){box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>';return}
+   let all=[...(nom||[]),...(pho||[])];
+   const bodyNames=new Set(all.filter(g=>!GEO_DEMOTE.has(g.type)).map(g=>g.name));
+   all=all.filter(g=>!(GEO_DEMOTE.has(g.type)&&bodyNames.has(g.name)));
+   const seen=new Set(),list=[];
+   all.sort((a,b)=>(GEO_DEMOTE.has(a.type)?1:0)-(GEO_DEMOTE.has(b.type)?1:0));
+   for(const g of all){const k=g.name+"|"+g.lat.toFixed(3)+"|"+g.lng.toFixed(3);
+    if(seen.has(k))continue;seen.add(k);list.push(g);if(list.length>=8)break}
+   if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改打「店名＋地址」，或用下方自訂地點加入。</p>';return}
+   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OpenStreetMap＋Photon）</b></p>'+list.map((g,i)=>
+    `<button class="addres" data-geo="${i}"><span class="tag b">${esc(geoTypeZh(g.type))}</span><b>${esc(g.name)}</b>
+     <span class="meta">${esc(g.addr)}</span>
      <span class="plus"><i data-lucide="plus"></i>${act}</span></button>`).join("");
    icons();
    box.querySelectorAll("[data-geo]").forEach(b=>b.onclick=()=>{const g=list[+b.dataset.geo];
-    addItemToTrip({name:nameOf(g),city:trip.city,area:g.display_name,
+    addItemToTrip({name:g.name,city:trip.city,area:g.addr,
      category:geoTypeZh(g.type),type:"地標",desc:"",hours:"",price:"",tags:[],
-     coord:[parseFloat(g.lat),parseFloat(g.lon)],landmark:true});
+     coord:[g.lat,g.lng],landmark:true});
     renderAddPanel()})})
-  .catch(e=>{if(e.name!=="AbortError")box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>'})};
+  .catch(e=>{})};
  $("#addQ").addEventListener("input",()=>{clearTimeout(geoTimer);geoTimer=setTimeout(drawGeo,650)});
  $("#customAdd").onclick=()=>{const name=$("#customName").value.trim();if(!name){$("#customName").focus();return}
   addItemToTrip({name,city:trip.city,area:$("#customArea").value.trim(),category:"自訂地點",type:"自訂",

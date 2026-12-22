@@ -8709,6 +8709,26 @@
   "sourceUrl": "https://ifoodie.tw/restaurant/5ed4e0c48c906d485e7225e7-%E7%BE%8E%E9%9B%AA%E5%86%B0%E8%8F%93%E5%AE%A4"
  },
  {
+  "city": "台南",
+  "name": "無名早餐店",
+  "type": "美食",
+  "category": "早餐",
+  "area": "中西區金華路四段46號",
+  "desc": "中西區金華路上的無名早餐店（用戶指定加入）。",
+  "tags": [
+   "早餐",
+   "用戶指定"
+  ],
+  "hours": "未公布",
+  "price": "未公布",
+  "sourceUrl": "",
+  "rating": 4.1,
+  "reviews": 140,
+  "ratingDate": "2026-12-22",
+  "lat": 22.9972143,
+  "lng": 120.1944307
+ },
+ {
   "city": "嘉義",
   "name": "嘉義文化創意產業園區",
   "type": "景點",
