@@ -593,36 +593,106 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
   if(!name){const nq=q.match(/[?&]q=([^&]+)/);if(nq&&!/^-?\d/.test(nq[1])){try{name=decodeURIComponent(nq[1].replace(/\+/g," "))}catch(e){}}}
   if(lat==null&&!name)return null;
   return{name:name||"Google 地圖地點",lat,lng}}
+
+ function parseGoogleHtml(html,finalUrl){
+  const text=String(html||"");
+  let name="",lat=null,lng=null,addr="";
+  const cand=[finalUrl||"",text];
+  for(const src of cand){
+   if(!name){const pm=src.match(/\/maps\/place\/([^/@?"]+)/);if(pm){try{name=decodeURIComponent(pm[1].replace(/\+/g," "))}catch(e){}}}
+   const d=src.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||src.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);
+   if(d&&lat==null){lat=parseFloat(d[1]);lng=parseFloat(d[2])}
+  }
+  if(!name){const og=text.match(/property=["']og:title["'][^>]*content=["']([^"']+)["']/i)||text.match(/content=["']([^"']+)["'][^>]*property=["']og:title["']/i);
+   if(og)name=og[1].replace(/\s*[-–|].*$/,"").trim()}
+  if(!name){const t=text.match(/<title[^>]*>([^<]+)<\/title>/i);if(t)name=t[1].replace(/\s*[-–|].*$/,"").trim()}
+  const ogd=text.match(/property=["']og:description["'][^>]*content=["']([^"']+)["']/i);
+  if(ogd)addr=ogd[1].trim();
+  if(lat==null){const m=text.match(/(-?\d{2}\.\d{5,}),\s*(-?\d{3}\.\d{5,})/);if(m){lat=parseFloat(m[1]);lng=parseFloat(m[2])}}
+  if(lat==null||isNaN(lat)||isNaN(lng))return null;
+  return{name:name||"Google 地圖地點",lat,lng,addr}}
+ async function resolveShortLink(url,sig){
+  const enc=encodeURIComponent(url);
+  const proxies=[
+   "https://api.allorigins.win/raw?url="+enc,
+   "https://api.codetabs.com/v1/proxy?quest="+enc,
+   "https://corsproxy.io/?url="+enc,
+   "https://r.jina.ai/"+url,
+   "https://api.allorigins.win/get?url="+enc];
+  for(const px of proxies){
+   try{
+    const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),10000);
+    const onAbort=()=>ctl.abort();if(sig)sig.addEventListener("abort",onAbort,{once:true});
+    const r=await fetch(px,{signal:ctl.signal});clearTimeout(to);
+    if(sig)sig.removeEventListener("abort",onAbort);
+    if(!r.ok)continue;
+    let body=await r.text();
+    try{const j=JSON.parse(body);if(j&&j.contents)body=j.contents}catch(e){}
+    const parsed=parseGoogleHtml(body,r.url);
+    if(parsed)return parsed;
+   }catch(e){if(sig&&sig.aborted)throw e}
+  }
+  return null}
+ const CITY_BBOX={"台中":[23.9,120.4,24.4,121.0],"彰化":[23.75,120.25,24.15,120.75],"南投":[23.4,120.55,24.25,121.35],"雲林":[23.45,120.1,23.95,120.75],"嘉義":[23.2,120.1,23.65,120.85],"台南":[22.85,120.0,23.4,120.65],"高雄":[22.45,120.15,23.25,120.95],"屏東":[21.9,120.35,22.9,121.0]};
  const drawGeo=()=>{const q=($("#addQ").value||"").trim();const box=$("#geoResults");if(!box)return;
   if(q.length<2){box.innerHTML="";return}
   const gLink=parseGoogleLink(q);
-  if(gLink&&gLink.short){box.innerHTML='<p class="meta" style="margin:4px 2px"><b>這是 Google 短連結，網頁無法直接解析。</b>請在 Google 地圖開啟後複製完整連結再貼上，或直接打「店名＋地址」搜尋（例：無名早餐店 金華路四段46號）。</p>';return}
+  if(gLink&&gLink.short){
+   box.innerHTML='<p class="meta" style="margin:4px 2px">正在解析 Google 短連結…（最多約 10 秒）</p>';
+   if(geoCtl)geoCtl.abort();geoCtl=new AbortController();const sig2=geoCtl.signal;
+   const urlMatch=q.match(/https?:\/\/\S+/);const shortUrl=urlMatch?urlMatch[0]:q;
+   resolveShortLink(shortUrl,sig2).then(parsed=>{
+    if(sig2.aborted)return;
+    if(!parsed){box.innerHTML='<p class="meta" style="margin:4px 2px"><b>短連結解析失敗</b>（代理服務無回應）。請改貼 Google 地圖完整連結，或直接打「店名＋地址」搜尋（例：無名早餐店 金華路四段46號），也可用下方自訂地點加入。</p>';return}
+    const item={name:parsed.name,city:trip.city,area:parsed.addr||"Google 地圖短連結地點",category:"地標",type:"地標",desc:"",hours:"",price:"",tags:[],coord:[parsed.lat,parsed.lng],landmark:true};
+    box.innerHTML='<p class="meta" style="margin:4px 2px"><b>Google 短連結解析結果</b></p><button class="addres" data-glink="1"><span class="tag b">地標</span><b>'+esc(item.name)+'</b><span class="meta">'+esc(item.area)+'・座標 '+parsed.lat.toFixed(5)+", "+parsed.lng.toFixed(5)+'</span><span class="plus"><i data-lucide="plus"></i>'+act+'</span></button>';
+    icons();box.querySelector("[data-glink]").onclick=()=>{addItemToTrip(item);renderAddPanel()}})
+   .catch(e=>{});return}
   if(gLink&&(gLink.lat!=null)){const item={name:gLink.name,city:trip.city,area:"Google 地圖連結地點",category:"地標",type:"地標",desc:"",hours:"",price:"",tags:[],coord:[gLink.lat,gLink.lng],landmark:true};
    box.innerHTML='<p class="meta" style="margin:4px 2px"><b>Google 地圖連結</b></p><button class="addres" data-glink="1"><span class="tag b">地標</span><b>'+esc(item.name)+'</b><span class="meta">座標 '+gLink.lat.toFixed(5)+", "+gLink.lng.toFixed(5)+'</span><span class="plus"><i data-lucide="plus"></i>'+act+'</span></button>';
    icons();box.querySelector("[data-glink]").onclick=()=>{addItemToTrip(item);renderAddPanel()};return}
   const query=(gLink&&gLink.name)?gLink.name:q;
   box.innerHTML='<p class="meta" style="margin:4px 2px">地圖地標搜尋中…</p>';
   if(geoCtl)geoCtl.abort();geoCtl=new AbortController();const sig=geoCtl.signal;
-  const nomUrl="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=15&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(trip.city+" "+query);
+  const stripped=query.replace(/(分店|店)$/,"").trim();
+  const queries=[...new Set([query,trip.city+" "+query,stripped].filter(Boolean))];
+  const fetchNom=qq=>fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=10&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(qq),{signal:sig,headers:{"Accept-Language":"zh-TW"}})
+   .then(r=>{if(!r.ok)throw 0;return r.json()})
+   .then(raw=>raw.map(g=>({name:(g.name||g.display_name.split(",")[0]).trim(),addr:g.display_name,type:g.type,lat:parseFloat(g.lat),lng:parseFloat(g.lon),src:"OSM"})))
+   .catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
+  const pNom=Promise.all(queries.map(fetchNom)).then(rs=>rs.every(r=>r===null)?null:rs.flatMap(r=>r||[]));
   const phoUrl="https://photon.komoot.io/api/?limit=8&lang=zh&bbox=119.3,21.8,122.1,25.4&q="+encodeURIComponent(trip.city+" "+query);
-  const pNom=fetch(nomUrl,{signal:sig,headers:{"Accept-Language":"zh-TW"}}).then(r=>{if(!r.ok)throw 0;return r.json()})
-   .then(raw=>raw.map(g=>({name:(g.name||g.display_name.split(",")[0]).trim(),addr:g.display_name,type:g.type,lat:parseFloat(g.lat),lng:parseFloat(g.lon),src:"OSM"}))).catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
   const pPho=fetch(phoUrl,{signal:sig}).then(r=>{if(!r.ok)throw 0;return r.json()})
    .then(j=>(j.features||[]).map(f=>{const p=f.properties||{},c=(f.geometry&&f.geometry.coordinates)||[];
     const addr=[p.street&&(p.street+(p.housenumber||"")),p.district,p.city,p.state,p.country].filter(Boolean).join("，");
     return{name:(p.name||addr||"地標").trim(),addr:addr||p.name||"",type:p.osm_value||p.type||"",lat:c[1],lng:c[0],src:"Photon"}})
     .filter(g=>g.lat!=null&&g.lng!=null)).catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
-  Promise.all([pNom,pPho]).then(([nom,pho])=>{
-   if(nom===null&&pho===null){box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>';return}
-   let all=[...(nom||[]),...(pho||[])];
+  const bb=CITY_BBOX[trip.city]||[21.8,119.3,25.4,122.1];
+  const escRe=stripped.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  const ovQ=`[out:json][timeout:8];(node["name"~"${escRe}"](${bb.join(",")});way["name"~"${escRe}"](${bb.join(",")}););out center 15 tags;`;
+  const pOv=(()=>{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),9000);
+   const onA=()=>ctl.abort();sig.addEventListener("abort",onA,{once:true});
+   return fetch("https://overpass-api.de/api/interpreter",{method:"POST",signal:ctl.signal,
+    headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"data="+encodeURIComponent(ovQ)})
+   .then(r=>{clearTimeout(to);if(!r.ok)throw 0;return r.json()})
+   .then(j=>(j.elements||[]).map(e=>{const t=e.tags||{},c=e.center||e;
+    const addr=[t["addr:full"],t["addr:city"],t["addr:district"],t["addr:street"]&&(t["addr:street"]+(t["addr:housenumber"]||""))].filter(Boolean).join("，");
+    return{name:(t.name||"地標").trim(),addr:addr||trip.city,type:t.amenity||t.shop||t.tourism||t.leisure||"",lat:c.lat,lng:c.lon,src:"Overpass"}})
+    .filter(g=>g.lat!=null&&g.lng!=null))
+   .catch(e=>{clearTimeout(to);if(sig.aborted)throw e;return null})})();
+  Promise.all([pNom,pPho,pOv]).then(([nom,pho,ov])=>{
+   if(nom===null&&pho===null&&ov===null){box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>';return}
+   let all=[...(nom||[]),...(pho||[]),...(ov||[])];
    const bodyNames=new Set(all.filter(g=>!GEO_DEMOTE.has(g.type)).map(g=>g.name));
    all=all.filter(g=>!(GEO_DEMOTE.has(g.type)&&bodyNames.has(g.name)));
    const seen=new Set(),list=[];
-   all.sort((a,b)=>(GEO_DEMOTE.has(a.type)?1:0)-(GEO_DEMOTE.has(b.type)?1:0));
+   const inCity=g=>g.lat>=bb[0]&&g.lat<=bb[2]&&g.lng>=bb[1]&&g.lng<=bb[3];
+   const score=g=>(g.name===query||g.name===stripped?0:g.name.includes(stripped)?1:2)*10+(inCity(g)?0:3)+(GEO_DEMOTE.has(g.type)?5:0);
+   all.sort((a,b)=>score(a)-score(b));
    for(const g of all){const k=g.name+"|"+g.lat.toFixed(3)+"|"+g.lng.toFixed(3);
     if(seen.has(k))continue;seen.add(k);list.push(g);if(list.length>=8)break}
    if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改打「店名＋地址」，或用下方自訂地點加入。</p>';return}
-   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OpenStreetMap＋Photon）</b></p>'+list.map((g,i)=>
+   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OSM＋Photon＋Overpass）</b></p>'+list.map((g,i)=>
     `<button class="addres" data-geo="${i}"><span class="tag b">${esc(geoTypeZh(g.type))}</span><b>${esc(g.name)}</b>
      <span class="meta">${esc(g.addr)}</span>
      <span class="plus"><i data-lucide="plus"></i>${act}</span></button>`).join("");
