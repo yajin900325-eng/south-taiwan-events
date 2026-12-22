@@ -446,7 +446,7 @@ function poolFor(idx,city,date){const inCity=PLACES.filter(p=>p.city===city&&!cl
  if(idx===2)return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p)&&!isDessert(p));
  if(idx===4)return inCity.filter(p=>p.type==="美食"&&isDessert(p));
  return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p))}
-function itemCoord(item){const c=coordOf(item.city,item.area||item.venue||"");const h=hash(item.name||item.title||"");
+function itemCoord(item){if(item.coord)return item.coord;const c=coordOf(item.city,item.area||item.venue||"");const h=hash(item.name||item.title||"");
  return[c[0]+(((h%100)/100)-.5)*.016,c[1]+((((h>>7)%100)/100)-.5)*.016]}
 function pickStop(idx,prevCoord,used,lockedItem){if(lockedItem)return lockedItem;
  let pool=poolFor(idx,trip.city,trip.date).filter(p=>!used.has(plId(p)));
@@ -517,8 +517,8 @@ function renderTrip(){if(!trip.date)trip.date=nearestSaturday();
  renderAddPanel();renderTripBody()}
 function addItemToTrip(item){const posEl=$("#addPos");const pos=posEl?posEl.value:"end";
  const isEv=!!item.title;
- const label=item.custom?"自訂地點":isEv?"活動":item.type==="景點"?"景點":isBreakfast(item)?"早餐":"美食";
- const icon=item.custom?"map-pin":isEv?"calendar-days":item.type==="景點"?"camera":"utensils";
+ const label=item.landmark?"地標":item.custom?"自訂地點":isEv?"活動":item.type==="景點"?"景點":isBreakfast(item)?"早餐":"美食";
+ const icon=item.landmark?"landmark":item.custom?"map-pin":isEv?"calendar-days":item.type==="景點"?"camera":"utensils";
  const stop={item,locked:false,removed:false,dur:isEv?90:item.type==="景點"?90:60,fixed:false,startMin:null,label,icon};
  if(pos==="end")trip.stops.push(stop);else trip.stops.splice(+pos,0,stop);
  computeLegs();const t=document.createElement("div");t.className="toast";t.textContent="已加入行程："+(item.title||item.name);
@@ -527,9 +527,9 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  if(!trip.addOpen){el.innerHTML="";return}
  const posOpts=trip.stops.map((s,i)=>`<option value="${i}">插在第 ${i+1} 站前（${esc(s.item?(s.item.title||s.item.name):"已移除")}）</option>`).join("");
  el.innerHTML=`<div class="addpanel"><h3><i data-lucide="plus"></i>新增地點</h3>
- <div class="addrow"><div class="search"><i data-lucide="search"></i><input id="addQ" type="search" placeholder="搜尋景點、美食或當日活動" aria-label="搜尋要加入的地點"></div>
+ <div class="addrow"><div class="search"><i data-lucide="search"></i><input id="addQ" type="search" placeholder="打地點名稱搜尋地標，或搜尋景點美食活動" aria-label="搜尋要加入的地點"></div>
  <label style="font-weight:700;font-size:14px">插入位置 <select id="addPos"><option value="end">加到最後</option>${posOpts}</select></label></div>
- <div class="addresults" id="addResults"></div>
+ <div class="addresults" id="addResults"></div><div class="addresults" id="geoResults"></div>
  <div class="custombox"><h3><i data-lucide="pencil"></i>自訂地點</h3>
  <div class="addrow"><input type="text" id="customName" placeholder="地點名稱（必填）" aria-label="自訂地點名稱" style="flex:1 1 170px">
  <input type="text" id="customArea" placeholder="區域／地址（例：東區文化路）" aria-label="自訂地點區域或地址" style="flex:1 1 190px">
@@ -547,13 +547,33 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
    <b>${esc(isEv?it.title:it.name)}</b>
    <span class="meta">${esc(it.city)}・${esc(isEv?(it.venue||""):it.area||"")}${!isEv&&it.rating?"・★"+it.rating:""}${isEv?"・"+esc(it.timeText||""):""}</span>
    <span class="plus"><i data-lucide="plus"></i>加入</span></button>`;
-  $("#addResults").innerHTML=(evs.map(e=>row(e,true)).join("")+pls.map(p=>row(p,false)).join(""))
+  $("#addResults").innerHTML='<p class="meta" style="margin:4px 2px"><b>資料庫景點美食與當日活動</b></p>'+(evs.map(e=>row(e,true)).join("")+pls.map(p=>row(p,false)).join(""))
    ||'<div class="empty">找不到，換個關鍵字或用下方自訂地點</div>';
   icons();
   $$("#addResults [data-add]").forEach(b=>b.onclick=()=>{const[k,id]=b.dataset.add.split(/:(.+)/);
    const item=k==="e"?EVENTS.find(e=>evId(e)===id):PLACES.find(p=>plId(p)===id);
    if(item){addItemToTrip(item);renderAddPanel()}})};
  $("#addQ").addEventListener("input",draw);draw();
+ let geoTimer=null,geoCtl=null;
+ const drawGeo=()=>{const q=($("#addQ").value||"").trim();const box=$("#geoResults");if(!box)return;
+  if(q.length<2){box.innerHTML="";return}
+  box.innerHTML='<p class="meta" style="margin:4px 2px">地圖地標搜尋中…</p>';
+  if(geoCtl)geoCtl.abort();geoCtl=new AbortController();
+  const url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=8&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(trip.city+" "+q);
+  fetch(url,{signal:geoCtl.signal,headers:{"Accept-Language":"zh-TW"}}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(list=>{if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改用下方自訂地點加入。</p>';return}
+   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OpenStreetMap）</b></p>'+list.map((g,i)=>
+    `<button class="addres" data-geo="${i}"><span class="tag b">地標</span><b>${esc(g.name||g.display_name.split(",")[0])}</b>
+     <span class="meta">${esc(g.display_name)}${g.type?"・"+esc(g.type):""}</span>
+     <span class="plus"><i data-lucide="plus"></i>加入</span></button>`).join("");
+   icons();
+   box.querySelectorAll("[data-geo]").forEach(b=>b.onclick=()=>{const g=list[+b.dataset.geo];
+    addItemToTrip({name:g.name||g.display_name.split(",")[0],city:trip.city,area:g.display_name,
+     category:g.type||"地標",type:"地標",desc:g.display_name,hours:"",price:"",tags:[],
+     coord:[parseFloat(g.lat),parseFloat(g.lon)],landmark:true});
+    renderAddPanel()})})
+  .catch(e=>{if(e.name!=="AbortError")box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>'})};
+ $("#addQ").addEventListener("input",()=>{clearTimeout(geoTimer);geoTimer=setTimeout(drawGeo,650)});
  $("#customAdd").onclick=()=>{const name=$("#customName").value.trim();if(!name){$("#customName").focus();return}
   addItemToTrip({name,city:trip.city,area:$("#customArea").value.trim(),category:"自訂地點",type:"自訂",
    desc:"自訂地點（座標為區域估算）",hours:"",price:"",tags:[],custom:true});
