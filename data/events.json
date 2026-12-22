@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-21T12:02:17+08:00",
- "windowStart": "2026-12-21",
- "windowEnd": "2027-01-03",
+ "updatedAt": "2026-12-22T08:36:56+08:00",
+ "windowStart": "2026-12-22",
+ "windowEnd": "2027-01-04",
  "counts": {
   "台中": 17,
   "彰化": 18,
@@ -1048,22 +1048,6 @@
    "venue": "內惟藝術中心",
    "feeText": null,
    "description": "「內惟藝術中心」，一座由內惟向城市開放的新型態藝術中心。透過與多元藝術體驗之互動，啟動「生活藝術‧藝術生活」城市文化新樣態。在這個場域中，透過社區導向的對話式藝術、當代影像與經典電影、藝術修復與診療等機能，開展出一個親子互動共學的公共生活與生活美學空間。以跨域、跨世代、跨族群「跨",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": []
-  },
-  {
-   "title": "乘浪上港特展",
-   "city": "高雄",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "10:00 開始",
-   "venue": "紅毛港文化園區",
-   "feeText": "優惠票+49;團體優待票+79;全票+99",
-   "description": "展示館透過充滿創意的展示手法與體驗設計，讓來到紅毛港園區參訪的鄉親和遊客能夠在此緬懷先民胼手胝足的開創精神，並穿梭時空體會從純樸年代發展到現今的海洋生活各類風貌。",
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
@@ -2569,6 +2553,25 @@
    "timeText": "週二至週四、週日10:30-17:30；週五、週六10:30-20:00；週一休館",
    "title": "痕跡之外－洪怡晴、沈美玲雙個展",
    "venue": "高雄市文化中心至上館"
+  },
+  {
+   "title": "希望盛典・新・英雄再現",
+   "city": "高雄",
+   "category": "音樂",
+   "startDate": "2027-01-04",
+   "endDate": "2027-01-04",
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": "1000、800、500",
+   "description": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ]
   },
   {
    "category": "市集",
