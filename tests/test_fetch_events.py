@@ -88,4 +88,12 @@ with tempfile.TemporaryDirectory() as td:
     check("無暫存檔殘留", list(Path(td).glob("*.tmp")) == [])
 
 print(f"\n{passed} passed, {failed} failed")
-raise SystemExit(1 if failed else 0)
+if __name__ == "__main__":
+    raise SystemExit(1 if failed else 0)
+elif failed:
+    raise AssertionError(f"{failed} checks failed")
+
+import unittest as _unittest
+class FetchEventsChecks(_unittest.TestCase):
+    def test_all_checks_passed(self):
+        self.assertEqual(failed, 0)
