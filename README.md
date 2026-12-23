@@ -45,3 +45,13 @@
   需不定期補新種子進 `data/curated.json`（每週一人工補卡司、節目表與新店家）
 - 標示「第三方整理」者出發前請點來源再確認；費用查不到顯示「未公布」
 - 座標只有來源提供時才標已驗證，其餘為行政區／城市中心概略位置，不用於精確導航
+
+## 效能與模組（第九階段）
+
+- `index.html` 只留結構與 SEO meta；樣式 `styles.css`、主程式 `app.js`、
+  行程規劃 `trip-planner.js`、收藏儲存分享 `library.js`、圖示子集 `icons.js`
+  （取代 529KB Lucide CDN 全包），皆相對路徑、GitHub Pages 子目錄相容
+- Leaflet／markercluster 開地圖時才載入、Sortable 進一日遊才載入，
+  固定版本並加 SRI 完整性驗證；GSAP 已移除，動畫改原生 Web Animations
+- 活動與景點美食分批渲染（每批 60），「載入更多」只附加不重建 DOM
+- 資料以 `cache: no-cache` 重新驗證（ETag），每日更新不被舊快取遮住
