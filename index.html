@@ -161,6 +161,19 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 .datepick{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14px;color:var(--muted)}
 .datepick input[type=date]{min-height:44px;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font:inherit;background:#fff;color:var(--ink)}
 .daterange{color:var(--muted);font-size:13.5px;margin:8px 2px 0}
+.trip-settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;width:100%}
+.trip-settings label{flex-direction:column;align-items:stretch!important;gap:5px}
+.trip-settings input,.trip-settings select{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font:inherit;background:#fff;width:100%;min-width:0}
+.trip-group{width:100%}.trip-group h3{margin:4px 0 7px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.trip-summary{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:15px;margin-top:14px;box-shadow:var(--shadow)}
+.trip-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:9px}
+.trip-stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.trip-stat b{display:block;font-size:17px;overflow-wrap:anywhere}.trip-stat span{font-size:12.5px;color:var(--muted);font-weight:700}
+.issue{border-radius:13px;padding:10px 13px;margin-top:9px;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.issue.time{background:#fbeeee;color:#8a3b3b}.issue.hours-unknown{background:var(--yellow-l);color:#7a5f22}
+.issue.transport{background:var(--blue-l);color:#3d5a6e}.issue.budget{background:var(--pink-l);color:#7c4a68}
+.reason{font-size:13.5px;color:var(--teal);font-weight:700;margin-top:7px;overflow-wrap:anywhere}
+@media(max-width:640px){.trip-settings{grid-template-columns:1fr 1fr}.trip-stats{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.cal{grid-template-columns:repeat(8,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.wrap{padding:0 12px 80px}header.hero{padding:20px 16px}.cal{grid-template-columns:repeat(5,1fr)}
 .tabs button{padding:10px 13px}.route-controls select{flex:1}}
@@ -193,6 +206,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.2/Sortable.min.js"></script>
+<script src="trip-planner.js"></script>
 <script>
 "use strict";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -611,7 +625,24 @@ $$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
  setTimeout(()=>{if(map){try{map.invalidateSize()}catch(e){}}},250)}
 /* ---------- day trip ---------- */
 const TRANSPORTS=[["car","開車","car"],["scooter","機車","bike"],["transit","大眾運輸","bus"],["walk","步行","footprints"]];
-let trip={city:"嘉義",date:null,transport:"car",stops:[],legs:[],autoShift:true,addOpen:false,replaceIdx:null};
+let trip={city:"嘉義",cities:["嘉義"],date:null,transport:"car",stops:[],legs:[],autoShift:true,addOpen:false,replaceIdx:null,
+ startPlace:"",endPlace:"",startTime:"08:00",endTime:"20:00",budget:1500,people:2,
+ spotPrefs:[],foodPrefs:[],meals:{breakfast:true,lunch:true,dinner:true},favFirst:true,pace:"moderate",seed:0,plan:null};
+const SPOT_PREFS=["室內","遮蔭","好拍照","博物館","自然","老街","親子","夜景"];
+const FOOD_PREFS=["小吃","咖啡甜點","早餐","海鮮","甜點","夜市"];
+function tripPoint(text){const t=(text||"").trim();
+ const city=CITIES.find(c=>t.includes(c))||trip.cities[0]||trip.city;
+ const pseudo={name:t||city+"市中心",city,area:t};
+ const ci=coordInfo(pseudo);
+ return{coord:ci.coord,level:ci.level,label:ci.label,name:t||city+"市中心（概略）"}}
+function tripSettings(){return{cities:trip.cities.slice(),city:trip.city,date:trip.date,
+ startTime:trip.startTime,endTime:trip.endTime,transport:trip.transport,
+ budgetPerPerson:trip.budget===""?null:trip.budget,people:trip.people,
+ spotPrefs:trip.spotPrefs,foodPrefs:trip.foodPrefs,meals:trip.meals,
+ favFirst:trip.favFirst,pace:trip.pace,seed:trip.seed,holidays:HOLIDAYS,
+ startPoint:tripPoint(trip.startPlace),endPoint:tripPoint(trip.endPlace||trip.startPlace)}}
+const tripHelpers={coordInfo,idOf:it=>it.title?evId(it):plId(it),
+ isFav:it=>favs.has(it.title?evId(it):plId(it))};
 const STOP_DEFS=[["早餐","croissant",60],["上午景點","camera",90],["午餐","utensils",75],["下午景點","landmark",105],["咖啡甜點","coffee",60],["晚餐／晚間活動","moon-star",105]];
 function stopMeta(s,i){if(s&&s.label)return[s.label,s.icon||"map-pin",s.dur||60];
  const d=STOP_DEFS[Math.min(i,5)];return[d[0],d[1],(s&&s.dur)||d[2]]}
@@ -619,102 +650,148 @@ function stopDur(s,i){return (s&&s.dur)||STOP_DEFS[Math.min(i,5)][2]}
 const GEO_TYPE_ZH={attraction:"景點",museum:"博物館",gallery:"藝廊",restaurant:"餐廳",cafe:"咖啡廳",fast_food:"速食店",bar:"酒吧",pub:"酒吧",bakery:"烘焙店",marketplace:"市集",park:"公園",garden:"花園",zoo:"動物園",aquarium:"水族館",theme_park:"遊樂園",viewpoint:"觀景點",castle:"古蹟",ruins:"遺跡",monument:"紀念碑",memorial:"紀念地",artwork:"公共藝術",hotel:"旅館",hostel:"青年旅館",guest_house:"民宿",camp_site:"露營區",beach:"海灘",peak:"山峰",waterfall:"瀑布",lake:"湖泊",river:"河川",island:"島嶼",station:"車站",bus_station:"客運站",ferry_terminal:"渡輪碼頭",aerodrome:"機場",school:"學校",university:"大學",college:"學院",library:"圖書館",theatre:"劇場",cinema:"電影院",stadium:"體育場",sports_centre:"運動中心",place_of_worship:"宗教場所",townhall:"公所",hospital:"醫院",pharmacy:"藥局",shop:"商店",supermarket:"超市",convenience:"超商",mall:"購物中心",department_store:"百貨公司",bicycle_rental:"自行車租賃站",bicycle_parking:"自行車停車處",parking:"停車場",atm:"提款機",vending_machine:"販賣機",charging_station:"充電站",bus_stop:"公車站牌",bench:"長椅",toilets:"洗手間",post_office:"郵局",bank:"銀行",police:"警察局",fire_station:"消防局",administrative:"行政區",city:"城市",town:"鄉鎮",village:"村里",suburb:"市郊",neighbourhood:"街區",hamlet:"聚落",yes:"地標",building:"建築物",house:"建築物",commercial:"商業區",retail:"商業區",industrial:"工業區",residential:"住宅區"};
 const GEO_DEMOTE=new Set(["bicycle_rental","bicycle_parking","parking","atm","vending_machine","charging_station","bus_stop","bench","toilets","waste_basket","post_box","telephone","drinking_water"]);
 function geoTypeZh(t){if(!t)return"地標";if(/[\u4e00-\u9fff]/.test(t))return t;return GEO_TYPE_ZH[t]||"地標"}
-function computeTimes(){const times=[];let clock=8*60,first=true;
+function computeTimes(){const times=[];
+ let clock=TripPlanner?TripPlanner.parseClock(trip.startTime)||480:480;
  trip.stops.forEach((s,i)=>{if(!s.item||s.removed){times.push(clock);return}
   const leg=trip.legs.find(l=>l.to===i);
-  const arrival=first?clock:clock+(leg?leg.min:0);
-  const start=(s.fixed&&s.startMin!=null)?s.startMin:arrival;
-  times.push(start);clock=start+stopDur(s,i);first=false});
+  const arrival=clock+(leg?leg.min:0);
+  let start=arrival;
+  if(s.fixed&&s.startMin!=null)start=s.startMin;
+  else{if(s.desiredStart!=null)start=Math.max(start,s.desiredStart);
+   if(s.fixedStart!=null)start=Math.max(start,s.fixedStart)}
+  times.push(start);clock=start+stopDur(s,i)});
  return times}
 function freezeAfter(idx){const times=computeTimes();
  trip.stops.forEach((s,j)=>{if(j>idx&&s.item&&!s.removed){s.fixed=true;s.startMin=times[j]}})}
 function nearestSaturday(){const t=todayStr();let d=t;for(let i=0;i<14;i++){if(parseD(d).getDay()===6)return d;d=addDays(d,1)}return t}
-function closedOn(p,date){const wd="日一二三四五六"[parseD(date).getDay()];const h=p.hours||"";
- return new RegExp(`週${wd}[^，。]*?(公休|休館|休息|店休)`).test(h)||new RegExp(`(公休|休館|休息|店休)[^，。]*?週${wd}`).test(h)}
 function isBreakfast(p){return /早餐|早點/.test(p.category||"")||(p.tags||[]).includes("早餐")}
 function isDessert(p){return /咖啡|甜點|冰|飲料|豆花|茶/.test(p.category||"")}
-function poolFor(idx,city,date){const inCity=PLACES.filter(p=>p.city===city&&!closedOn(p,date));
- if(idx>=6)return inCity;
- if(idx===0)return inCity.filter(p=>p.type==="美食"&&isBreakfast(p));
- if(idx===1||idx===3)return inCity.filter(p=>p.type==="景點");
- if(idx===2)return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p)&&!isDessert(p));
- if(idx===4)return inCity.filter(p=>p.type==="美食"&&isDessert(p));
- return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p))}
 function itemCoord(item){return coordInfo(item).coord}
+function slotKindOf(s,i){if(s&&s.meal)return s.meal;
+ const label=(s&&s.label)||STOP_DEFS[Math.min(i,5)][0];
+ if(/早餐/.test(label))return"breakfast";if(/午餐/.test(label))return"lunch";
+ if(/晚餐/.test(label))return"dinner";if(/咖啡|甜點/.test(label))return"dessert";
+ return"spot"}
 function pickStop(idx,prevCoord,used,lockedItem){if(lockedItem)return lockedItem;
- let pool=poolFor(idx,trip.city,trip.date).filter(p=>!used.has(plId(p)));
- if(idx===5){const evs=windowEvents().filter(e=>e.city===trip.city&&e.startDate<=trip.date&&trip.date<=e.endDate&&/1[7-9]:|2[0-2]:/.test(e.timeText||""));
-  if(evs.length&&Math.random()<.75)return evs.sort((a,b)=>score(b)-score(a))[0]}
- if(!pool.length)pool=PLACES.filter(p=>p.city===trip.city&&!used.has(plId(p)));
- const scored=pool.map(p=>{const dd=prevCoord?haversine(prevCoord,itemCoord(p)):0;const d=dd==null?15:dd;
-  let s=(p.rating||4)*10+Math.min(p.reviews||0,3000)/300+(favs.has(plId(p))?60:0)-d*6+Math.random()*14;
-  if(idx===3&&(p.tags||[]).some(t=>t==="室內"||t==="遮蔭"))s+=18;
-  return{p,s,d}}).sort((a,b)=>b.s-a.s);
- return scored[0]?scored[0].p:null}
-function generateTrip(keepLocked=true){const old=trip.stops;const used=new Set();trip.stops=[];let prev=null;
- for(let i=0;i<6;i++){const locked=keepLocked&&old[i]&&old[i].locked?old[i].item:null;
-  if(locked)used.add(locked.title?evId(locked):plId(locked));
-  const item=pickStop(i,prev,used,locked);
-  if(item)used.add(item.title?evId(item):plId(item));
-  trip.stops.push({item,locked:!!locked,removed:false,dur:STOP_DEFS[i][2],fixed:false,startMin:null,label:null,icon:null});
-  if(item)prev=itemCoord(item)}
+ if(!window.TripPlanner)return null;
+ const cur=trip.stops[idx];
+ const r=TripPlanner.pickReplacement({places:PLACES,settings:tripSettings(),
+  helpers:tripHelpers,used,prevCoord,
+  slot:{kind:slotKindOf(cur,idx),dur:stopDur(cur,idx)}});
+ if(r&&cur){cur.reason=r.reason;cur.desiredStart=null;cur.fixedStart=null;cur.meal=
+  ["breakfast","lunch","dinner"].includes(slotKindOf(cur,idx))?slotKindOf(cur,idx):cur.meal}
+ return r?r.item:null}
+function generateTrip(keepLocked=true){
+ if(!window.TripPlanner){trip.stops=[];trip.plan=null;return}
+ const locked=keepLocked?trip.stops.filter(s=>s.locked&&s.item&&!s.removed)
+  .map(s=>({item:s.item,label:s.label,icon:s.icon,dur:s.dur,meal:s.meal,
+   fixedStart:s.fixedStart,desiredStart:s.desiredStart,reason:s.reason})):[];
+ const result=TripPlanner.planTrip({places:PLACES,events:EVENTS,
+  settings:tripSettings(),helpers:tripHelpers,lockedStops:locked});
+ trip.plan=result;
+ trip.stops=result.stops.map(s=>({item:s.item,locked:!!s.locked,removed:false,
+  dur:s.dur,fixed:false,startMin:null,label:s.label,icon:s.icon,meal:s.meal||null,
+  fixedStart:s.fixedStart!=null?s.fixedStart:null,
+  desiredStart:s.desiredStart!=null?s.desiredStart:null,
+  reason:s.reason||"",priority:s.priority||50}));
+ trip.legs=result.legs;
  computeLegs()}
-async function legEstimate(a,b){const ca=itemCoord(a),cb=itemCoord(b);
- const bothVerified=coordInfo(a).level==="verified"&&coordInfo(b).level==="verified";
- if(!ca||!cb)return{min:15,km:0,label:"位置待確認，通勤為粗估值"};
- const straight=haversine(ca,cb);
- const fallback=(speed,label)=>({min:Math.max(3,Math.round(straight*1.35/speed*60)),km:straight*1.35,label});
- if(!bothVerified)return fallback(trip.transport==="walk"?4.5:trip.transport==="transit"?22:32,
-  "估算值（概略位置，未用精確路線計算）");
- if(trip.transport==="transit")return fallback(22,"大眾運輸估算值");
+function pointOf(x){if(!x)return{coord:null,level:"unknown"};
+ if(x.coord&&x.level)return x;return coordInfo(x)}
+async function legEstimate(a,b){const pa=pointOf(a),pb=pointOf(b);
+ const sync=TripPlanner.travelEstimate(pa,pb,trip.transport,tripHelpers);
+ const bothVerified=pa.level==="verified"&&pb.level==="verified";
+ /* OSRM 僅開車/步行且真實座標；機車與大眾運輸用各自估算，不以開車冒充 */
+ if(!bothVerified||trip.transport==="scooter"||trip.transport==="transit")return sync;
  const profile=trip.transport==="walk"?"foot":"driving";
  try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),6000);
-  const r=await fetch(`https://router.project-osrm.org/route/v1/${profile}/${ca[1]},${ca[0]};${cb[1]},${cb[0]}?overview=false`,{signal:ctl.signal});
+  const r=await fetch(`https://router.project-osrm.org/route/v1/${profile}/${pa.coord[1]},${pa.coord[0]};${pb.coord[1]},${pb.coord[0]}?overview=false`,{signal:ctl.signal});
   clearTimeout(to);if(!r.ok)throw 0;const j=await r.json();const route=j.routes&&j.routes[0];
-  if(route)return{min:Math.max(2,Math.round(route.duration/60)),km:route.distance/1000,
-   label:(trip.transport==="scooter"?"機車（以開車路線估算）":trip.transport==="walk"?"步行路線":"開車路線")+"・估算值"};
+  if(route)return{min:Math.max(2,Math.round(route.duration/60)),km:route.distance/1000,known:true,
+   label:(trip.transport==="walk"?"步行路線":"開車路線")+"・估算值"};
  }catch(e){}
- return fallback(trip.transport==="walk"?4.5:32,"直線距離估算值")}
-function syncLeg(a,b){const ca=itemCoord(a),cb=itemCoord(b);
- if(!ca||!cb)return{min:15,km:0,label:"位置待確認，通勤為粗估值"};
- const straight=haversine(ca,cb);
- const speed=trip.transport==="walk"?4.5:trip.transport==="transit"?22:32;
- const approx=coordInfo(a).level!=="verified"||coordInfo(b).level!=="verified";
- return{min:Math.max(3,Math.round(straight*1.35/speed*60)),km:straight*1.35,
-  label:approx?"估算值（概略位置）":trip.transport==="transit"?"大眾運輸估算值":"直線距離估算值"}}
-async function computeLegs(){const active=trip.stops.map((s,i)=>({...s,i})).filter(s=>s.item&&!s.removed);
- trip.legs=active.slice(1).map((s,k)=>({to:s.i,...syncLeg(active[k].item,s.item)}));
+ return sync}
+function syncLeg(a,b){return TripPlanner.travelEstimate(pointOf(a),pointOf(b),trip.transport,tripHelpers)}
+function legPairs(){const active=trip.stops.map((s,i)=>({item:s.item,i})).filter(x=>x.item&&!trip.stops[x.i].removed);
+ const pairs=[];let prev=tripPoint(trip.startPlace),prevName="出發地點";
+ active.forEach(x=>{pairs.push({from:prev,to:x.i,item:x.item,fromName:prevName});
+  prev=x.item;prevName=x.item.title||x.item.name});
+ pairs.push({from:prev,to:trip.stops.length,item:tripPoint(trip.endPlace||trip.startPlace),fromName:prevName});
+ return pairs}
+async function computeLegs(){const pairs=legPairs();
+ trip.legs=pairs.map(pr=>({to:pr.to,fromName:pr.fromName,...syncLeg(pr.from,pr.item)}));
  if(state.tab==="trip")renderTripBody();
- const refined=await Promise.all(active.slice(1).map(async(s,k)=>({to:s.i,...await legEstimate(active[k].item,s.item)})));
+ const refined=await Promise.all(pairs.map(async pr=>({to:pr.to,fromName:pr.fromName,
+  ...await legEstimate(pr.from,pr.item)})));
  trip.legs=refined;
  if(state.tab==="trip")renderTripBody()}
 function fmtTime(mins){return String(Math.floor(mins/60)%24).padStart(2,"0")+":"+String(mins%60).padStart(2,"0")}
 function renderTrip(){if(!trip.date)trip.date=nearestSaturday();
  if(!trip.stops.length)generateTrip(false);
+ const chipGroup=(title,inner)=>`<div class="trip-group"><h3>${title}</h3><div class="chips">${inner}</div></div>`;
  $("#main").innerHTML=`<div class="route-controls">
- <label>城市 <select id="tripCity">${CITIES.map(c=>`<option ${c===trip.city?"selected":""}>${c}</option>`).join("")}</select></label>
- <label>日期 <select id="tripDate">${Array.from({length:14},(_,i)=>{const d=addDays(todayStr(),i);
-   return `<option value="${d}" ${d===trip.date?"selected":""}>${fmtD(d)}</option>`}).join("")}</select></label>
+ <div class="trip-group"><h3>旅遊縣市（可多選）</h3><div class="chips">${CITIES.map(c=>
+   `<button class="chip" data-trip-city="${c}" aria-pressed="${trip.cities.includes(c)}">${c}</button>`).join("")}</div></div>
+ <div class="trip-settings">
+ <label>旅遊日期 <input type="date" id="tripDate" value="${trip.date}"></label>
+ <label>出發地點 <input type="text" id="tripStartPlace" value="${esc(trip.startPlace)}" placeholder="例：嘉義火車站（空白＝縣市中心概略）"></label>
+ <label>結束地點 <input type="text" id="tripEndPlace" value="${esc(trip.endPlace)}" placeholder="空白＝同出發地點"></label>
+ <label>出發時間 <input type="time" id="tripStartTime" value="${trip.startTime}"></label>
+ <label>預計結束 <input type="time" id="tripEndTime" value="${trip.endTime}"></label>
+ <label>每人預算（元） <input type="number" id="tripBudget" min="0" step="100" value="${trip.budget}" placeholder="空白＝不設限"></label>
+ <label>旅遊人數 <input type="number" id="tripPeople" min="1" max="30" value="${trip.people}"></label>
+ </div>
+ ${chipGroup("交通方式",TRANSPORTS.map(([k,l,ic])=>
+   `<button class="chip" data-transport="${k}" aria-pressed="${trip.transport===k}"><i data-lucide="${ic}"></i>${l}</button>`).join(""))}
+ ${chipGroup("行程模式",[["leisure","悠閒"],["moderate","適中"],["compact","緊湊"]].map(([k,l])=>
+   `<button class="chip" data-pace="${k}" aria-pressed="${trip.pace===k}">${l}</button>`).join(""))}
+ ${chipGroup("餐食安排",[["breakfast","早餐"],["lunch","午餐"],["dinner","晚餐"]].map(([k,l])=>
+   `<button class="chip" data-meal="${k}" aria-pressed="${trip.meals[k]}">${l}</button>`).join("")+
+   `<button class="chip" data-favfirst aria-pressed="${trip.favFirst}">收藏優先</button>`)}
+ ${chipGroup("景點偏好",SPOT_PREFS.map(x=>
+   `<button class="chip" data-spot-pref="${x}" aria-pressed="${trip.spotPrefs.includes(x)}">${x}</button>`).join(""))}
+ ${chipGroup("美食偏好",FOOD_PREFS.map(x=>
+   `<button class="chip" data-food-pref="${x}" aria-pressed="${trip.foodPrefs.includes(x)}">${x}</button>`).join(""))}
  <button class="btn primary" id="genBtn"><i data-lucide="sparkles"></i>生成路線</button>
  <button class="btn" id="regenBtn"><i data-lucide="refresh-cw"></i>重新生成</button>
  <button class="btn purple" id="shareRoute"><i data-lucide="share-2"></i>分享路線</button>
  <button class="btn" id="tripMapBtn"><i data-lucide="map"></i>地圖看路線</button>
  <button class="btn purple" id="addStopBtn" aria-expanded="${trip.addOpen}"><i data-lucide="plus"></i>新增地點</button>
  <button class="chip" id="autoShiftBtn" aria-pressed="${trip.autoShift}"><i data-lucide="clock"></i>後續自動順延：${trip.autoShift?"開":"關"}</button>
- <div class="transport" role="group" aria-label="交通工具">${TRANSPORTS.map(([k,l,ic])=>
-   `<button class="chip" data-transport="${k}" aria-pressed="${trip.transport===k}"><i data-lucide="${ic}"></i>${l}</button>`).join("")}</div>
+ <p class="meta" style="width:100%"><i data-lucide="info"></i><span>改完設定按「生成路線」套用。規劃會檢查公休與營業時間、固定場次、預算與結束時間；營業時間或費用未知會明確標示，不會當成已知。交通時間為估算值。</span></p>
  </div><div id="addPanel"></div><div id="tripBody"></div>`;
  icons();
- $("#tripCity").onchange=e=>{trip.city=e.target.value;trip.stops=[];generateTrip(false);renderTrip()};
- $("#tripDate").onchange=e=>{trip.date=e.target.value;trip.stops=[];generateTrip(false);renderTrip()};
- $("#genBtn").onclick=()=>{generateTrip(false);renderTripBody()};
- $("#regenBtn").onclick=()=>{generateTrip(true);renderTripBody()};
+ const readSettings=()=>{trip.date=$("#tripDate").value||trip.date;
+  trip.startPlace=$("#tripStartPlace").value.trim();
+  trip.endPlace=$("#tripEndPlace").value.trim();
+  trip.startTime=$("#tripStartTime").value||"08:00";
+  trip.endTime=$("#tripEndTime").value||"20:00";
+  trip.budget=$("#tripBudget").value===""?"":Math.max(0,+$("#tripBudget").value||0);
+  trip.people=Math.max(1,+$("#tripPeople").value||1)};
+ $$("[data-trip-city]").forEach(b=>b.onclick=()=>{const c=b.dataset.tripCity;
+  if(trip.cities.includes(c)){if(trip.cities.length>1)trip.cities=trip.cities.filter(x=>x!==c)}
+  else trip.cities.push(c);
+  trip.city=trip.cities[0];
+  $$("[data-trip-city]").forEach(x=>x.setAttribute("aria-pressed",trip.cities.includes(x.dataset.tripCity)))});
+ $("#genBtn").onclick=()=>{readSettings();trip.seed=0;generateTrip(false);renderTripBody()};
+ $("#regenBtn").onclick=()=>{readSettings();trip.seed++;generateTrip(true);renderTripBody()};
  $("#shareRoute").onclick=shareRoute;
- $("#addStopBtn").onclick=()=>{trip.replaceIdx=null;trip.addOpen=!trip.addOpen;renderTrip()};
- $("#autoShiftBtn").onclick=()=>{trip.autoShift=!trip.autoShift;renderTrip()};
+ $("#addStopBtn").onclick=()=>{readSettings();trip.replaceIdx=null;trip.addOpen=!trip.addOpen;renderTrip()};
+ $("#autoShiftBtn").onclick=()=>{readSettings();trip.autoShift=!trip.autoShift;renderTrip()};
  $("#tripMapBtn").onclick=()=>{state.showTrip=true;state.view="map";switchTab("events")};
- $$("[data-transport]").forEach(b=>b.onclick=()=>{trip.transport=b.dataset.transport;
+ $$("[data-transport]").forEach(b=>b.onclick=()=>{readSettings();trip.transport=b.dataset.transport;
   $$("[data-transport]").forEach(x=>x.setAttribute("aria-pressed",x===b));computeLegs()});
+ $$("[data-pace]").forEach(b=>b.onclick=()=>{trip.pace=b.dataset.pace;
+  $$("[data-pace]").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+ $$("[data-meal]").forEach(b=>b.onclick=()=>{const k=b.dataset.meal;trip.meals[k]=!trip.meals[k];
+  b.setAttribute("aria-pressed",trip.meals[k])});
+ const favBtnEl=$("[data-favfirst]");if(favBtnEl)favBtnEl.onclick=()=>{trip.favFirst=!trip.favFirst;
+  favBtnEl.setAttribute("aria-pressed",trip.favFirst)};
+ const prefToggle=(attr,list)=>$$(`[data-${attr}]`).forEach(b=>b.onclick=()=>{
+  const v=b.dataset[attr==="spot-pref"?"spotPref":"foodPref"];
+  const i=list.indexOf(v);if(i>=0)list.splice(i,1);else list.push(v);
+  b.setAttribute("aria-pressed",list.includes(v))});
+ prefToggle("spot-pref",trip.spotPrefs);prefToggle("food-pref",trip.foodPrefs);
  renderAddPanel();renderTripBody()}
 function addItemToTrip(item){
  if(trip.replaceIdx!=null&&trip.stops[trip.replaceIdx]){const idx=trip.replaceIdx;
@@ -752,9 +829,9 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  const draw=()=>{const q=($("#addQ").value||"").trim().toLowerCase();
    const evs=windowEvents().filter(e=>e.startDate<=trip.date&&trip.date<=e.endDate)
 .filter(e=>matchQuery(q,[e.title,e.city,districtOf(e.city,e.venue||""),e.venue,e.category,(e.lineup||[]).join(" ")]))
-   .sort((a,b)=>(b.city===trip.city)-(a.city===trip.city)).slice(0,8);
+   .sort((a,b)=>trip.cities.includes(b.city)-trip.cities.includes(a.city)).slice(0,8);
    const pls=PLACES.filter(p=>matchQuery(q,[p.name,p.city,districtOf(p.city,p.area||""),p.area,p.category,p.type,(p.tags||[]).join(" ")]))
-   .sort((a,b)=>((b.city===trip.city)-(a.city===trip.city))||((b.rating||0)-(a.rating||0))).slice(0,q?24:12);
+   .sort((a,b)=>(trip.cities.includes(b.city)-trip.cities.includes(a.city))||((b.rating||0)-(a.rating||0))).slice(0,q?24:12);
   const row=(it,isEv)=>`<button class="addres" data-add="${isEv?"e:"+evId(it):"p:"+plId(it)}">
    <span class="tag ${isEv?"p":it.type==="景點"?"b":"y"}">${isEv?"活動":esc(it.type)}</span>
    <b>${esc(isEv?it.title:it.name)}</b>
@@ -886,31 +963,63 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
   addItemToTrip({name,city:trip.city,area:$("#customArea").value.trim(),category:"自訂地點",type:"自訂",
    desc:"自訂地點（位置待確認，通勤為估算值）",hours:"",price:"",tags:[],custom:true});
   renderAddPanel()}}
+function tripValidation(){if(!window.TripPlanner)return null;
+ const active=trip.stops.map((s,i)=>({s,i})).filter(x=>x.s.item&&!x.s.removed);
+ const stops=active.map(x=>({item:x.s.item,dur:stopDur(x.s,x.i),meal:x.s.meal,
+  fixedStart:x.s.fixedStart,desiredStart:x.s.fixed?x.s.startMin:x.s.desiredStart,
+  label:x.s.label,priority:x.s.priority,locked:x.s.locked}));
+ const r=TripPlanner.scheduleStops(stops,tripSettings(),tripHelpers);
+ r.activeIndex=active.map(x=>x.i);return r}
+const ISSUE_LABEL={time:"時間衝突","hours-unknown":"營業時間未知",
+ transport:"交通資料不足",budget:"超出預算"};
 function renderTripBody(){const el=$("#tripBody");if(!el)return;
  const totalLeg=trip.legs.reduce((a,l)=>a+l.min,0);
  const times=computeTimes();let h="";
- if(totalLeg>150)h+=`<div class="warn">⚠ 總通勤約 ${totalLeg} 分鐘偏長，建議換近一點的站或改開車。通勤為估算值，實際以導航為準。</div>`;
- h+=`<p class="count">${trip.city}・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・總通勤約 ${totalLeg} 分鐘（估算值）・共 ${trip.stops.filter(s=>s.item&&!s.removed).length} 站・可拖曳排序、改時間、點站名更換地點</p><div class="stops" id="stops">`;
+ const val=tripValidation();
+ const waitByIdx={};if(val)val.stops.forEach((s,k)=>waitByIdx[val.activeIndex[k]]=s.wait);
+ if(totalLeg>150)h+=`<div class="warn">⚠ 總通勤約 ${totalLeg} 分鐘偏長，建議換近一點的站或改交通方式。通勤為估算值，實際以導航為準。</div>`;
+ h+=`<p class="count">${trip.cities.join("＋")}・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・${TripPlanner.PACES[trip.pace].label}模式・共 ${trip.stops.filter(s=>s.item&&!s.removed).length} 站・可拖曳排序、改時間、點站名更換地點</p>`;
+ if(val){const t=val.totals;
+  const km=trip.legs.every(l=>l.km!=null)?trip.legs.reduce((a,l)=>a+l.km,0):null;
+  h+=`<section class="trip-summary" aria-label="行程摘要與合理性檢查"><div class="trip-stats">
+  <div class="trip-stat"><b>${km==null?"未知":km.toFixed(1)+" km"}</b><span>總距離（估算）</span></div>
+  <div class="trip-stat"><b>${totalLeg} 分鐘</b><span>交通時間（估算，含出發/結束）</span></div>
+  <div class="trip-stat"><b>${t.stayMin} 分鐘</b><span>停留時間</span></div>
+  <div class="trip-stat"><b>${t.waitMin} 分鐘</b><span>等待／彈性時間</span></div>
+  <div class="trip-stat"><b>每人約 ${t.knownPerPerson.toLocaleString()} 元</b><span>已知預估花費・${trip.people} 人共約 ${t.knownTotal.toLocaleString()} 元${t.unknownCostCount?"・另 "+t.unknownCostCount+" 站費用未知（未計為零）":""}</span></div>
+  <div class="trip-stat"><b>${fmtTime(val.finish)}</b><span>預計抵達結束地點（目標 ${trip.endTime}）</span></div>
+  </div>`;
+  const seen=new Set(),allIssues=[];
+  [...(trip.plan?trip.plan.issues:[]),...val.issues].forEach(i=>{
+   if(seen.has(i.msg))return;seen.add(i.msg);allIssues.push(i)});
+  if(allIssues.length)h+=allIssues.map(i=>
+   `<div class="issue ${i.type}"><b>${ISSUE_LABEL[i.type]||"提醒"}：</b>${esc(i.msg)}</div>`).join("");
+  else h+=`<div class="issue transport"><b>合理性檢查：</b>未發現時間衝突、營業時間未知、交通資料不足或超出預算問題（交通與費用仍為估算，出發前請再確認）。</div>`;
+  h+=`</section>`}
+ h+=`<div class="stops" id="stops">`;
  trip.stops.forEach((s,i)=>{const leg=trip.legs.find(l=>l.to===i);
   if(leg&&s.item&&!s.removed){
-   h+=`<div class="leg"><i data-lucide="${TRANSPORTS.find(t=>t[0]===trip.transport)[2]}"></i>通勤約 ${leg.min} 分鐘・${leg.km.toFixed(1)} km（${leg.label}）</div>`}
+   h+=`<div class="leg"><i data-lucide="${TRANSPORTS.find(t=>t[0]===trip.transport)[2]}"></i>${esc(leg.fromName||"")} → 通勤約 ${leg.min} 分鐘${leg.km!=null?"・"+leg.km.toFixed(1)+" km":""}（${leg.label}）</div>`}
   const start=times[i],meta=stopMeta(s,i);
   if(s.removed||!s.item){h+=`<div class="stop" data-idx="${i}"><div class="stop-head"><span class="timepill">${fmtTime(start)}</span>
    <span class="stopkind"><i data-lucide="${meta[1]}"></i>${meta[0]}</span></div>
    <p class="meta">此站已移除</p><div class="actions"><button class="btn" data-addback="${i}"><i data-lucide="plus"></i>加回來</button></div></div>`;return}
   const it=s.item,isEv=!!it.title,name=isEv?it.title:it.name;
+  const cost=TripPlanner.itemCost(it);
+  const hoursUnknown=!isEv&&!TripPlanner.parseHours(it.hours,trip.date,HOLIDAYS).known;
   h+=`<div class="stop ${s.locked?"locked":""}" data-idx="${i}">
    <div class="stop-head"><span class="timepill">${fmtTime(start)}</span>
    <span class="stopkind"><i data-lucide="${meta[1]}"></i>${meta[0]}・${esc(isEv?it.category:geoTypeZh(it.category||it.type))}</span>
    <span class="drag" aria-label="拖曳排序"><i data-lucide="grip-vertical"></i></span></div>
    <h3><button type="button" class="stop-title" data-change="${i}" aria-label="更換第 ${i+1} 站地點：${esc(name)}" title="點擊更換地點"><span class="stop-name">${esc(name)}</span><i data-lucide="pencil"></i><span class="change-hint">點擊更換</span></button></h3>${!isEv?ratingHtml(it):""}
+   ${s.reason?`<p class="reason">推薦原因：${esc(s.reason)}</p>`:""}
    ${(!isEv&&(it.desc||"")&&(it.desc===it.area))?"":`<p class="desc">${esc(isEv?it.description||"":it.desc||"")}</p>`}
-   <div class="meta"><i data-lucide="map-pin"></i><span>${esc(isEv?it.venue||"位置待確認":it.area||"位置待確認")}・${coordInfo(it).label}・${esc(isEv?it.timeText||"":it.hours||"時間未公布")}・${esc(isEv?it.feeText||"費用未公布":it.price||"價格未公布")}</span></div>
+   <div class="meta"><i data-lucide="map-pin"></i><span>${esc(it.city||"")}・${esc(isEv?it.venue||"位置待確認":it.area||"位置待確認")}・${coordInfo(it).label}・${esc(isEv?it.timeText||"":it.hours||"時間未公布")}${hoursUnknown?"（出發前請確認）":""}・費用：${esc(cost.label)}${waitByIdx[i]>0?"・等待／彈性約 "+waitByIdx[i]+" 分鐘":""}</span></div>
    <div class="timeedit">
    <label><i data-lucide="clock"></i>開始 <input type="time" data-start="${i}" value="${fmtTime(start)}" aria-label="第 ${i+1} 站開始時間"></label>
    <label>停留 <select data-dur="${i}" aria-label="第 ${i+1} 站停留時長">${[15,30,45,60,75,90,105,120,150,180,240].map(m=>`<option value="${m}" ${stopDur(s,i)===m?"selected":""}>${m} 分鐘</option>`).join("")}</select></label>
    <button class="chip" data-fixed="${i}" aria-pressed="${!!s.fixed}">${s.fixed?"固定時間":"自動時間"}</button>
-   <span class="meta">${fmtTime(start)}–${fmtTime(start+stopDur(s,i))}${s.fixed?"（手動固定）":"（依前站順延）"}</span>
+   <span class="meta">${fmtTime(start)}–${fmtTime(start+stopDur(s,i))}${s.fixed?"（手動固定）":s.fixedStart!=null?"（固定場次）":"（依前站順延）"}</span>
    </div>
    <div class="actions">
    <a class="btn" target="_blank" rel="noopener" href="${itemNavUrl(it)}"><i data-lucide="navigation"></i>導航</a>
@@ -918,6 +1027,9 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
    <button class="btn" data-lock="${i}"><i data-lucide="${s.locked?"lock":"lock-open"}"></i>${s.locked?"已鎖定":"鎖定"}</button>
    <button class="btn" data-remove="${i}" ${s.locked?"disabled":""}><i data-lucide="trash-2"></i>移除</button>
    </div></div>`});
+ const endLeg=trip.legs.find(l=>l.to===trip.stops.length);
+ if(endLeg&&trip.stops.some(s=>s.item&&!s.removed))
+  h+=`<div class="leg"><i data-lucide="${TRANSPORTS.find(t=>t[0]===trip.transport)[2]}"></i>${esc(endLeg.fromName||"")} → 結束地點 ${esc(trip.endPlace||trip.startPlace||trip.cities[0]+"市中心")}・通勤約 ${endLeg.min} 分鐘${endLeg.km!=null?"・"+endLeg.km.toFixed(1)+" km":""}（${endLeg.label}）</div>`;
  h+=`</div>`;el.innerHTML=h;icons();animateIn();
  el.querySelectorAll("[data-start]").forEach(inp=>inp.onchange=()=>{const i=+inp.dataset.start;
   const[m,hh]=inp.value.split(":").map(Number);if(isNaN(m))return;
@@ -933,18 +1045,27 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
   setTimeout(()=>{const panel=$("#addPanel");if(panel)panel.scrollIntoView({behavior:REDUCED?"auto":"smooth",block:"start"});
    const q=$("#addQ");if(q)q.focus({preventScroll:true})},60)});
  el.querySelectorAll("[data-swap]").forEach(b=>b.onclick=()=>{const i=+b.dataset.swap;
-  const used=new Set(trip.stops.filter((s,j)=>j!==i&&s.item).map(s=>s.item.title?evId(s.item):plId(s.item)));
-  const prevStop=[...trip.stops.slice(0,i)].reverse().find(x=>x.item&&!x.removed);const prev=prevStop?itemCoord(prevStop.item):null;
-  trip.stops[i].item=pickStop(i,prev,used,null);computeLegs()});
+  const used=new Set(trip.stops.filter(s=>s.item).map(s=>s.item.title?evId(s.item):plId(s.item)));
+  const prevStop=[...trip.stops.slice(0,i)].reverse().find(x=>x.item&&!x.removed);
+  const prev=prevStop?itemCoord(prevStop.item):tripPoint(trip.startPlace).coord;
+  const next=pickStop(i,prev,used,null);
+  if(next)trip.stops[i].item=next;else toast("找不到符合當日條件的替代地點");
+  computeLegs()});
  el.querySelectorAll("[data-lock]").forEach(b=>b.onclick=()=>{const i=+b.dataset.lock;trip.stops[i].locked=!trip.stops[i].locked;renderTripBody()});
  el.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{trip.stops[+b.dataset.remove].removed=true;computeLegs()});
  el.querySelectorAll("[data-addback]").forEach(b=>b.onclick=()=>{trip.stops[+b.dataset.addback].removed=false;computeLegs()});
  if(window.Sortable)Sortable.create($("#stops"),{handle:".drag",animation:REDUCED?0:180,ghostClass:"sortable-ghost",
-  onEnd:e=>{const[moved]=trip.stops.splice(e.oldIndex,1);trip.stops.splice(e.newIndex,0,moved);computeLegs()}})}
-function shareRoute(){const times=computeTimes();const lines=[`${trip.city}一日遊・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}`];
+  onEnd:e=>{const[moved]=trip.stops.splice(e.oldIndex,1);trip.stops.splice(e.newIndex,0,moved);
+   trip.stops.forEach(s=>{s.desiredStart=null});computeLegs()}})}
+function shareRoute(){const times=computeTimes();const val=tripValidation();
+ const lines=[`${trip.cities.join("＋")}一日遊・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・${TripPlanner.PACES[trip.pace].label}模式`,
+  `${trip.startTime} ${trip.startPlace||trip.cities[0]+"市中心"} 出發 → 預計 ${trip.endTime} 抵達 ${trip.endPlace||trip.startPlace||"出發地點"}`];
  trip.stops.forEach((s,i)=>{const leg=trip.legs.find(l=>l.to===i);
-  if(leg&&s.item&&!s.removed)lines.push(`　↓ 通勤約 ${leg.min} 分鐘（${leg.km.toFixed(1)} km）`);
-  if(s.item&&!s.removed)lines.push(`${fmtTime(times[i])}–${fmtTime(times[i]+stopDur(s,i))} ${stopMeta(s,i)[0]}：${s.item.title||s.item.name}`)});
+  if(leg&&s.item&&!s.removed)lines.push(`　↓ 通勤約 ${leg.min} 分鐘${leg.km!=null?"（"+leg.km.toFixed(1)+" km）":""}（估算值）`);
+  if(s.item&&!s.removed)lines.push(`${fmtTime(times[i])}–${fmtTime(times[i]+stopDur(s,i))} ${stopMeta(s,i)[0]}：${s.item.title||s.item.name}${s.reason?"（"+s.reason+"）":""}`)});
+ const endLeg=trip.legs.find(l=>l.to===trip.stops.length);
+ if(endLeg)lines.push(`　↓ 回結束地點約 ${endLeg.min} 分鐘（估算值）`);
+ if(val)lines.push(`總距離 ${val.totals.km==null?"未知":val.totals.km+" km"}・交通 ${trip.legs.reduce((a,l)=>a+l.min,0)} 分鐘・停留 ${val.totals.stayMin} 分鐘・等待 ${val.totals.waitMin} 分鐘・已知花費每人約 ${val.totals.knownPerPerson} 元${val.totals.unknownCostCount?"（另 "+val.totals.unknownCostCount+" 站費用未知）":""}`);
  lines.push(location.origin+location.pathname+"?tab=trip");
  shareText("一日遊路線",lines.join("\n"))}
 /* ---------- shell ---------- */
