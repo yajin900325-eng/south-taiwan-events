@@ -1,0 +1,35 @@
+# 手動貼上用：複製到 .github/workflows/qa.yml（Muse GitHub App 無法推送 workflow）
+name: QA 自動化測試
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 單元與資料測試
+        run: |
+          node tests/trip-planner.test.js
+          node tests/library.test.js
+          python3 -m unittest discover -s tests -p "test_*.py"
+      - name: jsdom QA 整合測試
+        run: |
+          npm i --no-save jsdom
+          NODE_PATH=$PWD/node_modules node tests/qa.test.js
+      - name: Playwright E2E
+        run: |
+          npm i --no-save @playwright/test
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8000 &
+          sleep 2
+          BASE_URL=http://127.0.0.1:8000/ npx playwright test tests/e2e.spec.js --project=chromium

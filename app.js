@@ -23,13 +23,13 @@ const HOLIDAYS=new Set(["2026-12-25","2027-01-01","2027-02-15","2027-02-16","202
 const CAT_ICON={"音樂":"music","演唱會":"mic","音樂祭":"guitar","展覽":"palette","市集":"store","美食":"utensils","燈飾":"sparkles","節慶":"party-popper","親子":"baby","地方特色":"landmark","其他":"ticket"};
 const GRAD=[["#5d7488","#7d6f92"],["#647a60","#93a98f"],["#a8894a","#d9c08a"],["#7d6f92","#a79bb5"],["#557468","#84a89b"],["#8f6d84","#c2a3b8"]];
 let EVENTS=[],PLACES=[],UPDATED="";
-let state={tab:"events",view:"list",city:"全部",cat:"全部",date:null,dateMode:null,q:"",weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,limit:60,mapType:"events",showTrip:false};
+let state={tab:"events",view:"list",city:"全部",cities:[],cat:"全部",date:null,dateMode:null,q:"",weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,sortReviews:false,limit:60,mapType:"events",showTrip:false};
 const FILTER_TABS=["events","spots","food"];
-function defaultFilter(){return{q:"",city:"全部",cat:"全部",date:null,dateMode:null,weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,limit:60,scrollY:0}}
+function defaultFilter(){return{q:"",city:"全部",cities:[],cat:"全部",date:null,dateMode:null,weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,sortReviews:false,limit:60,scrollY:0}}
 const tabStates={events:defaultFilter(),spots:defaultFilter(),food:defaultFilter()};
 function saveTabState(){if(!FILTER_TABS.includes(state.tab))return;const t=tabStates[state.tab];
-Object.keys(t).forEach(k=>{t[k]=k==="scrollY"?(window.scrollY||0):state[k]})}
-function loadTabState(tab){Object.assign(state,tabStates[tab]||defaultFilter());
+Object.keys(t).forEach(k=>{t[k]=k==="scrollY"?(window.scrollY||0):k==="cities"?[...(state.cities||[])]:state[k]})}
+function loadTabState(tab){Object.assign(state,tabStates[tab]||defaultFilter());state.cities=[...(state.cities||[])];state.city=state.cities[0]||"全部";
 const q=$("#q");if(q)q.value=state.q||""}
 function switchTab(tab){if(tab===state.tab){refresh();return}
 saveTabState();state.tab=tab;
@@ -37,7 +37,7 @@ if(FILTER_TABS.includes(tab)){loadTabState(tab);state.mapType=tab}
 refresh();
 const y=(tabStates[tab]&&tabStates[tab].scrollY)||0;
 requestAnimationFrame(()=>{try{window.scrollTo(0,y)}catch(e){}})}
-function clearAllFilters(){Object.assign(state,defaultFilter());
+function clearAllFilters(){Object.assign(state,defaultFilter());state.cities=[];
 const q=$("#q");if(q)q.value="";
 if(FILTER_TABS.includes(state.tab))tabStates[state.tab]=defaultFilter();
 refresh();try{window.scrollTo(0,0)}catch(e){}}
@@ -183,7 +183,7 @@ if(range&&(range[1]>addDays(t,13)||state.dateMode==="month"||state.dateMode==="c
 return EVENTS.filter(e=>e.endDate>=t&&eventInRange(e,range));
 return windowEvents()}
 function passEvent(e){if(e.endDate<todayStr())return false;if(e.status==="已取消")return false;
-if(state.city!=="全部"&&e.city!==state.city)return false;
+if(state.cities&&state.cities.length&&!state.cities.includes(e.city))return false;
 if(state.cat!=="全部"&&e.category!==state.cat)return false;
 if(state.dateMode&&!eventInRange(e,dateRange(state.dateMode,state.date)))return false;
 if(state.weekend&&!coversWeekend(e))return false;
@@ -195,7 +195,7 @@ return matchQuery(state.q,[e.title,e.city,districtOf(e.city,e.venue||""),e.venue
 e.category,e.county,e.district,e.organizer,(e.lineup||[]).join(" "),(e.schedule||[]).join(" "),(e.tags||[]).join(" "),
 e.description,e.sourceName,e.feeText])}
 function passPlace(p){
-if(state.city!=="全部"&&p.city!==state.city)return false;
+if(state.cities&&state.cities.length&&!state.cities.includes(p.city))return false;
 if(state.favOnly&&!favs.has(plId(p)))return false;
 if(state.free&&!isFreePlace(p))return false;
 if(state.indoor&&!isIndoorItem(p))return false;
@@ -213,7 +213,7 @@ function updateClearBtn(){const b=$("#clearAll");if(b)b.hidden=!(state.q||active
 function emptyHtml(kind){const btns=[`<button class="chip" data-empty-action="clear-all" aria-pressed="true">清除搜尋與全部篩選</button>`];
 if(state.q)btns.push(`<button class="chip" data-empty-action="clear-q">清除關鍵字</button>`);
 if(state.dateMode)btns.push(`<button class="chip" data-empty-action="clear-date">放寬日期（看未來 14 天）</button>`);
-if(state.city!=="全部")btns.push(`<button class="chip" data-empty-action="clear-city">看全部城市</button>`);
+if(state.cities&&state.cities.length)btns.push(`<button class="chip" data-empty-action="clear-city">看全部城市</button>`);
 if(state.tab==="events")btns.push(`<button class="chip" data-empty-action="hot-cat">看${state.cat==="音樂"?"市集":"音樂"}活動</button>`);
 else btns.push(`<button class="chip" data-empty-action="sort-rating">依評價看熱門</button>`);
 return `<div class="empty">沒有符合的${kind}，試試放寬條件<div class="chips">${btns.join("")}</div></div>`}
@@ -223,18 +223,18 @@ const a=b.dataset.emptyAction;
 if(a==="clear-all"){clearAllFilters();return}
 if(a==="clear-q"){state.q="";const q=$("#q");if(q)q.value=""}
 else if(a==="clear-date"){state.dateMode=null;state.date=null}
-else if(a==="clear-city")state.city="全部";
+else if(a==="clear-city"){state.cities=[];state.city="全部"}
 else if(a==="hot-cat"){Object.assign(state,{q:"",cat:state.cat==="音樂"?"市集":"音樂",dateMode:null,date:null,weekend:false,free:false,indoor:false,outdoor:false});const q=$("#q");if(q)q.value=""}
 else if(a==="sort-rating"){state.q="";state.sortRating=true;state.free=false;state.indoor=false;state.outdoor=false;const q=$("#q");if(q)q.value=""}
 state.limit=60;refresh()})}
-function activeCount(){let n=0;if(state.city!=="全部")n++;if(state.cat!=="全部"&&state.tab==="events")n++;
+function activeCount(){let n=0;if(state.cities&&state.cities.length)n++;if(state.cat!=="全部"&&state.tab==="events")n++;
 if(state.dateMode&&state.tab==="events")n++;if(state.weekend&&state.tab==="events")n++;
 if(state.free)n++;if(state.indoor)n++;if(state.outdoor)n++;if(state.favOnly)n++;
-if(state.sortRating&&state.tab!=="events")n++;return n}
+if((state.sortRating||state.sortReviews)&&state.tab!=="events")n++;return n}
 function renderBadge(){const n=activeCount(),b=$("#filterBadge");b.hidden=n===0;b.textContent=n;updateClearBtn()}
 function chip(label,pressed,attrs,cls=""){return `<button class="chip ${cls}" aria-pressed="${pressed}" ${attrs}>${esc(label)}</button>`}
 function renderPanel(){const p=$("#filterPanel");let h=`<div class="panel-head"><h2>篩選</h2><button class="btn" id="closePanel" aria-label="關閉篩選">完成</button></div>`;
- h+=`<div class="fgroup"><h3>城市</h3><div class="chips scrollx">${["全部",...CITIES].map(c=>chip(c,state.city===c,`data-city="${c}"`)).join("")}</div></div>`;
+ h+=`<div class="fgroup"><h3>城市（可多選）</h3><div class="chips scrollx">${chip("全部",!state.cities.length,'data-city="全部"')}${CITIES.map(c=>chip(c,state.cities.includes(c),`data-city="${c}"`)).join("")}</div></div>`;
  if(state.tab==="events"){
   h+=`<div class="fgroup"><h3>分類</h3><div class="chips">${["全部","市集","展覽","音樂","演唱會","音樂祭","美食","燈飾","節慶","親子","地方特色","其他"].map(c=>chip(c,state.cat===c,`data-cat="${c}"`)).join("")}</div></div>`;
   const t=todayStr(),evs=windowEvents();
@@ -261,11 +261,12 @@ ${chip("只看免費",state.free,'data-toggle="free"',"green")}
 ${chip("室內／遮蔭",state.indoor,'data-toggle="indoor"',"blue")}
 ${chip("戶外",state.outdoor,'data-toggle="outdoor"',"blue")}
    ${chip("我的收藏",state.favOnly,'data-toggle="favOnly"')}
-   ${chip("★ 依評價排序",state.sortRating,'data-toggle="sortRating"',"green")}</div></div>`;
+   ${chip("★ 評價最高",state.sortRating,'data-toggle="sortRating"',"green")}${chip("評論最多",state.sortReviews,'data-toggle="sortReviews"',"green")}</div></div>`;
  }
- h+=`<button class="btn" id="clearFilters"><i data-lucide="rotate-ccw"></i>清除全部篩選</button>`;
+ const _n=(typeof filteredList==="function"&&FILTER_TABS.includes(state.tab))?filteredList().length:0;
+ h+=`<div class="panel-foot"><button class="btn" id="clearFilters"><i data-lucide="rotate-ccw"></i>重設</button><button class="btn" id="closePanel2">關閉</button><button class="btn primary" id="showResults">顯示 ${_n} 筆結果</button></div>`;
  p.innerHTML=h;icons();renderBadge();
- p.querySelectorAll("[data-city]").forEach(b=>b.onclick=()=>{state.city=b.dataset.city;state.limit=60;refresh()});
+ p.querySelectorAll("[data-city]").forEach(b=>b.onclick=()=>{const c=b.dataset.city;if(c==="全部")state.cities=[];else if(state.cities.includes(c))state.cities=state.cities.filter(x=>x!==c);else state.cities=[...state.cities,c];state.city=state.cities[0]||"全部";state.limit=60;refresh()});
  p.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{state.cat=b.dataset.cat;refresh()});
   p.querySelectorAll("[data-date]").forEach(b=>b.onclick=()=>{
 if(b.dataset.date){state.date=b.dataset.date;state.dateMode="custom"}
@@ -283,9 +284,13 @@ p.querySelectorAll("[data-toggle]").forEach(b=>b.onclick=()=>{const k=b.dataset.
 state[k]=!state[k];
 if(k==="indoor"&&state.indoor)state.outdoor=false;
 if(k==="outdoor"&&state.outdoor)state.indoor=false;
+if(k==="sortRating"&&state.sortRating)state.sortReviews=false;
+if(k==="sortReviews"&&state.sortReviews)state.sortRating=false;
 state.limit=60;refresh()});
 const cf=$("#clearFilters");if(cf)cf.onclick=clearAllFilters;
 const cp=$("#closePanel");if(cp)cp.onclick=()=>setFilterOpen(false);
+const cp2=$("#closePanel2");if(cp2)cp2.onclick=()=>setFilterOpen(false);
+const sr=$("#showResults");if(sr)sr.onclick=()=>{setFilterOpen(false);const m=$("#main");if(m)m.scrollIntoView({behavior:REDUCED?"auto":"smooth",block:"start"})};
 }
 /* ---------- cards ---------- */
 function favBtn(id){return `<button class="fav" data-fav="${id}" aria-pressed="${favs.has(id)}" aria-label="${favs.has(id)?"取消收藏":"加入收藏"}"><i data-lucide="star"></i></button>`}
@@ -339,10 +344,11 @@ if(!all.length)return h+emptyHtml("活動");
  return h}
 function renderPlaces(){const type=state.tab==="spots"?"景點":"美食";
  let list=PLACES.filter(p=>p.type===type&&passPlace(p));
- if(state.sortRating)list.sort((a,b)=>(b.rating||0)-(a.rating||0)||(b.reviews||0)-(a.reviews||0));
+ if(state.sortReviews)list.sort((a,b)=>(b.reviews||0)-(a.reviews||0)||(b.rating||0)-(a.rating||0));
+ else if(state.sortRating)list.sort((a,b)=>(b.rating||0)-(a.rating||0)||(b.reviews||0)-(a.reviews||0));
  else list.sort((a,b)=>CITIES.indexOf(a.city)-CITIES.indexOf(b.city)||(b.rating||0)-(a.rating||0));
  const shown=list.slice(0,state.limit);
- let h=`<p class="count">共 ${list.length} ${type==="景點"?"個景點":"家美食"}${state.sortRating?"・依 Google 評價排序":""}</p>`;
+ let h=`<p class="count">共 ${list.length} ${type==="景點"?"個景點":"家美食"}${state.sortRating?"・依 Google 評價排序":state.sortReviews?"・依評論數排序":""}</p>`;
  if(!list.length)return h+emptyHtml(type);
  h+=`<div class="grid" id="cardGrid">${shown.map(placeCard).join("")}</div>`;
  if(list.length>state.limit)h+=`<button class="btn primary more" id="moreBtn">載入更多（還有 ${list.length-state.limit}）</button>`;
@@ -461,7 +467,7 @@ function ensureLeaflet(){if(window.L)return Promise.resolve(true);
 function ensureSortable(){if(window.Sortable)return Promise.resolve(true);
  return loadScript("sortable").then(()=>!!window.Sortable).catch(()=>false)}
 /* ---------- map ---------- */
-let map=null,mapLayer=null,routeLine=null,mapReq=0;
+let map=null,mapLayer=null,routeLine=null,mapReq=0,markersById={};
 function tripStartTimes(){return computeTimes()}
 function renderMap(){const type=state.mapType;
 const list=filteredList();
@@ -470,7 +476,7 @@ const hasTrip=trip.stops.some(s=>s.item&&!s.removed);
   .map(([k,l,ic])=>`<button class="chip" data-maptype="${k}" aria-pressed="${type===k}"><i data-lucide="${ic}"></i> ${l}</button>`).join("")}
   ${hasTrip?`<button class="chip blue" id="tripLayerBtn" aria-pressed="${state.showTrip}"><i data-lucide="route"></i> 一日遊路線</button>`:""}
   <span class="count" style="margin:8px 4px">共 ${list.length} ${type==="events"?"場活動":type==="spots"?"個景點":"家美食"}・標記僅已驗證座標或行政區／城市中心概略位置（同區標記會聚合），位置待確認者不放標記；點標記看資訊與導航</span></div>
-${list.length?"":emptyHtml(type==="events"?"活動":type==="spots"?"景點":"美食")}<div id="map"></div>`;
+${list.length?"":emptyHtml(type==="events"?"活動":type==="spots"?"景點":"美食")}<div class="maplayout"><aside class="maplist" aria-label="地圖結果清單">${list.slice(0,60).map(it=>{const id=type==="events"?evId(it):plId(it);const nm=it.title||it.name;return `<button class="mapitem" data-locate="${id}"><b>${esc(nm)}</b><span>${esc(it.city)}・${esc(it.category||it.type||"")}・${esc(it.venue||it.area||"位置待確認")}</span><span>${coordInfo(it).label}</span></button>`}).join("")}${list.length>60?`<p class="count">清單先顯示前 60 筆，標記含全部 ${list.length} 筆；可用搜尋縮小範圍</p>`:""}</aside><div id="map"></div></div>`;
   $("#main").innerHTML=h;icons();bindEmpty($("#main"));updateResultCount();
 $$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
  const tlb=$("#tripLayerBtn");if(tlb)tlb.onclick=()=>{state.showTrip=!state.showTrip;renderMap()};
@@ -481,7 +487,7 @@ $$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
    else{const m=$("#map");if(m)m.innerHTML='<div class="empty">地圖載入失敗（地圖套件未載入），活動列表仍可使用；請檢查網路後重新整理</div>'}});
   return}
  /* 單例管理：容器每次重建，先安全移除舊地圖避免重複初始化/空白 */
- if(map){try{map.remove()}catch(e){} map=null;mapLayer=null;routeLine=null}
+ if(map){try{map.remove()}catch(e){} map=null;mapLayer=null;routeLine=null;markersById={}}
  try{
  map=L.map("map",{scrollWheelZoom:true}).setView([23.6,120.6],8);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap 貢獻者",maxZoom:18}).addTo(map);
@@ -492,8 +498,9 @@ $$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
  const addMarker=(item,popup)=>{const ci=coordInfo(item);
   if(!ci.coord){unknownCount++;return}
   bounds.push(ci.coord);
-  L.marker(ci.coord,{icon:dotIcon(CITY_COLOR[item.city]||"#64737e",ci.level!=="verified")})
-   .addTo(mapLayer).bindPopup(popup(ci))};
+  const mk=L.marker(ci.coord,{icon:dotIcon(CITY_COLOR[item.city]||"#64737e",ci.level!=="verified")})
+   .addTo(mapLayer).bindPopup(popup(ci));
+  markersById[type==="events"?evId(item):plId(item)]={marker:mk,coord:ci.coord}};
  if(type==="events"){list.forEach(e=>addMarker(e,ci=>
    `<b>${esc(e.title)}</b><br>${esc(e.city)}・${esc(e.category)}<br>${fmtD(e.startDate)} ${esc(e.timeText||"")}<br>${esc(e.venue||"位置待確認")}<br>${ci.label}<br><button class="btn" style="margin-top:8px" onclick="openEvent('${evId(e)}')">查看詳細資料</button> <a class="btn" style="margin-top:8px" target="_blank" rel="noopener noreferrer" href="${itemNavUrl(e)}">導航</a>`))}
   else{list.forEach(p=>addMarker(p,ci=>
@@ -513,7 +520,13 @@ $$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
  /* 切換分頁/尺寸變化後修正空白與尺寸錯誤 */
  requestAnimationFrame(()=>{if(map){try{map.invalidateSize();
    if(bounds.length)map.fitBounds(bounds,{padding:[46,46],maxZoom:11})}catch(e){}}});
- setTimeout(()=>{if(map){try{map.invalidateSize()}catch(e){}}},250)}
+ setTimeout(()=>{if(map){try{map.invalidateSize()}catch(e){}}},250);
+ $$("[data-locate]").forEach(b=>b.onclick=()=>{const hit=markersById[b.dataset.locate];
+  $$("[data-locate]").forEach(x=>x.classList.toggle("active",x===b));
+  if(!hit||!map){toast("此筆位置待確認，未放標記；可開詳細資料用 Google Maps 搜尋");return}
+  const open=()=>{try{map.setView(hit.coord,Math.max(map.getZoom(),13));hit.marker.openPopup()}catch(e){}};
+  if(mapLayer&&mapLayer.zoomToShowLayer)mapLayer.zoomToShowLayer(hit.marker,open);else open();
+  if(innerWidth<=768)$("#map").scrollIntoView({behavior:REDUCED?"auto":"smooth"})})}
 /* ---------- day trip ---------- */
 const TRANSPORTS=[["car","開車","car"],["scooter","機車","bike"],["transit","大眾運輸","bus"],["walk","步行","footprints"]];
 let trip={city:"嘉義",cities:["嘉義"],date:null,transport:"car",stops:[],legs:[],autoShift:true,addOpen:false,replaceIdx:null,
@@ -1259,7 +1272,7 @@ function syncShell(){
  $$("[data-quick]").forEach(b=>b.setAttribute("aria-pressed",!!qmap[b.dataset.quick]));
  const qr=$("#quickRow");if(qr)qr.style.display=(state.tab==="trip"||state.tab==="favs")?"none":"flex";
 }
-function refresh(){renderPanel();syncShell();
+function refresh(){renderPanel();syncShell();if(state.tab==="trip"||state.tab==="favs"){$("#filterPanel").hidden=true;document.body.classList.remove("filter-open")}else if(store.get("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;document.body.classList.add("filter-open")}
  $("#toolbar").style.display=(state.tab==="trip"||state.tab==="favs")?"none":"flex";
  $("#viewLabel").textContent=state.view==="map"?"列表":"地圖";
   if(state.tab==="trip"){const rc=$("#resultCount");if(rc)rc.textContent="";renderTrip();return}
@@ -1285,7 +1298,7 @@ $("#q").addEventListener("input",e=>{state.q=e.target.value;state.limit=60;updat
 clearTimeout(qTimer);
 qTimer=setTimeout(()=>{if(state.tab!=="trip")refresh()},250)});
 const clearAllBtn=$("#clearAll");if(clearAllBtn)clearAllBtn.onclick=clearAllFilters;
-function setFilterOpen(open){const p=$("#filterPanel");p.hidden=!open;
+function setFilterOpen(open){const p=$("#filterPanel");p.hidden=!open;document.body.classList.toggle("filter-open",open);
  $("#filterBtn").setAttribute("aria-expanded",String(open));
  store.set("south-events-filter-open",open?"1":"0");
  if(open&&innerWidth<=768)setTimeout(()=>{const c=$("#closePanel");if(c)c.focus()},0)}
@@ -1365,7 +1378,7 @@ async function init(){
  const params=new URLSearchParams(location.search);
  if(params.get("tab")&&["events","spots","food","trip","favs"].includes(params.get("tab"))){state.tab=params.get("tab");
 if(FILTER_TABS.includes(state.tab)){loadTabState(state.tab);state.mapType=state.tab}}
- if(store.get("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;$("#filterBtn").setAttribute("aria-expanded","true")}
+ if(store.get("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;document.body.classList.add("filter-open");$("#filterBtn").setAttribute("aria-expanded","true")}
  icons();
  await loadData(false);
  migrateFavs();
