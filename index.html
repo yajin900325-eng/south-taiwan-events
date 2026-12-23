@@ -230,7 +230,7 @@ const DISTRICT={
 "高雄":{"新興區":[22.63,120.30],"前金區":[22.63,120.29],"苓雅區":[22.62,120.32],"鹽埕區":[22.63,120.28],"鼓山區":[22.66,120.28],"旗津區":[22.61,120.27],"前鎮區":[22.60,120.32],"三民區":[22.65,120.32],"楠梓區":[22.73,120.33],"小港區":[22.57,120.36],"左營區":[22.69,120.29],"仁武區":[22.70,120.35],"大社區":[22.73,120.35],"岡山區":[22.80,120.30],"路竹區":[22.86,120.26],"阿蓮區":[22.88,120.33],"田寮區":[22.88,120.36],"燕巢區":[22.80,120.36],"橋頭區":[22.76,120.30],"梓官區":[22.76,120.27],"彌陀區":[22.78,120.25],"永安區":[22.82,120.23],"湖內區":[22.90,120.22],"鳳山區":[22.63,120.36],"大寮區":[22.60,120.40],"林園區":[22.51,120.40],"鳥松區":[22.65,120.36],"大樹區":[22.70,120.43],"旗山區":[22.89,120.48],"美濃區":[22.90,120.54],"六龜區":[22.99,120.63],"內門區":[22.97,120.47],"杉林區":[22.97,120.54],"甲仙區":[23.08,120.59],"桃源區":[23.27,120.78],"那瑪夏區":[23.27,120.70],"茂林區":[22.89,120.67]},
 "屏東":{"屏東市":[22.67,120.49],"三地門鄉":[22.71,120.65],"霧台鄉":[22.74,120.73],"瑪家鄉":[22.71,120.64],"九如鄉":[22.74,120.49],"里港鄉":[22.78,120.49],"高樹鄉":[22.83,120.59],"鹽埔鄉":[22.76,120.56],"長治鄉":[22.70,120.53],"麟洛鄉":[22.65,120.53],"竹田鄉":[22.59,120.54],"內埔鄉":[22.62,120.57],"萬丹鄉":[22.58,120.49],"潮州鎮":[22.55,120.54],"泰武鄉":[22.58,120.65],"來義鄉":[22.53,120.63],"萬巒鄉":[22.59,120.61],"崁頂鄉":[22.51,120.51],"新埤鄉":[22.48,120.56],"南州鄉":[22.47,120.51],"林邊鄉":[22.43,120.52],"東港鎮":[22.46,120.45],"琉球鄉":[22.34,120.37],"佳冬鄉":[22.42,120.55],"新園鄉":[22.54,120.44],"枋寮鄉":[22.37,120.59],"枋山鄉":[22.26,120.65],"春日鄉":[22.40,120.68],"獅子鄉":[22.20,120.69],"車城鄉":[22.07,120.71],"牡丹鄉":[22.13,120.79],"恆春鎮":[22.00,120.74],"滿州鄉":[22.03,120.84]}}
 const HOLIDAYS=new Set(["2026-12-25","2027-01-01","2027-02-15","2027-02-16","2027-02-17","2027-02-18","2027-02-19","2027-02-28","2027-04-04","2027-04-05","2027-05-01","2027-06-09","2027-09-15","2027-09-28","2027-10-10","2027-10-25","2027-12-25"]);
-const CAT_ICON={"音樂":"music","展覽":"palette","市集":"store","美食":"utensils","燈飾":"sparkles","其他":"ticket"};
+const CAT_ICON={"音樂":"music","演唱會":"mic","音樂祭":"guitar","展覽":"palette","市集":"store","美食":"utensils","燈飾":"sparkles","節慶":"party-popper","親子":"baby","地方特色":"landmark","其他":"ticket"};
 const GRAD=[["#5d7488","#7d6f92"],["#647a60","#93a98f"],["#a8894a","#d9c08a"],["#7d6f92","#a79bb5"],["#557468","#84a89b"],["#8f6d84","#c2a3b8"]];
 let EVENTS=[],PLACES=[],UPDATED="";
 let state={tab:"events",view:"list",city:"全部",cat:"全部",date:null,dateMode:null,q:"",weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,limit:60,mapType:"events",showTrip:false};
@@ -344,7 +344,7 @@ function eventInRange(e,range){return!range||(e.startDate<=range[1]&&range[0]<=e
 function score(e){let s=0;const t=e.title;
 if(/跨年|演唱會|音樂節|管樂節/.test(t))s+=50;if(/燈會|燈節|生活節|嘉年華/.test(t))s+=42;
 if(/好Young|森之市|晚會|煙火|國際|黃金週/.test(t))s+=30;if(/聖誕|耶誕|無人機/.test(t))s+=18;
-s+={"音樂":22,"市集":16,"燈飾":16,"美食":10,"展覽":4,"其他":6}[e.category]||6;
+s+={"音樂":22,"演唱會":26,"音樂祭":26,"市集":16,"燈飾":16,"美食":10,"節慶":18,"親子":10,"地方特色":10,"展覽":4,"其他":6}[e.category]||6;
 if(e.lineup&&e.lineup.length)s+=15;if(isFree(e))s+=6;if(e.isPier2)s-=25;
 const dur=(parseD(e.endDate)-parseD(e.startDate))/864e5;if(dur>120)s-=30;else if(dur>30)s-=12;
 return s}
@@ -354,7 +354,7 @@ function baseEvents(){const t=todayStr(),range=state.dateMode?dateRange(state.da
 if(range&&(range[1]>addDays(t,13)||state.dateMode==="month"||state.dateMode==="custom"))
 return EVENTS.filter(e=>e.endDate>=t&&eventInRange(e,range));
 return windowEvents()}
-function passEvent(e){if(e.endDate<todayStr())return false;
+function passEvent(e){if(e.endDate<todayStr())return false;if(e.status==="已取消")return false;
 if(state.city!=="全部"&&e.city!==state.city)return false;
 if(state.cat!=="全部"&&e.category!==state.cat)return false;
 if(state.dateMode&&!eventInRange(e,dateRange(state.dateMode,state.date)))return false;
@@ -364,7 +364,7 @@ if(state.indoor&&!isIndoorItem(e))return false;
 if(state.outdoor&&!isOutdoorItem(e))return false;
 if(state.favOnly&&!favs.has(evId(e)))return false;
 return matchQuery(state.q,[e.title,e.city,districtOf(e.city,e.venue||""),e.venue,e.address,e.location,
-e.category,(e.lineup||[]).join(" "),(e.schedule||[]).join(" "),(e.tags||[]).join(" "),
+e.category,e.county,e.district,e.organizer,(e.lineup||[]).join(" "),(e.schedule||[]).join(" "),(e.tags||[]).join(" "),
 e.description,e.sourceName,e.feeText])}
 function passPlace(p){
 if(state.city!=="全部"&&p.city!==state.city)return false;
@@ -408,7 +408,7 @@ function chip(label,pressed,attrs,cls=""){return `<button class="chip ${cls}" ar
 function renderPanel(){const p=$("#filterPanel");let h="";
  h+=`<div class="fgroup"><h3>城市</h3><div class="chips">${["全部",...CITIES].map(c=>chip(c,state.city===c,`data-city="${c}"`)).join("")}</div></div>`;
  if(state.tab==="events"){
-  h+=`<div class="fgroup"><h3>分類</h3><div class="chips">${["全部","市集","展覽","音樂","美食","燈飾","其他"].map(c=>chip(c,state.cat===c,`data-cat="${c}"`)).join("")}</div></div>`;
+  h+=`<div class="fgroup"><h3>分類</h3><div class="chips">${["全部","市集","展覽","音樂","演唱會","音樂祭","美食","燈飾","節慶","親子","地方特色","其他"].map(c=>chip(c,state.cat===c,`data-cat="${c}"`)).join("")}</div></div>`;
   const t=todayStr(),evs=windowEvents();
   let cal=`<button data-date="" aria-pressed="${!state.dateMode}"><span class="wk">全部</span><span class="d">14天</span><span class="dots"></span></button>`;
   for(let i=0;i<14;i++){const d=addDays(t,i),dt=parseD(d);
@@ -471,7 +471,7 @@ function eventCard(e){const id=evId(e);
  <div class="meta"><i data-lucide="wallet"></i><span>${esc(e.feeText||"費用未公布")}</span></div>
  ${e.description?`<p class="desc">${esc(e.description)}</p>`:""}
  <div class="tags">${(e.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}${e.lineup&&e.lineup.length?`<span class="tag p">卡司 ${e.lineup.length} 組</span>`:""}</div>
- <div class="src">${e.sourceKind==="official"?"官方來源":"第三方整理"}・${esc(e.sourceName||"")}</div><button class="btn addtrip" data-addtrip="${id}">＋加入一日遊</button></div></article>`}
+ <div class="src">${e.sourceKind==="official"?"官方來源":"第三方整理"}・${esc(e.sourceName||"")}${e.lastConfirmedAt?"・最後確認 "+esc(String(e.lastConfirmedAt).slice(0,16).replace("T"," ")):""}</div><button class="btn addtrip" data-addtrip="${id}">＋加入一日遊</button></div></article>`}
 const PLACE_ICON={"博物館":"landmark","咖啡甜點":"coffee","早餐":"croissant","小吃":"soup","餐廳":"utensils","夜市":"store","公園":"trees","老街":"store","步道":"footprints","海景":"waves","書店":"book-open","市集":"shopping-bag","甜點":"cake-slice","冰品":"ice-cream-cone","飲料":"cup-soda","麵食":"soup","飯食":"rice-bowl"};
 function placeIcon(p){for(const k in PLACE_ICON)if((p.category||"").includes(k))return PLACE_ICON[k];
  return p.type==="景點"?"camera":"utensils"}
@@ -543,7 +543,10 @@ function openEvent(id){const e=EVENTS.find(x=>evId(x)===id);if(!e)return;
  openDrawer(`<button class="x" aria-label="關閉"><i data-lucide="x"></i></button>
  <span class="tag p">${esc(e.city)}・${esc(e.category)}</span><h2>${esc(e.title)}</h2>
  <div class="drow"><i data-lucide="calendar"></i><span>${fmtD(e.startDate)}${e.endDate!==e.startDate?" – "+fmtD(e.endDate):""} ${esc(e.timeText||"")}</span></div>
- ${e.venue?`<div class="drow"><i data-lucide="map-pin"></i><span>${esc(e.venue)}</span></div>`:""}
+ ${e.venue?`<div class="drow"><i data-lucide="map-pin"></i><span>${esc(e.venue)}${e.address&&e.address!==e.venue?"・"+esc(e.address):""}</span></div>`:""}
+ ${e.status&&e.status!=="正常"?`<div class="drow"><i data-lucide="alert-triangle"></i><span>${esc(e.status)}，請以官方公告為準</span></div>`:""}
+ ${e.openDaysNote?`<div class="drow"><i data-lucide="calendar-clock"></i><span>${esc(e.openDaysNote)}</span></div>`:""}
+ ${e.organizer?`<div class="drow"><i data-lucide="building-2"></i><span>主辦：${esc(e.organizer)}</span></div>`:""}
  <div class="drow"><i data-lucide="wallet"></i><span>${esc(e.feeText||"費用未公布")}</span></div>
  <div class="drow"><i data-lucide="locate-fixed"></i><span>${coordInfo(e).label}</span></div>
  ${e.lineup&&e.lineup.length?`<h3>卡司</h3><div class="lineup">${e.lineup.map(n=>`<span>${esc(n)}</span>`).join("")}</div>`:
@@ -1209,7 +1212,8 @@ async function loadData(isRetry){
    .catch(e=>{loadState.places="error";console.error("places load failed",e)}))}
  await Promise.allSettled(jobs);
  updateHero();
- try{$("#foot").innerHTML=`資料更新：${esc(String(UPDATED).slice(0,16).replace("T"," "))}・活動來源：文化部開放資料與人工整理，費用/卡司以官方公告為準<br>Google 評價為查證當下數值，會隨時間變動・地圖 © OpenStreetMap 貢獻者・通勤為估算值、概略位置不用於精確導航`}catch(e){}
+ try{const ageH=UPDATED?(Date.now()-new Date(UPDATED).getTime())/36e5:1e9;
+ $("#foot").innerHTML=`資料最後成功更新：${UPDATED?esc(String(UPDATED).slice(0,16).replace("T"," ")):"未知"}${ageH>36?"（已超過 36 小時，資料可能過期，出發前請再確認）":""}・活動來源：文化部開放資料與人工整理，費用/卡司以官方公告為準<br>Google 評價為查證當下數值，會隨時間變動・地圖 © OpenStreetMap 貢獻者・通勤為估算值、概略位置不用於精確導航`}catch(e){}
  showLoadErrors();
  try{refresh()}catch(e){console.error(e);
   $("#main").innerHTML='<div class="empty">畫面顯示失敗，請重新整理</div>'}

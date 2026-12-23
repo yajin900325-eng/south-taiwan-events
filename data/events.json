@@ -1,64 +1,177 @@
 {
- "updatedAt": "2026-12-23T08:34:24+08:00",
+ "updatedAt": "2026-12-23T11:34:02+08:00",
  "windowStart": "2026-12-23",
  "windowEnd": "2027-01-05",
  "counts": {
-  "台中": 16,
-  "彰化": 18,
-  "南投": 18,
+  "台中": 17,
+  "彰化": 33,
+  "南投": 23,
   "雲林": 6,
-  "嘉義": 14,
-  "台南": 28,
-  "高雄": 29,
+  "嘉義": 15,
+  "台南": 39,
+  "高雄": 54,
   "屏東": 7
  },
+ "sources": [
+  {
+   "name": "文化部 iCulture 全國藝文活動開放資料",
+   "ok": true,
+   "fetched": 168
+  },
+  {
+   "name": "人工查證種子 data/curated.json",
+   "ok": true,
+   "fetched": 55
+  }
+ ],
  "events": [
   {
    "title": "科博館《奇幻自然》常設展",
    "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區館前路1號",
    "category": "展覽",
    "startDate": "2024-01-19",
    "endDate": "2034-12-31",
+   "startDateTime": "2024-01-19T09:00",
+   "endDateTime": "2034-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2024-01-19",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立自然科學博物館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立自然科學博物館",
    "feeText": "憑恐龍卡或展示場門票即可參觀，票價參考：https://www.nmns.edu.tw/ch/visit/ticket/",
    "description": "國立自然科學博物館迎來生命科學廳的華麗轉身，全新常設展《奇幻自然》即日起開幕，展區規劃5大主題，由科博館內近20名研究人員共同策劃，深入淺出呈現自然界的規則與奧祕。踏進展場首先映入眼簾是一件逾400歲的巨大臺灣雲杉標本，觀眾可在體驗區用嗅覺、觸覺感受它的氣味及紋理，還有身長近4公",
+   "organizer": "國立自然科學博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/fantastic/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "科博館《大地瑰寶》礦物常設展",
    "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區館前路1號",
    "category": "展覽",
    "startDate": "2025-09-17",
    "endDate": "2035-12-31",
-   "timeText": "00:00 開始",
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": [
+    {
+     "date": "2025-09-17",
+     "startTime": null,
+     "endTime": null,
+     "venue": "國立自然科學博物館"
+    }
+   ],
+   "timeText": null,
    "venue": "國立自然科學博物館",
    "feeText": "憑展示場門票或恐龍卡即可入場",
    "description": "歷時5年籌劃，國立自然科學博物館即日起隆重推出臺灣首座大型礦物常設展《大地瑰寶》，展區分為3廳、近600坪，匯聚本館30餘年珍稀礦物蒐藏，現場精選1700餘件礦物標本，包括巨大鐘乳石群、隨紫外線不同波段綻放絢麗光彩的螢光礦物、巨大心型的紫水晶洞、臺灣獨有寶藏北投石，以及曾為臺灣創",
+   "organizer": "國立自然科學博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://web3.nmns.edu.tw/Exhibits/114/2025earths-treasures/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "國史館臺灣文獻館文物大樓常設展",
+   "city": "南投",
+   "county": "南投縣",
+   "district": "南投市",
+   "address": "南投縣南投市中興新村光明一路254號",
+   "category": "節慶",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國史館臺灣文獻館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國史館臺灣文獻館",
+   "feeText": null,
+   "description": "一樓／館史室(採預約開放) 呈現本館各項重要業務興革之梗概以及組織與功能之遞嬗變異。展區分為：1.館史室總說明、2.組織沿革與辦公室搬遷新建、3.採集文獻、4.整理文獻、5.編纂文獻、6.推廣文獻、7.文獻人、8.文獻事、9.未來展望。 二樓／第二展示室－臺灣的民俗特色 呈現漢民",
+   "organizer": "國史館臺灣文獻館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9370101,
+    120.700722
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.th.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "竹藝博物館常設展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "南投市",
+   "address": "南投縣南投市建國路135號",
    "category": "燈飾",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "南投縣政府文化局"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "南投縣政府文化局",
    "feeText": null,
    "description": "展區介紹： 一、經典作品區，陳列竹編吳聖宗先生、黃塗山先生、李榮烈先生的竹編作品。還有結合竹材與其他媒材的創作，如黃麗淑女士的竹、漆結合；竹雕方面則有陳銘堂的「四勿」，葉基祥的「步步高升」，葉大川的「惜福」，林裕允的「蝴蝶蘭」等，都有很高的藝術造詣。 二、農漁獵用具區，我國向來以",
+   "organizer": "南投縣政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.908225,
+    120.681559
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nthcc.gov.tw/",
    "sourceKind": "official",
@@ -66,18 +179,41 @@
    "tags": [
     "傍晚",
     "好拍照"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "斷層槽溝保存館常設展（3月2日至6月1日空調設備改善工程休館）",
    "city": "南投",
+   "county": "南投縣",
+   "district": "竹山鎮",
+   "address": "南投縣竹山鎮集山路二段345號",
    "category": "燈飾",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "車籠埔斷層保存園區"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "車籠埔斷層保存園區",
    "feeText": "全票+50;團體票（20人以上）+30;優待票+30;6 歲以上，未滿 12 歲兒童+25",
    "description": "921地震是近年來對臺灣造成嚴重災害的地震之一，發生在民國88年9月21日，故稱為921地震，其震央位於集集鎮，因此又稱為集集地震。引起這場地震的主要原因是車籠埔斷層的再次錯動，因此為了瞭解斷層過往的錯動紀錄，地質學者開始進行相關研究。 槽溝是研究古地震紀錄最直接的方式，過去活動",
+   "organizer": "國立自然科學博物館車籠埔斷層保存園區",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.794722,
+    120.710611
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/park_cfpp/",
    "sourceKind": "official",
@@ -85,844 +221,2519 @@
    "tags": [
     "傍晚",
     "好拍照"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "亮光與暗影：1945年前後的臺灣重要史料微型展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "南投市",
+   "address": "南投縣南投市中興新村光明一路254號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國史館臺灣文獻館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國史館臺灣文獻館",
    "feeText": null,
    "description": "1945年前後的臺灣，是亮光與暗影交錯的年代，本展展出國史館與國史館臺灣文獻館在內的眾多關鍵性檔案史料，主題包含開羅宣言、戰爭終結、受降儀式、國府接收、行政長官公署成立、各級民意機關的建立、日產接收、日僑遣返、二二八事變，以及一連串去日本化與推展國語教育等重要檔案。除呈現國府、美",
+   "organizer": "國史館臺灣文獻館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9370101,
+    120.700722
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.th.gov.tw/new_site/index.php",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "漫遊里山-地方特色工藝材質展",
    "city": "南投",
-   "category": "展覽",
+   "county": "南投縣",
+   "district": "草屯鎮",
+   "address": "南投縣草屯鎮中正路573號",
+   "category": "地方特色",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
    "feeText": null,
    "description": "此展做為「漫活SLOHAS_是樂活事」實踐的場域，透過工藝啟動漣漪效應，讓觀覽者漫步生活工藝的日常中，展現「工藝是漫波快樂，生活事」的態度，更深入地感受簡單生活與土地的連結。 以「材質」為媒介，探討工藝創作如何透過對物性的理解與實踐，回歸人與自然、物質與精神的共生關係。希望涵蓋臺",
+   "organizer": "國立臺灣工藝研究發展中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9807747,
+    120.6918567
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ntcri.gov.tw/home/zh-tw",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "國史館臺灣文獻館史蹟大樓常設展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "南投市",
+   "address": "南投縣南投市中興新村光明一路254號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國史館臺灣文獻館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國史館臺灣文獻館",
    "feeText": null,
    "description": "史蹟大樓一樓／ 1.臺灣地形圖模型 2.史前遺址、平埔族、原住民族展示室 臺灣自明朝末年，開始有大量文獻記載，在此之前都屬史前時期，據考古學家研究，在距今約5萬年至1萬年的舊石器時代晚期，就開始有了人類活動的跡象。史前遺址從舊石器、新石器到金屬器時代，處處有先民活動遺址，為讓觀眾",
+   "organizer": "國史館臺灣文獻館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9370101,
+    120.700722
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.th.gov.tw/new_index/index.php",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
-  },
-  {
-   "title": "國史館臺灣文獻館文物大樓常設展",
-   "city": "南投",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:00 開始",
-   "venue": "國史館臺灣文獻館",
-   "feeText": null,
-   "description": "一樓／館史室(採預約開放) 呈現本館各項重要業務興革之梗概以及組織與功能之遞嬗變異。展區分為：1.館史室總說明、2.組織沿革與辦公室搬遷新建、3.採集文獻、4.整理文獻、5.編纂文獻、6.推廣文獻、7.文獻人、8.文獻事、9.未來展望。 二樓／第二展示室－臺灣的民俗特色 呈現漢民",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.th.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "地質科學廳常設展（3月2日至6月1日空調設備改善工程休館）",
    "city": "南投",
+   "county": "南投縣",
+   "district": "竹山鎮",
+   "address": "南投縣竹山鎮集山路二段345號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "車籠埔斷層保存園區"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "車籠埔斷層保存園區",
    "feeText": "全票+50;團體票（20人以上）+30;優待票+30;6 歲以上，未滿 12 歲兒童+25",
    "description": "地質科學廳為常設展區，利用3個展示區呈現地質科學教育的各種主題。第一區域以921地震為主軸，介紹斷層活動及研究過程，再透過互動教具演示，了解臺灣誕生的原因。第二區域介紹板塊構造學說的發展及砂箱實驗，臺灣原是海底的沉積物，受到板塊運動的影響，逐步抬升成擁有許多高山的海島，學者們想了",
+   "organizer": "國立自然科學博物館車籠埔斷層保存園區",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.794722,
+    120.710611
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/park_cfpp/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "電磁視界2.0：消失的科學家（3月2日至6月1日空調設備改善工程休館）",
    "city": "南投",
+   "county": "南投縣",
+   "district": "竹山鎮",
+   "address": "南投縣竹山鎮集山路二段345號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "車籠埔斷層保存園區"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "車籠埔斷層保存園區",
    "feeText": "全票+50;團體票（20人以上）+30;優待票+30;6 歲以上，未滿 12 歲兒童+25",
    "description": "園區與台灣電力公司策劃一座結合電磁科學教育的璀璨電塔，搭配「電磁視界」特展開幕，在2017年平安夜開始帶大家一探電與磁的奧妙！ 為何在以地震、地質為主題的園區要舉辦電學的特展呢？主要原因就來自於入口處的高壓電塔，過往大眾對於高壓電塔都認為是極度危險的設施，不只是高壓電，電磁波更是",
+   "organizer": "國立自然科學博物館車籠埔斷層保存園區",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.794722,
+    120.710611
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "「玉山大事記-認識玉山的歷史」常設展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "水里鄉",
+   "address": "南投縣水里鄉中山路一段515號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "玉山國家公園管理處水里遊客中心"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "玉山國家公園管理處水里遊客中心",
    "feeText": null,
    "description": "玉管處於民國74年4月10日成立，隨著時序更迭、歲月流逝，走入歷史軌跡，玉山這片瑰麗的園區究竟有多少前人篳路藍縷、承先啟後的努力，才有玉山現在的美好；因緣於想探索並存續這份代代相傳的使命，構思如何讓大眾認識玉山的歷史。本展蒐集具有代表性及歷史紀錄之展品（如重大事蹟公文及照片、第一",
+   "organizer": "玉山國家公園管理處",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.7919524,
+    120.8613785
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ysnp.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "戴勝益創作個展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "鹿谷鄉",
+   "address": "南投縣鹿谷鄉中正路二段211巷19號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:00",
+     "venue": "益品美術館"
+    }
+   ],
    "timeText": "09:30 開始",
    "venue": "益品美術館",
    "feeText": "門票+100",
    "description": "展覽王品集團創辦人戴勝益董事長長期學畫的作品。本次展覽主題：十二生肖。看看這些色彩繽紛、充滿童趣的生肖畫作，哪一幅是屬於你的生肖呢？不論是充滿力量的飛馬，還是笑容滿滿的粉紅小豬，每一幅畫都散發獨特的魅力，象徵對新年的美好祝福！歡迎大家前來美術館拍照打卡，和屬於你的生肖合影，留下與",
+   "organizer": "益品美術館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://epbooks.com.tw/ep-museum",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "梯間智慧--「好書精選」海報展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "南投市",
+   "address": "南投縣南投市中興新村光華路 123 號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立公共資訊圖書館中興分館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立公共資訊圖書館中興分館",
    "feeText": null,
    "description": "展出內容：「好書精選」主題相關海報。",
+   "organizer": "國立公共資訊圖書館中興分館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.949518,
+    120.694397
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "梯間智慧--「閱讀主題」海報展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "南投市",
+   "address": "南投縣南投市中興新村光華路 123 號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立公共資訊圖書館中興分館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立公共資訊圖書館中興分館",
    "feeText": null,
    "description": "展出內容：「閱讀」主題相關海報。",
+   "organizer": "國立公共資訊圖書館中興分館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.949518,
+    120.694397
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "工藝 臺灣：永續之道",
    "city": "南投",
+   "county": "南投縣",
+   "district": "草屯鎮",
+   "address": "南投縣草屯鎮中正路573號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
    "feeText": null,
    "description": "國立臺灣工藝研究發展中心自1954年顏水龍創立「南投縣工藝研究班」以來，至今已逾70年。2024年提出之「活工藝，工藝活」理念，2025年更進一步推出「工藝70+1」，以全新視角回應未來工藝價值。以提倡「漫活SLOHAS_是樂活事」，彰顯「工藝 是漫波快樂，生活事」的一種態度。 ",
+   "organizer": "國立臺灣工藝研究發展中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9807747,
+    120.6918567
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ntcri.gov.tw/home/zh-tw",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "自然史教育館常設展",
+   "city": "南投",
+   "county": "南投縣",
+   "district": "仁愛鄉",
+   "address": "南投縣仁愛鄉山農巷27號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立仁愛高級農業職業學校"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立仁愛高級農業職業學校",
+   "feeText": null,
+   "description": "以文字、圖片、燈箱、圖表及農耕器具、飾物、標本等實物陳列展出。 地下一樓展示區：飲食文化、服飾文化、原住民的陶瓷工藝文化、運輸文化等、農耕文化，漁、獵文化、居住文化等實物。 一樓展示區：除有原住民木雕文化展示外，也與科博館建立巡迴特展，每半年展出不同主題特展。 （115年1月21",
+   "organizer": "南投縣自然史教育館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    24.0212391,
+    121.1345879
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://nm.ravs.ntct.edu.tw/home?cid=3",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "流變之境─王振瑋的風景構築與空間感知",
    "city": "台中",
+   "county": "臺中市",
+   "district": "清水區",
+   "address": "臺中市清水區忠貞路21號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺中市港區藝術中心"
+    }
+   ],
    "timeText": "09:30 開始",
    "venue": "臺中市港區藝術中心",
    "feeText": null,
    "description": "王振瑋 擅長公共藝術計畫及大型雕塑，其創作中常見對生命本質的關懷，並思索藝術豐沛土地和人文的力量， 透過日常媒材的運用與轉化，用創意、造型、材料、工法，帶給觀眾一場深具啟發性的獨特體驗。 策展人陳一凡指出，「流變」指向時間與物質在移動中的生成；「之境」則是一段可被身體踏入、可被感",
+   "organizer": "臺中市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=eb3f40469c1b4122b5f25dc09b3ae6f2",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "唐藝庭《層疊的空間》、 洪聖雄《砌殼》",
    "city": "台中",
+   "county": "臺中市",
+   "district": "清水區",
+   "address": "臺中市清水區忠貞路21號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺中市港區藝術中心"
+    }
+   ],
    "timeText": "09:30 開始",
    "venue": "臺中市港區藝術中心",
    "feeText": null,
    "description": "《層疊的空間》唐藝庭(曾獲 111年臺灣美術新貌獎 評審團獎) 房屋在人的居住後才成為家，每棟房屋都有不同的結構與故事。 眷村的住宅會隨著居民的變化而生長，慢慢成為每一戶人家的樣子。 作者透過不同時期的建材，推衍曾經的生活軌跡：磚牆、水泥、馬賽克與波浪板，象徵不同時期的添加與變化",
+   "organizer": "臺中市港區藝術中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=b5177e51ea2a4f389854d4f3361ae78d",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "大墩典美．藏藝－〈相思樹〉、〈金色風光〉、〈五葉松蔭〉、〈一帆風順〉、〈古梅直筒〉、〈道〉",
    "city": "台中",
+   "county": "臺中市",
+   "district": "西區",
+   "address": "臺中市西區英才路600號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "21:00",
+     "venue": "臺中市大墩文化中心"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺中市大墩文化中心",
    "feeText": null,
    "description": "臺中市大墩文化中心透過空間規劃，於中心設置六個典藏展示特區，展示平面、立體等作品，包含書法、水墨、水彩、工藝、雕塑等多種類別，並定期輪番展出。每件展示作品都是經典之作，有其獨特之美，邀請民眾一起進入大墩，細細品味典藏之美。",
+   "organizer": "臺中市大墩文化中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.dadun.culture.taichung.gov.tw/Exhibition/ActiveDetail?g=AAD0001012",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "燈籠花與老臺灣的記憶",
    "city": "台中",
+   "county": "臺中市",
+   "district": "西區",
+   "address": "臺中市西區英才路600號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "21:00",
+     "venue": "臺中市大墩文化中心"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺中市大墩文化中心",
    "feeText": null,
    "description": "葡萄牙磁磚彩繪擁有悠久而深厚的藝術傳統，其創作形式有別於平面繪畫，需於方寸磁磚之間精準構圖、細膩鋪陳。本次展出作品以25片磁磚拼製完成，透過色彩與圖像的連續銜接，呈現獨特的視覺韻律，引領來館民眾細細品味來自異國的藝術風采。 ◎創作藝術家：陳映潔老師 ◎作品名稱：燈籠花與老臺灣的記",
+   "organizer": "臺中市大墩文化中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.dadun.culture.taichung.gov.tw/MessagePublic/MessageDetail?MPID=MP00000832",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
-  },
-  {
-   "title": "《臺南都會公園暨博物館園區》115.01月份街頭藝人表演",
-   "city": "台南",
-   "category": "音樂",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "14:00 開始",
-   "venue": "臺南市奇美博物館",
-   "feeText": "常設展全票+200;常設展優惠票+150;3F樂器廳+20",
-   "description": "1/4 14:00-17:00 觀景碼頭 米嚕 1/10 14:00-17:00 河馬家族 阿翰 1/11 14:00-17:00 風動草原 歸甲萬 1/24 14:00-17:00 觀景碼頭 米嚕 1/25 14:00-17:00 河馬家族 阿翰",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
-  },
-  {
-   "title": "臺南市奇美博物館【常設展】《時間的房間》",
-   "city": "台南",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:30 開始",
-   "venue": "臺南市奇美博物館",
-   "feeText": "常設展全票+200;常設展優惠票+150",
-   "description": "時間的房間 沉浸式劇場 走入時間的房間，您將進入《音樂的寓意》天井畫的時代背景，身歷其境參與它從 19 世紀迄今的流轉境遇。 場次｜華語解說每15分鐘一場、英語解說每整點一場 長度｜約 8 分鐘 資格｜自由參加，每場以 10 人為限，額滿為止",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.chimeimuseum.org/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
-  },
-  {
-   "title": "穹頂計畫",
-   "city": "台南",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:00 開始",
-   "venue": "臺南市奇美博物館",
-   "feeText": "三人組+1500;四人組+1700;五人組+1900;六人組+2100",
-   "description": "密函、陰謀、寶藏 一段跨越百年的糾葛，你是否能全身而退？ 遊戲中，你將化身為寶藏獵人《六奇士團》的成員，接受鑑定師委託前去奇美博物館調查名畫《音樂的寓意》，沒想到竟發現背後有著驚人的秘密！ 為了找出真相，你必須在各展廳中找尋線索，利用手機、道具和展品互相搭配，才能拼湊出百年前先人",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.chimeimuseum.org/event/62b9622897e39",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
-  },
-  {
-   "title": "穹頂計畫Ⅱ 潘神之子",
-   "city": "台南",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:00 開始",
-   "venue": "臺南市奇美博物館",
-   "feeText": "費用+1980",
-   "description": "奇美博物館的三座雕像在半夜憑空消失，現場沒有破壞痕跡也找不到監控影像，只剩一封神祕信函，看似與希臘神話暗藏關係？！ 當警方全力追查失竊藏品時，寶藏獵人團「六奇士」現身博物館，指出竊盜者的目的並不是為了嘲笑警方，而是一個狂妄的犯罪預告！ 希臘神話貫穿主題館藏 | 穿梭展廳解謎任務 ",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.chimeimuseum.org/event/62b96425d5e25",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "穹頂計畫III 末日慶典",
    "city": "台南",
-   "category": "展覽",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "節慶",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺南市奇美博物館",
    "feeText": "費用+1980",
    "description": "在上次盜竊藏品功虧一簣後，隱藏版的第七位成員奧德修斯再次對六奇士提出挑戰。他將過去盜竊的十二件希臘文物寄送至奇美博物館，同時宣稱將啟動偉大的「末日慶典」計畫，讓世界陷入狂喜之中。身為六奇士的你們，手上的線索只有一張奧德修斯掉落的照片，以及四位沒有不在場證明的嫌疑人。 你們的任務是",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b964cb3ff31",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "《臺南都會公園暨博物館園區》115.01月份街頭藝人表演",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "音樂",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T14:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "14:00",
+     "endTime": "17:00",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
+   "timeText": "14:00 開始",
+   "venue": "臺南市奇美博物館",
+   "feeText": "常設展全票+200;常設展優惠票+150;3F樂器廳+20",
+   "description": "1/4 14:00-17:00 觀景碼頭 米嚕 1/10 14:00-17:00 河馬家族 阿翰 1/11 14:00-17:00 風動草原 歸甲萬 1/24 14:00-17:00 觀景碼頭 米嚕 1/25 14:00-17:00 河馬家族 阿翰",
+   "organizer": "財團法人奇美博物館基金會",
+   "lineup": [
+    "(中華民國)米嚕/阿翰/歸甲萬"
+   ],
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "南科考古文物常設展互動劇場-兒童廳",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
+   "category": "親子",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣史前文化博物館南科考古館",
+   "feeText": "全票+80;團體票+60;優待票+50",
+   "description": "兒童廳以臺灣南島語族的神話故事，融合奇幻想像和傳承智慧。 「海洋劇場」帶領大家乘風破浪航向新世界 「火的傳說」動手體驗鑽木取火及燧石取火 「森林迷宮」透過聽聲辨位來尋找獵物進行團隊競賽 「太陽與樹精靈」史前意境的遊具 另外還有互動教具盒打造創意無限的考古遊戲體驗。 「沉浸式互動劇",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://stsp.nmp.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "臺南市奇美博物館【常設展】《時間的房間》",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
+   "timeText": "09:30 開始",
+   "venue": "臺南市奇美博物館",
+   "feeText": "常設展全票+200;常設展優惠票+150",
+   "description": "時間的房間 沉浸式劇場 走入時間的房間，您將進入《音樂的寓意》天井畫的時代背景，身歷其境參與它從 19 世紀迄今的流轉境遇。 場次｜華語解說每15分鐘一場、英語解說每整點一場 長度｜約 8 分鐘 資格｜自由參加，每場以 10 人為限，額滿為止",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.chimeimuseum.org/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "穹頂計畫",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "臺南市奇美博物館",
+   "feeText": "三人組+1500;四人組+1700;五人組+1900;六人組+2100",
+   "description": "密函、陰謀、寶藏 一段跨越百年的糾葛，你是否能全身而退？ 遊戲中，你將化身為寶藏獵人《六奇士團》的成員，接受鑑定師委託前去奇美博物館調查名畫《音樂的寓意》，沒想到竟發現背後有著驚人的秘密！ 為了找出真相，你必須在各展廳中找尋線索，利用手機、道具和展品互相搭配，才能拼湊出百年前先人",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.chimeimuseum.org/event/62b9622897e39",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "穹頂計畫Ⅱ 潘神之子",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "臺南市奇美博物館",
+   "feeText": "費用+1980",
+   "description": "奇美博物館的三座雕像在半夜憑空消失，現場沒有破壞痕跡也找不到監控影像，只剩一封神祕信函，看似與希臘神話暗藏關係？！ 當警方全力追查失竊藏品時，寶藏獵人團「六奇士」現身博物館，指出竊盜者的目的並不是為了嘲笑警方，而是一個狂妄的犯罪預告！ 希臘神話貫穿主題館藏 | 穿梭展廳解謎任務 ",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.chimeimuseum.org/event/62b96425d5e25",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "《穿越時空的航海家》",
    "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
    "timeText": "09:30 開始",
    "venue": "臺南市奇美博物館",
    "feeText": "費用+2200",
    "description": "全新AR實境遊戲 與你一同揭開那跨越400年的秘密！ 《穿越時空的航海家》有別於《穹頂計畫》系列，是奇美博物館首款具AR擴增實境功能的實境遊戲。 玩家將會扮演博物館館員，與穿越時空至當代的航海家漢斯相遇。 遊戲過程中必須根據漢斯口述到常設展尋找線索，再使用手機與道具解謎，才能一步",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/65a5df4f29d3c",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "臺南市奇美博物館【常設展】兵器廳",
    "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
    "timeText": "09:30 開始",
    "venue": "臺南市奇美博物館",
    "feeText": "常設展全票+200;常設展優惠票+150",
    "description": "【常設展】兵器廳 奇美博物館的兵器廳分為「歐洲」與「非歐洲」兩大展區。「歐洲區」將多元複雜的兵器分門別類介紹，並設置兵器演進長廊，展示史前至近現代十九世紀的代表性兵器，呈現兵器在歷史上整體進程的概念。「非歐洲區」則以地理位置劃分十多個不同展區，如中國、日本、非洲、印度波斯等，呈現",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "臺南市奇美博物館【常設展】藝術廳",
    "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
    "timeText": "09:30 開始",
    "venue": "臺南市奇美博物館",
    "feeText": "常設展全票+200;常設展優惠票+150",
    "description": "【常設展】藝術廳 西洋藝術作品以三大展廳呈現，包括「藝術廳」、「雕塑大道」、「羅丹廳」。遊走其間，能夠感受猶如置身國外美術館般的特別體驗，是許多台灣民眾印象深刻的主題場域。「藝術廳」將13至20世紀的藝術作品分成四個時期、八個展間呈現，跟隨策展邏輯循序觀賞，即可了解西洋藝術發展的",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "臺南市奇美博物館【常設展】動物廳",
    "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺南市奇美博物館",
    "feeText": "常設展全票+200;常設展優惠票+150",
    "description": "【常設展】動物廳 走入動物廳，躍然眼前的是大象家族，牠們引領大批動物們列隊歡迎前來參觀的民眾，展現出來自非洲草原的生命力！本展廳依不同洲別將動物標本分類展示，中島型開放式的設計，拉近遊客與動物標本的距離，讓人彷彿參與一場動物大遊行；另有模擬自然生態、動物習性的情境展櫃，幫助民眾輕",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "東區林森圖書館｜生態攝影常設展",
    "city": "台南",
+   "county": "臺南市",
+   "district": "東區",
+   "address": "臺南市東區林森路二段46號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T20:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "20:00",
+     "venue": "臺南市東區林森圖書館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺南市東區林森圖書館",
    "feeText": null,
    "description": "本館與荒野保護協會-台南分會合作，於本館公共樓梯間展示各攝影作家精彩生態攝影作品，藉由藝術美學傳達環境保護與重視生態觀念。",
+   "organizer": "臺南市東區林森圖書館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100064371172026",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "南科考古文物常設展-第三展廳",
    "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立臺灣史前文化博物館南科考古館",
    "feeText": "全票+80;團體票+60;優待票+50",
    "description": "考古學者們是如何從一件件破碎又細小的史前遺留中推敲出過去人類的生活文化呢? 透過對自然沉積的土壤地層以及人為活動遺留的文化層的觀察，考古學者們得以建立遺址中的時間關係；透過對平面現象的紀錄描繪出遺址中的空間關係；對遺址中出土的動、植物遺留的分析則提供當時自然環境的資訊；對陶器、石",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
-  },
-  {
-   "title": "南科考古文物常設展互動劇場-兒童廳",
-   "city": "台南",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:00 開始",
-   "venue": "國立臺灣史前文化博物館南科考古館",
-   "feeText": "全票+80;團體票+60;優待票+50",
-   "description": "兒童廳以臺灣南島語族的神話故事，融合奇幻想像和傳承智慧。 「海洋劇場」帶領大家乘風破浪航向新世界 「火的傳說」動手體驗鑽木取火及燧石取火 「森林迷宮」透過聽聲辨位來尋找獵物進行團隊競賽 「太陽與樹精靈」史前意境的遊具 另外還有互動教具盒打造創意無限的考古遊戲體驗。 「沉浸式互動劇",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://stsp.nmp.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "博物館的秘室",
    "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立臺灣史前文化博物館南科考古館",
    "feeText": "全票+80;團體票+60;優待票+50",
    "description": "經歷十數年之考古發掘工作，南科出土文物之質與量均有驚人發現。 現有南科園區考古發掘成果，出土之考古標本概分為四類，分別為人骨標本及其葬具、生態標本、遺物標本以及現象提取標本。 展示空間特別為觀眾呈現鮮少出現在公眾眼前的博物館文物保存與維護工作。 以南科考古遺址的墓葬遺跡出土流程為",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "南科考古文物常設展-裝置藝術「相遇石頭埔」",
    "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立臺灣史前文化博物館南科考古館",
    "feeText": "全票+80;團體票+60;優待票+50",
    "description": "博物館基地位於石頭埔遺址上方，石頭埔為新市區東側的舊地名，「相遇石頭埔」是博物館「時空隧道」手扶梯的開端；可看到一位史前人正從地底探坑向著階梯往上走出；另一位象徵先進、未來的科學家，正從階梯的另一端邁步向下。用兩人的“差異”呈現時間的凍結與停止，象徵古今融合之場域，試圖營造人類在",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "南科考古文物常設展-裝置藝術「召喚海洋」",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣史前文化博物館南科考古館",
+   "feeText": "全票+80;團體票+60;優待票+50",
+   "description": "本艘竹筏設計與製作概念係出自「享和三年癸亥-漂流臺灣チョプラン島之記」內容。 該書紀錄日本人文助於享和三年（約西元1803年）因船難，漂流至臺灣東部的チョプラン（約今東部秀姑巒溪出海口出處），定居於阿美族聚落，見聞阿美族的竹船，後回至日本，再口述給畫師所繪出的竹船樣態。 該內容敘",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://stsp.nmp.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "南科考古文物常設展-裝置藝術「 過往雲煙」",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣史前文化博物館南科考古館",
+   "feeText": "全票+80;團體票+60;優待票+50",
+   "description": "大廳的裝置藝術「過往雲煙」，為藝術家思考如何將科學發展快速以及面對文化流逝，試圖將時間和空間做以形式化的表達，南科園區昔日的種種； 希望藉由「過往雲煙」這一件裝置藝術，除了欣賞也能引發一些對自身經歷的一些感觸，通過述說對周圍環境的感知以及一個人是如何構建自己對某個空間的回憶，反映",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://stsp.nmp.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "南科考古文物常設展-裝置藝術「 糖廍與棚屋造型意象涼亭」",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣史前文化博物館南科考古館",
+   "feeText": "全票+80;團體票+60;優待票+50",
+   "description": "南科園區成立前，糖業地景橫跨幾百年的光陰，甘蔗田是這裡最重要的產物。 因此，在戶外景觀復育甘蔗，且放置清代榨甘蔗汁的石車，讓觀眾使用體會。 「糖廍」即早期以牛隻為動力，拉動石硨壓榨甘蔗並熬煮的製糖廠。 南科園區內道爺南遺址出土的四連灶遺跡，是臺灣歷史時期考古上的首次發現，另外出土",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://stsp.nmp.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "南科考古文物常設展-裝置藝術「 石硨」",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣史前文化博物館南科考古館",
+   "feeText": "全票+80;團體票+60;優待票+50",
+   "description": "石硨也稱蔗車，是臺灣早期的甘蔗壓榨機，以兩個花崗岩材質製成的齒輪狀石磨，用牛隻來拉動石硨，甘蔗從兩石磨中間插入，石磨相互咬合牽動旋轉，蔗汁就搾出，流入底盤，蔗渣再作二到三次夾搾，使蔗汁全部榨盡。石磨底盤有一根竹管連接煮糖室，煮糖室內部有鍋爐煮甘蔗汁，工人邊煮邊撈鍋上的浮渣，若用手",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://stsp.nmp.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "南科考古文物常設展-公共藝術「蔦松家 」",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "新市",
+   "address": "臺南市新市區南科三路10號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣史前文化博物館南科考古館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣史前文化博物館南科考古館",
+   "feeText": "全票+80;團體票+60;優待票+50",
+   "description": "蔦松家 The NiaoSung Family 藝術家：李明道 年份：2018 材料：不鏽鋼、汽車烤漆 尺寸：215x229x270 cm、79x79x209 cm、67x64x115 cm、48x50x85 cm、38X63X67 cm 維護管理單位：國立臺灣史前文化博物館 蔦",
+   "organizer": "國立臺灣史前文化博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://stsp.nmp.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "糖分與鹽分文學賞——臺南文學滋味",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區中正路1號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "18:00",
+     "venue": "國立臺灣文學館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣文學館",
+   "feeText": null,
+   "description": "「糖」與「鹽」從古至今都是民生必需品，臺南一帶的製糖及曬鹽產業，400多年來在臺灣發展史上有著舉足輕重的地位。鹽堆與甘蔗，廣袤大地與府城巷弄，承載著臺南的歷史變遷與在地記憶，幻化為文人墨客的文字風景，鹹甜之間皆是百味人生調和劑。 本展挑選32則作家摘句，有臺南在地的書寫，也有外地",
+   "organizer": "國立臺灣文學館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.992064,
+    120.203953
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=30102",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "文學力─書寫LÁN臺灣 常設展",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區中正路1號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "18:00",
+     "venue": "國立臺灣文學館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣文學館",
+   "feeText": null,
+   "description": "本展將以「注意，你已被文學包圍了」、「始動，島孕育的 ‧ 與海帶來的（～1895）」、「立志，文明開化的夢與傷（1895～1945）」、「跨越，窒息年代的游擊戰（1945～1980）」、「爆炸，每個人都飆出高音（1980～2000）」、「____，寫我們一起的未來」等六大主題展區",
+   "organizer": "國立臺灣文學館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.992064,
+    120.203953
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=00060",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "靚靚六堆．六堆常設展",
    "city": "屏東",
+   "county": "屏東縣",
+   "district": "內埔鄉",
+   "address": "屏東縣內埔鄉信義路588號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "六堆客家文化園區"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "六堆客家文化園區",
    "feeText": null,
    "description": "展區中介紹多位六堆作家，作品題材橫跨童趣、情感抒發與真實記錄，交織出那個時代的生活風景，也悄悄牽起我們與土地的情感連結。",
+   "organizer": "六堆客家文化園區",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "千歲巡狩，打造神舟",
    "city": "屏東",
+   "county": "屏東縣",
+   "district": "東港鎮",
+   "address": "屏東縣東港鎮船頭路9號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "18:00",
+     "venue": "屏東縣王船文化館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "屏東縣王船文化館",
    "feeText": null,
    "description": "臺灣首座以迎王祭典為主題設立之地方文化館，並典藏一艘由在地國寶級師傅親手打造的王船，透過沉浸式體驗，近距離認識王船的歷史脈絡與技藝傳承。 ◼️ 1F 海洋信仰｜以沉浸式劇場「生命的長河」，為迎王平安祭典與王船的歷史起源揭開序幕。 ◼️ 2F 千歲巡狩｜透過五大國家及民俗無形文化資",
+   "organizer": "屏東縣政府",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "與稻香共生常態展─台灣穀堡：稻米博物館",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "埤頭鄉",
+   "address": "彰化縣埤頭鄉彰水路二段526號",
    "category": "美食",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "台灣穀堡"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "台灣穀堡",
    "feeText": null,
    "description": "彰化縣是稻米栽種面積與產量的雙冠王，是台灣的糧倉，走在素樸的鄉間，稻田是充滿療癒的美景，自詡「米界模飯生」中興米，設立於埤頭鄉間的稻米博物館「台灣穀堡」，2010年開館以來成為稻田間的亮點，是體驗台灣稻米文化必訪的知性與感性場域。 文化 創意的年代，為讓遊客更深刻體驗從一粒米如何",
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ricecastle.com.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "彰化縣1895八卦山抗日保台史蹟常態展",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市中山路2段500號",
+   "category": "親子",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "彰化縣立圖書館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "彰化縣立圖書館",
+   "feeText": null,
+   "description": "館室入口一幕幕看板揭示清廷甲午戰爭失利，簽訂馬關條約割讓台灣，啟動台灣人民一連串抗日保台戰爭；1895乙未戰爭抗日義勇軍 一路打到八卦山，浴血奮戰寫下慘烈的一頁，可惜電影資金不足，沒在這一部分多著墨，但台灣人民乃至彰化人民愛台保國的勇敢無法從歷史上抹滅。 導覽員為參觀抗日保台史蹟",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.changhua.gov.tw/RowContent/19",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "「四面亮麗，八方驚奇」玻璃特展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮鹿工南四路30號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T08:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "08:00",
+     "endTime": "18:00",
+     "venue": "台灣玻璃館"
+    }
+   ],
    "timeText": "08:00 開始",
    "venue": "台灣玻璃館",
    "feeText": null,
    "description": "由台明將公司創立的「台灣玻璃館」，除了展示玻璃藝品，並以「四面亮麗、八方驚奇」的創意呈現於社會大眾眼前。館內以寓教於樂的方式，使參觀者能與玻璃有「零距離的另類接觸」；突破玻璃業傳統的刻板印象，讓人耳目一新，並使大眾深入了解這個晶瑩剔透的大千世界，一次滿足所有玻璃相關的知識與資訊。",
+   "organizer": "台灣玻璃館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.timingjump.com.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "漁業文物展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮復興路485號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T08:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "08:00",
+     "endTime": "17:00",
+     "venue": "彰化區漁會"
+    }
+   ],
    "timeText": "08:00 開始",
    "venue": "彰化區漁會",
    "feeText": null,
    "description": "常設展： 1.模型：利用一座「海上寮舍」的實際模型，呈現潮間帶蛤蜊養殖的景觀，為漁民利用退潮時綿延四、五公里的沙灘，以孟宗竹立樁，搭建海上看守與平常遮風避雨休憩的寮舍。 2.魚業相關文物：昔日使用的漁業文物、漁具大都已淘汰，為追懷早期漁業發展的歷史，館內也陳列了舊時沿岸漁撈業所使",
+   "organizer": "彰化區漁會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.cfa101.org.tw/BusinessIntroduction?enid=32085F977C307ADE0DC454D74F05C4FE",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "光復初期台灣戶籍資料展（花壇鄉戶政事務所）",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "花壇鄉",
+   "address": "彰化縣花壇鄉",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T08:00",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "08:00",
+     "endTime": "17:30",
+     "venue": "花壇鄉（彰化縣）="
+    }
+   ],
    "timeText": "08:00 開始",
    "venue": "花壇鄉（彰化縣）=",
    "feeText": null,
    "description": "文物展內容包含日據時期戶政文物、光復初期台灣戶籍制度之翻攝資料。",
+   "organizer": "彰化縣彰化市戶政事務所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://house.chcg.gov.tw/huatan/00home/index4.asp",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "蚵藝作品常態展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "芳苑鄉",
+   "address": "彰化縣芳苑鄉漁港路900號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T08:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "08:00",
+     "endTime": "17:00",
+     "venue": "王功蚵藝文化館"
+    }
+   ],
    "timeText": "08:00 開始",
    "venue": "王功蚵藝文化館",
    "feeText": null,
    "description": "將在地的蚵殼，加上泥塑土，轉化成人身的姿態，鳥類的羽身，結合漂流木、石頭、貝類等，不同素材，變化多端的作品，將平凡的蚵殼蛻變成動人的藝品，在館內展售。並有蚵殼DIY教學，在實際操作中可認識雕塑原理。",
+   "organizer": "王功蚵藝文化協會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.ork.org.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "鹿港鎮史文物常態展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮民權路160巷2號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T08:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "08:30",
+     "endTime": "17:30",
+     "venue": "鹿港街長宿舍（鹿港鎮史館）"
+    }
+   ],
    "timeText": "08:30 開始",
    "venue": "鹿港街長宿舍（鹿港鎮史館）",
    "feeText": null,
    "description": "鹿港街長宿舍揭牌啟用後,即吸引民眾踴躍前往參觀,在環境典雅的展區內,襯著悠揚的音樂聲,加上館方人員詳細解說有關展覽的老照片、檔案史料等內容背景,讓參觀民眾不虛此行,紛紛簽名留念,也為鎮史館打響開館後第一炮。",
+   "organizer": "彰化縣鹿港鎮公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.lukang.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "彰化基督教醫院院史文物展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市南校街135號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T16:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "venue": "彰化基督教醫院"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "彰化基督教醫院",
    "feeText": null,
    "description": "1896年11月29日，英國籍的蘭大衛醫師和梅監霧牧師，相偕到彰化來，他們選定中部地區，為醫療與宣教的工作據點。自此，彰化基督教醫院即成為中臺灣西方醫療的濫觴，他們帶來了西方的醫學與技術，也帶來了西方的教育、文明和人文思想。 彰基院史文物館是一部活的資料記錄館，透過我們設計的歷史",
+   "organizer": "彰化基督教醫院",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.cchhmuseum.org/archive/index.php",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "員林市警察故事館展覽",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "員林市",
+   "address": "彰化縣員林市",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T16:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "16:30",
+     "venue": "員林市（彰化縣）="
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "員林市（彰化縣）=",
    "feeText": null,
    "description": "為了帶動地方觀光發展，由員林鎮公所編列經費整修員林郡役場舊警察宿舍，與縣警局將舊警察宿舍規劃成警察故事館，陳列從日據時期至80年代的珍貴文物，包括二二八事件時源泉派出所提報的「奸徒名冊」和大村村長自清報告，還有40年代溪湖派出所員警到酒家查訪的珍貴照片，及早期警察使用的手搖式警報",
+   "organizer": "彰化縣警察局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://viablog.okmall.tw/blogview.php?blogid=1667",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "鎮館之寶─古月井記碑常態展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市中華路57號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "彰化市古月民俗館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "彰化市古月民俗館",
    "feeText": null,
    "description": "嘉慶六年(西元一八Ο一年)仲春，古月井記碑由當時彰化縣令胡應魁立於城隍廟，高二Ο五公分，寬六七公分，主要材質為臺灣樟木，立碑至今已有兩百餘年。碑中詳敘縣令捐俸購井之事，旁及當時彰化之生活環境，為彰化開發史之重要文物。然久經忽視，亦曾淪為踏腳板，雖城隍方以水泥牌樓固定保存，內部仍不",
+   "organizer": "彰化市公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/35",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "彰化縣縣史常態特展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市中山路2段500號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "彰化縣立圖書館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "彰化縣立圖書館",
    "feeText": null,
    "description": "家鄉事 故鄉史： 近幾年，隨著鄉土文化意識的抬頭，每個人開始注意自己家鄉的事，關心家鄉的歷史、地理環境，進而收集與推廣本縣的歷史文化，基於此，本局將原先之史蹟資料室重新規劃、整修，賦予更多的功能，更名為縣史館，於民國八十八年一月重新開館，冀能提供想認識本縣之 歷史文化之民眾、研究",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.bocach.gov.tw/subject/history/index.asp?act_id=4",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "蘭大弼根的故事常態展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市南校街135號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "彰化基督教醫院"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "彰化基督教醫院",
    "feeText": null,
    "description": "自稱「英籍台灣人」「我是台灣囝仔」的蘭大弼醫師曾說：「每一個人都有根，有根長入土地；我在台灣有根，人們記得我的家庭的好，很多人都記得我的父母….」，讓我們透過各種生活物品、藝術珍藏、生活展示、故事光廊、影像紀錄，一同感受深耕鄉土、關懷同仁、憐愛家人的蘭醫師。",
+   "organizer": "彰化基督教醫院",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://cchhmuseum.org/archive/index.php",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "元清觀民俗文物常態特展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市陳稜路126號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "元清觀民藝館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "元清觀民藝館",
    "feeText": null,
    "description": "彰化市元清觀是全台唯一以觀為名、供奉玉皇大帝的寺廟，附設民藝館更是收藏豐富的文物，元清觀建於清乾隆廿八年，是全台唯一以觀為名並供奉玉皇大帝的寺廟，彰化地方信眾習慣稱為「天公壇」，屬國家級古蹟，九十五年四月發生一場火災正殿毀損，目前修復工程完工，重新開放。元清觀附屬民藝館已開館，主",
+   "organizer": "彰化市公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/140",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "彰化縣立圖書館-書道館常態特展",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市中山路2段500號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "彰化縣立圖書館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "彰化縣立圖書館",
    "feeText": null,
    "description": "彰化縣立圖書館-書道館常態特展 書法藝術及用品展覽 本縣自雍正元年(1723)設縣，因鹿港作為商港，商業繁盛，帶動文風鼎盛，為本縣文化發展的起始點，延伸至彰化、員林、北斗、二林、和美等地，詩文書畫名家輩出。時至今日，彰化縣書法學習風氣仍然勝於其他縣市。 書法藝術盛行，民間學會林立",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.bocach.gov.tw/cp.aspx?n=184",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "呂碧銓文物常態展（田中鎮碧銓文物館）",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "田中鎮",
+   "address": "彰化縣田中鎮",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "田中鎮（彰化縣）="
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "田中鎮（彰化縣）=",
    "feeText": null,
    "description": "本鎮百年古典詩社「蘭社」社長呂碧銓先生文物館於民國100年5月29日落成啟用，展示其詩作、得獎紀念狀及書法作品，館址位於彰化縣田中鎮大社路1段70號，參觀預約電話(04)8742170、8751888。 「碧峰山人呂碧銓生於日治憂患之時，長於台島板蕩之世，既目見漢學興衰之遞變，又",
+   "organizer": "彰化縣田中鎮公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "溪湖糖廠-蒸汽火車展示",
    "city": "彰化",
+   "county": "彰化縣",
+   "district": "溪湖鎮",
+   "address": "彰化縣溪湖鎮彰水路二段762號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T16:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "16:30",
+     "venue": "溪湖糖廠"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "溪湖糖廠",
    "feeText": null,
    "description": "位於鐵道文化區內，建於1977年，原為鐵道檢車庫。2008年整修作為蒸汽火車展示館，展示台糖公司早期蒸汽火車頭（如編號604、326、364）、機關車、糖廠老照片及鐵道設施等，另可提供團體預約導覽服務。",
+   "organizer": "臺灣糖業股份有限公司",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://tourism.chcg.gov.tw/AttractionsContent.aspx?id=30&chk=b11a2980-1154-43b4-be28-59c39fb6e8c2",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "捏麵作品常態展（巫家捏麵館）",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "溪湖鎮",
+   "address": "彰化縣溪湖鎮",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "溪湖鎮（彰化縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "溪湖鎮（彰化縣）=",
+   "feeText": null,
+   "description": "「巫家捏麵館」目前規劃有兩個區域，一是可容納150人的捏麵教室，從事教學推展，另外是利用三合院廂房作為捏麵展示館，展示台灣傳統捏麵技藝作品。",
+   "organizer": "巫家捏麵館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/wufigure/?fref=ts",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "文化資產再利用成果展",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "溪湖鎮",
+   "address": "彰化縣溪湖鎮彰水路二段762號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T16:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "16:30",
+     "venue": "溪湖糖廠"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "溪湖糖廠",
+   "feeText": null,
+   "description": "溪湖糖廠「文化資產再利用成果展」於溪湖糖廠文物館二樓展出，每日09:00-16:30開放自由參觀，歡迎各界蒞臨觀賞。",
+   "organizer": "臺灣糖業股份有限公司、彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/tsc14.taisugar/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "賴和文物常態展",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市中正路1段242號4樓",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "賴和文教基金會（賴和紀念館）"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "賴和文教基金會（賴和紀念館）",
+   "feeText": null,
+   "description": "1994年財團法人賴和文教基金會成立，由賴和長孫賴悅顏任第一屆董事長。1995年成立賴和紀念館。館藏有完整之賴和遺物、藏書、字畫、手稿及相關文獻資料，並陸續蒐藏、展示彰化地區作家之手稿文物。",
+   "organizer": "賴和文教基金會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "http://www.laiho.org.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "許木農村文物紀念館展覽",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T16:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "venue": "鹿港鎮（彰化縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "鹿港鎮（彰化縣）=",
+   "feeText": null,
+   "description": "許木農村文物館主要是為了紀念本會許嘉種董事長已故的雙親而設立，館名許木即為董事長父親的名字。許董事長的父親許木先生白手興家，早年受雇為雜工，因為工作需要，經常要挑貨物來往於南勢庄及鹿港之間，因勤奮節儉，終能累積財富，一步步購置田產，為今日的帝寶工業奠定了堅實的基礎。 紀念館館址選",
+   "organizer": "帝寶教育基金會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://depoedu.org.tw/museum",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "吳肇勳書法館展覽",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮",
+   "category": "地方特色",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "鹿港鎮（彰化縣）="
+    }
+   ],
+   "timeText": "09:30 開始",
+   "venue": "鹿港鎮（彰化縣）=",
+   "feeText": null,
+   "description": "吳肇勳書法館位於鹿港老街區樞紐上，連結南北兩大景區為老街延伸區。成立於民國110年，提供一個專業書法展示空間，期許能作為推廣鹿港書法藝文的基地。 空間內展示各式書體，並藉由結合不同媒材展示出多樣性的書法生活藝術，並不定期的提供DIY活動讓遊客能夠體驗書法的樂趣。",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "彰化縣二二八暨人權紀念館常態展",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "北斗鎮",
+   "address": "彰化縣北斗鎮",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T16:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "16:30",
+     "venue": "北斗鎮（彰化縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "北斗鎮（彰化縣）=",
+   "feeText": null,
+   "description": "彰化縣二二八暨人權紀念館所在位置為歷史建築「北斗郡守官舍」，座落於彰化縣北斗鎮地政2巷18號。希冀藉由藝術的表現，傳遞二二八事件發生前後，關於彰化的在地故事。",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "長源醫院-鹿港歷史影像館常態展",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "17:30",
+     "venue": "鹿港鎮（彰化縣）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "鹿港鎮（彰化縣）=",
+   "feeText": null,
+   "description": "長源醫院是許蒼澤先生的故居，館內復舊長源醫院藥櫃、許家自設暗房等空間。許蒼澤的父親許讀醫生，是日治時期台中中學校（今台中一中）第一屆畢業生，許讀習醫後，回鹿港開設「長源醫院」。許讀在日治時期就接觸攝影，家中還自設暗房，沖洗相片。許蒼澤從小受到父親的影響，在耳濡目染下，16歲開始接",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "洪醒夫文學紀念公園-公共藝術及文學廊道",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "二林鎮",
+   "address": "彰化縣二林鎮",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "二林鎮（彰化縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "二林鎮（彰化縣）=",
+   "feeText": null,
+   "description": "洪醒夫文學紀念公園積1.7公頃，設有公共藝術區、水塘、溜滑梯、溜冰場、籃球場和幾處藝術形象。 公共藝術區有四件藝術作品，都是青銅雕像，有人說是洪醒夫少年塑像、牛的塑像，以及清水伯的耕鋤、灌蟋蟀的男孩。都是取材於洪醒夫文學作品的小人物與農村生活。是唯一稍有「文學具象」的畫面。 青銅",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=553372",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "董坐石硯藝術館展覽",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "二水鄉",
+   "address": "彰化縣二水鄉",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "18:00",
+     "venue": "二水鄉（彰化縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "二水鄉（彰化縣）=",
+   "feeText": null,
+   "description": "董坐出身硯台世家，從小隨父親董壬申從事螺溪石硯台製作。為求技藝經進，到花蓮參觀大理石廠，引進及改良切割機具，並精研硯雕技藝，跳脫父親的窠臼。他的作品內涵隨著時代演進，創作多元；從硯雕，到平面雕、浮雕到立雕，從植物、動物到寫實、抽象，都在他的指掌乾坤中。其中用六百公斤重的螺溪石創作",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.ntcri.gov.tw/home/zh-tw/placec/16982",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "2026年1月【詔安客家文化館-常設展-雲林詔安客主題展示館】",
    "city": "雲林",
+   "county": "雲林縣",
+   "district": "崙背鄉",
+   "address": "雲林縣崙背鄉民生路28之8號",
    "category": "展覽",
    "startDate": "2026-01-01",
    "endDate": "2026-12-29",
+   "startDateTime": "2026-01-01T08:30",
+   "endDateTime": "2026-12-29T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "08:30",
+     "endTime": "17:00",
+     "venue": "詔安客家文化館"
+    }
+   ],
    "timeText": "08:30 開始",
    "venue": "詔安客家文化館",
    "feeText": null,
    "description": "常設展 / 雲林詔安客主題展示館 1/1（四）～12/29（日） 地點：1、2 樓展區 如需導覽，請在一週前提出申請，相關規定請參考詔安客家文化館預約導覽申請。◎活動詳情可搜尋「詔安客家文化館」官方網站與粉絲專頁。",
+   "organizer": "雲林縣政府文化觀光處",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.76803,
+    120.355896
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100064895912386",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "鳳山歷史教室",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區017鄰光遠路161號",
    "category": "美食",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "大東文化藝術中心"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "大東文化藝術中心",
    "feeText": null,
    "description": "鳳山是高雄早期的開發地之一，清領時期，相對於左營舊城，稱為鳳山新城，推廣行銷大高雄鳳山城市人文風情，進而帶動當地觀光產業契機，特於大東文化藝術中心行政管理棟一樓開闢「鳳山歷史教室」，展示鳳山新城歷史文化、廟宇、古蹟遺址、鳳儀書院、美食及特色街區等，展覽內容有雙城古道意象、鳳山新城",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.625059,
+    120.363422
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "打狗英國領事館文化園區常設展",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區蓮海路20號",
    "category": "美食",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T19:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "19:00",
+     "venue": "打狗英國領事館文化園區"
+    }
+   ],
    "timeText": "10:00 開始",
    "venue": "打狗英國領事館文化園區",
    "feeText": "優惠票+39;二十人以上優待票+49;全票+99",
    "description": "英國領事館與登山古道，是全台唯一完整保存官邸及辦公室之領事館園區，引領民眾認識打狗開港及其在世界海洋經貿歷史發展的特殊文化意義。打狗英國領事館有得天獨厚遠眺西子灣海景夕照的迷人景致，歷年在博物館與地方文化館計畫補助下，完成修復及活化再利用，已成為全台最熱門的古蹟文化館之一，園區內",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.618911,
+    120.26685
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "見城館常設展",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "左營區",
+   "address": "高雄市左營區龜山巷157-2號",
    "category": "燈飾",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "見城館"
+    }
+   ],
    "timeText": "10:00 開始",
    "venue": "見城館",
    "feeText": "優待票+29;團體票+39;一般票+49",
    "description": "「見城館」以左營「鳳山縣舊城」歷史為核心，為全臺唯一結合光雕投影且動態演繹百年歷史的舊城模型展示，新科技演繹老歷史，一樓展示空間有具科技性的AR「穿越時空見城」及二樓VR「我們的舊城」的互動裝置設計，企望重新詮釋並再現舊城自明鄭迄今的歷史軌跡，讓民眾享受如重臨百年舊城、跨越古今的",
+   "organizer": "高雄市立歷史博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
@@ -930,18 +2741,41 @@
    "tags": [
     "傍晚",
     "好拍照"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "高雄市皮影戲館常設展",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "岡山區",
+   "address": "高雄市岡山區009鄰岡山南路42號",
    "category": "燈飾",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "高雄市政府文化局﹝岡山文化中心﹞"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "高雄市政府文化局﹝岡山文化中心﹞",
    "feeText": null,
    "description": "館內常設展覽亦重新規劃，不僅展示皮影戲偶、樂器、燈光、影窗等文物，更強調互動體驗與視覺效果的變化，像是設計早期皮影戲演出的暗室，搭設原始牛車戲台，享受最真實的古早味光、影演出實境。創新的親子劇場則設計可移動式舞台及親子座位，除讓偶戲演出有無限的可能，更拉近民眾之間的距離。難到來到",
+   "organizer": "高雄市立歷史博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.7832758,
+    120.2982709
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
@@ -950,177 +2784,1220 @@
     "室內",
     "傍晚",
     "好拍照"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "LEARPRINT 內惟聲響實驗 65聲道的交響體驗",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區馬卡道路329號",
    "category": "美食",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T11:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "11:00",
+     "endTime": "21:00",
+     "venue": "內惟藝術中心"
+    }
+   ],
    "timeText": "11:00 開始",
    "venue": "內惟藝術中心",
    "feeText": null,
    "description": "《LEARPRINT 內惟聲響實驗-65聲道的交響體驗》是法國音場設計與聲學創作人—阿蘭•馮榭（ALAIN FRANÇAIS）所作，乍看下為一顆顆純白簡樸的音箱組成，似乎不足為奇。但當你走進音箱之間，將感知到每種樂器無比清晰的聲音。每個音箱猶如一件件樂器真實地在耳邊演奏。與一般聆",
+   "organizer": "高雄市立美術館、財團法人高雄市愛樂文化藝術基金會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nwac.org.tw/tw/news-content/0378575Ae540",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "《微醺大飯店》沉浸式劇場",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區",
    "category": "美食",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T17:50",
+   "endDateTime": "2026-12-31T20:50",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "17:50",
+     "endTime": "20:50",
+     "venue": "鼓山區（高雄市）="
+    }
+   ],
    "timeText": "17:50 開始",
    "venue": "鼓山區（高雄市）=",
    "feeText": "單人票+2000;雙人票/張 +1850; 六人票/張+1750",
    "description": "《微醺大飯店 The Great Tipsy》是一場90分鐘結合互動表演、調酒、AI科技的「沉浸式體驗」，觀眾將會被帶入神祕大廳，並將故事的發展方向的選擇權交給觀眾決定，過程中包含5場演出、3杯調酒，打破以往對看秀、品酒的既定印象。 以劇場表演結合聲光、數位技術與餐飲感官刺激，打",
+   "organizer": "臺灣產學策進會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.surpriselab.com.tw/thegreattipsy/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "傍晚"
-   ]
-  },
-  {
-   "title": "生活藏寶圖",
-   "city": "高雄",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:30 開始",
-   "venue": "高雄兒童美術館",
-   "feeText": null,
-   "description": "生活日常即是我們每天所做、所想、所感覺的事物；它可能是一段時間、一種生活方式，也可能是一種生命狀態。這些看似平凡的生活，形塑了我們日常的每一天，也成為藝術家創作的靈感來源。 藝術家透過對生活的觀察與感知，不斷堆疊與延伸，將個人的成長經驗或情感記憶，與身邊的人、事、時、地、物相互連",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
-  },
-  {
-   "title": "回家：小林村的故事",
-   "city": "高雄",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:00 開始",
-   "venue": "甲仙區（高雄市）=",
-   "feeText": null,
-   "description": "「回家—小林村的故事」常設展，展覽內容包括記憶中的家、消失的家園、組合屋的日子、新家生活等四單元，透過口述記憶影像、文物、模型，搭配互動遊戲，以尋根探索型態呈現早期文獻記錄為「四社平埔」的大武壠族人如何來到這片土地建立家園、延續傳統；並刻劃經歷殤災的大武壠後裔如何展現堅韌意志聯手",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://xiaolin.khcc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": []
-  },
-  {
-   "title": "科學發展史/海報主題展",
-   "city": "高雄",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "timeText": "09:00 開始",
-   "venue": "高雄市立圖書館左新分館",
-   "feeText": null,
-   "description": "海報展介紹科學發展史：物質、能(力.熱.光.電)、應用、生物與醫學..等。讓民眾到館藉由展覽了解阿基米德、牛頓、赫茲、孟德爾科學發展史的知識與由來。",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "內惟藝術中心首展｜解惟．解圍 Once within Borders",
    "city": "高雄",
-   "category": "展覽",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區馬卡道路329號",
+   "category": "親子",
    "startDate": "2026-01-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T11:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "11:00",
+     "endTime": "21:00",
+     "venue": "內惟藝術中心"
+    }
+   ],
    "timeText": "11:00 開始",
    "venue": "內惟藝術中心",
    "feeText": null,
    "description": "「內惟藝術中心」，一座由內惟向城市開放的新型態藝術中心。透過與多元藝術體驗之互動，啟動「生活藝術‧藝術生活」城市文化新樣態。在這個場域中，透過社區導向的對話式藝術、當代影像與經典電影、藝術修復與診療等機能，開展出一個親子互動共學的公共生活與生活美學空間。以跨域、跨世代、跨族群「跨",
+   "organizer": "內惟藝術中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "旗山生活文化園區常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "旗山區",
+   "address": "高雄市旗山區022鄰文中路7號",
+   "category": "親子",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "高雄市旗山生活文化園區(原舊鼓山國小)"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "高雄市旗山生活文化園區(原舊鼓山國小)",
+   "feeText": null,
+   "description": "市定古蹟「舊鼓山國小」前身為日治時期蕃薯藔尋常高等小學校，戰後改制為鼓山國民小學。民國90年鼓山國小遷移至新校區，舊校區日治建物禮堂、辦公廳及北棟教室指定為古蹟。105年園區因地震閉園修復，109年分階段開放園區，園區設有「一日小學生．時光蕉囊」主題展，透過Q版小學生公仔及巨大擬",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.8903798,
+    120.4811207
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "高雄市電影館親子教育展-光影魔幻樂園",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區4鄰河西路10號",
+   "category": "親子",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T13:30",
+   "endDateTime": "2026-12-31T21:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "13:30",
+     "endTime": "21:30",
+     "venue": "高雄市電影館"
+    }
+   ],
+   "timeText": "13:30 開始",
+   "venue": "高雄市電影館",
+   "feeText": null,
+   "description": "「光影魔幻樂園」展覽在高雄市電影館夢幻開展！ 從現在開始，爸爸媽媽可以牽起孩子的手，來到電影館一樓，包覆在電影館專為孩子創造的友善空間，我們邀請大家徜徉在魔幻動物園，體會如森林萬花筒繽紛視覺的展場，探索一個又一個以「視覺暫留」產出的驚奇玩具，運用各種藝術形式啟發孩子對電影的興趣與",
+   "organizer": "高雄市電影館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.622671,
+    120.289122
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "高小雄冒險記",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區019鄰中正四路272號",
+   "category": "親子",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "高雄市立歷史博物館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "高雄市立歷史博物館",
+   "feeText": null,
+   "description": "本館為5歲以上的小朋友打造一個適合親子同樂的體驗空間，以擬人化的比喻手法，將「高雄」化身為一位名叫「高小雄」的男孩，搭配妹妹「高小美」及魔法師「高史伯」的角色，拉近與兒童觀眾的距離，並透過多元的展示媒介與互動參與方式來引導學習，希望小朋友玩得很開心，也可以學到關於高雄的知識。",
+   "organizer": "高雄市立歷史博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6267591,
+    120.2868723
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "生活藏寶圖",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區馬卡道路330號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "高雄兒童美術館"
+    }
+   ],
+   "timeText": "09:30 開始",
+   "venue": "高雄兒童美術館",
+   "feeText": null,
+   "description": "生活日常即是我們每天所做、所想、所感覺的事物；它可能是一段時間、一種生活方式，也可能是一種生命狀態。這些看似平凡的生活，形塑了我們日常的每一天，也成為藝術家創作的靈感來源。 藝術家透過對生活的觀察與感知，不斷堆疊與延伸，將個人的成長經驗或情感記憶，與身邊的人、事、時、地、物相互連",
+   "organizer": "高雄市立美術館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6578576,
+    120.2828147
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "回家：小林村的故事",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "甲仙區",
+   "address": "高雄市甲仙區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "甲仙區（高雄市）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "甲仙區（高雄市）=",
+   "feeText": null,
+   "description": "「回家—小林村的故事」常設展，展覽內容包括記憶中的家、消失的家園、組合屋的日子、新家生活等四單元，透過口述記憶影像、文物、模型，搭配互動遊戲，以尋根探索型態呈現早期文獻記錄為「四社平埔」的大武壠族人如何來到這片土地建立家園、延續傳統；並刻劃經歷殤災的大武壠後裔如何展現堅韌意志聯手",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://xiaolin.khcc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "科學發展史/海報主題展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "左營區",
+   "address": "高雄市左營區博愛三路453號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T09:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "09:00",
+     "endTime": "21:00",
+     "venue": "高雄市立圖書館左新分館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "高雄市立圖書館左新分館",
+   "feeText": null,
+   "description": "海報展介紹科學發展史：物質、能(力.熱.光.電)、應用、生物與醫學..等。讓民眾到館藉由展覽了解阿基米德、牛頓、赫茲、孟德爾科學發展史的知識與由來。",
+   "organizer": "高雄市立圖書館總館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6783295,
+    120.3046289
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "乘浪上港特展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "小港區",
+   "address": "高雄市小港區006鄰南星路2808號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T20:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "20:00",
+     "venue": "紅毛港文化園區"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "紅毛港文化園區",
+   "feeText": "優惠票+49;團體優待票+79;全票+99",
+   "description": "展示館透過充滿創意的展示手法與體驗設計，讓來到紅毛港園區參訪的鄉親和遊客能夠在此緬懷先民胼手胝足的開創精神，並穿梭時空體會從純樸年代發展到現今的海洋生活各類風貌。",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.5553185,
+    120.3608455
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "紅毛港舊物件展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "小港區",
+   "address": "高雄市小港區006鄰南星路2808號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T20:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "20:00",
+     "venue": "紅毛港文化園區"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "紅毛港文化園區",
+   "feeText": "優惠票+49;優待票+79;全票+99",
+   "description": "紅毛港舊物件展收集紅毛港居民未遷村前息息相關生活用品，藉由展示這些老舊物件追尋紅毛港前人的生活點滴。",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.5553185,
+    120.3608455
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "歷史建築旗山車站–糖鐵故事館常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "旗山區",
+   "address": "高雄市旗山區007鄰中山路1號",
+   "category": "地方特色",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T19:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "19:00",
+     "venue": "旗山車站(原旗山驛)"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "旗山車站(原旗山驛)",
+   "feeText": "--+30",
+   "description": "「旗山車站-糖鐵故事館」漫步在旗山老街，一座青藍色的八角式屋頂的童話屋矗立在街道的底部。旗山車站，糖業鐵路-旗尾線最重要的站點，高雄內山九區的門戶，日治時代擔負起糖、甘蔗、香蕉等產業的運輸重任，支撐起屬於旗山最黃金的風華年代，2005年登錄為歷史建築，2016年以糖鐵故事館的面貌",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.8846224,
+    120.4819792
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "「解密哨船頭」歴史展覽",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "鼓山區（高雄市）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "鼓山區（高雄市）=",
+   "feeText": null,
+   "description": "2018年高雄市政府透過「再造歷史現場–興濱計畫」，搬遷阻隔英國領事館與港灣長達33年的安檢所，使得水岸周邊歷史場域能延伸至港邊，融入市民生活，並且策畫「解密哨船頭」歴史展覽，藉由歷史描述、老照片、模型、影片等展示，讓民眾親臨歷史場景，一窺數百年來哨船頭的蛻變，具有絕佳景觀視野的",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "雄鎮北門常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "鼓山區（高雄市）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "鼓山區（高雄市）=",
+   "feeText": null,
+   "description": "雄鎮北門自1876年完工以來，歷經軍事、鐵道部職工休閒場所、高雄港務單位工作及信號塔台等用途，古蹟輪廓隱沒於私人占用建物與廢棄宿舍間，甚為可惜。高雄市政府自2004年起努力溝通協調，陸續拆除古蹟周邊與景觀不相融之建物。迄2016年獲文化部經費支持進行興濱計畫，終於等到古蹟修復工程",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "解鎖！北號誌樓常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "鼓山區（高雄市）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "鼓山區（高雄市）=",
+   "feeText": null,
+   "description": "高雄港站北號誌樓是目前全國唯一完整保存號誌樓建築及聯鎖裝置、聯動鐵管、轉轍器等設施的號誌樓。睽違14年的北號誌樓，111年修復完工啟用，以經典設計重現的型態展示百年前的鐵道聯鎖技術。 北號誌樓的核心號誌樓最核心、也最複雜的機能就是達成「號誌與號誌」、「號誌與道岔」、「道岔與道岔」",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "鳳鼻頭考古遺址常態展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "林園區",
+   "address": "高雄市林園區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "17:00",
+     "venue": "林園區（高雄市）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "林園區（高雄市）=",
+   "feeText": null,
+   "description": "高雄林園鳳鼻頭遺址為全台十一處國定遺址之一，豐厚的多文化層堆積完整展現南部史前文化的演變歷程；2021年文化部委託高市府設置「鳳鼻頭考古教育館」擔負鳳鼻頭遺址教育的推廣基地，歷經近一年多的籌劃建置，112年2月24日起開放民眾參觀。展場空間結合遺址影音資訊說明及出土文物展示，藉以",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "原頂林仔邊警察官吏派出所常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "林園區",
+   "address": "高雄市林園區002鄰福興街97號",
+   "category": "地方特色",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "17:00",
+     "venue": "原頂林仔邊警察官吏派出所"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "原頂林仔邊警察官吏派出所",
+   "feeText": null,
+   "description": "原頂林仔邊警察官吏派出所展示林園歷史、產業及生活等樣貌，呈現林園文化內涵及特色，讓參訪民眾瞭解林園的各個面貌，達文化教育效益。展示內容說明如下： A區：本歷史建築發展歷程：包含老屋故事、日治時期警察制度及老照片展示。 B區：林園區導覽：以林園區大地圖介紹文化景點、重要信仰中心、產",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.5047336,
+    120.3948189
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "「黃埔新村展示館」歷史文物展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T12:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "12:00",
+     "endTime": "17:00",
+     "venue": "鳳山區（高雄市）="
+    }
+   ],
+   "timeText": "12:00 開始",
+   "venue": "鳳山區（高雄市）=",
+   "feeText": null,
+   "description": "黃埔新村為台灣第一代眷村，因其建築特色及重要歷史背景，自2003年由高雄市政府登錄為文化景觀，全村完整保留。 「眷村」概指20世紀中葉，從大陸遷徙來臺的軍眷們居住以及後續發展的聚落，眷村文化更是紀敘臺灣移民史及多元族群象徵的重要成分。 因此「黃埔新村展示館」將臺灣眷村的文史脈絡，",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "歷史建築九曲堂泰芳商會鳳梨罐詰工場 (臺灣鳳梨工場)常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "大樹區",
+   "address": "高雄市大樹區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T12:00",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "12:00",
+     "endTime": "17:30",
+     "venue": "大樹區（高雄市）="
+    }
+   ],
+   "timeText": "12:00 開始",
+   "venue": "大樹區（高雄市）=",
+   "feeText": null,
+   "description": "大樹地區因為地理環境及氣侯條件適合鳳梨生長，成為鳳梨主要產區，先後曾有11家鳳梨罐頭工廠，而九曲堂因鐵路縱貫線設站以便於運輸，目前只剩泰芳商會第三、四工廠三棟建物，是全台唯一僅存日據時期的鳳梨產業建築，文化局歷經兩年修復工程，｢臺灣鳳梨工場｣於107年8月18日開放啟用。 臺灣鳳",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "POP! POP! POP!流行音樂互動展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區17鄰真愛路1號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "高雄流行音樂中心"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "高雄流行音樂中心",
+   "feeText": "敬老及里民票+99;學生及團體票+149;全票+199",
+   "description": "111年3月1日「POP! POP! POP!流行音樂互動展」於高流中心音浪塔開展，透過「全民策展」與「南方在地」2大概念出發，共設7大展區，分別為從後台出發、好歌共鳴、樂音流域、走入發聲現場、走入流行影像、在地音樂能量、及美麗島旋律，更與知名鐵三角合作，提供最好的聲音品質。 展",
+   "organizer": "高雄市政府、高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "藍寶石大歌廳《秀場傳奇》故事展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區17鄰真愛路1號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:30",
+   "endDateTime": "2026-12-31T17:50",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:30",
+     "endTime": "17:50",
+     "venue": "高雄流行音樂中心"
+    }
+   ],
+   "timeText": "10:30 開始",
+   "venue": "高雄流行音樂中心",
+   "feeText": "敬老及里民票+88;學生及團體票+128;全票+168",
+   "description": "— ❋ 藍寶石大歌廳《秀場傳奇》故事展 ❋ — —— 𝘿𝘼𝙉𝘾𝙀 𝙁𝙊𝙍 𝙔𝙊𝙐 𝄪 𝙎𝙄𝙉𝙂 𝙁𝙊𝙍 𝙔𝙊𝙐 —— ⊹ 展覽亮點 ⊹ 2 大展區：回到一個群星匯聚，五光十色的藍寶石大歌廳。 8 組深度訪談：從台前藝人、幕後工作者，再到文史工作者，一窺歌舞廳風華。 11 套經典秀",
+   "organizer": "高雄流行音樂中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "《謎知的冒險─開箱百年前的量水黑科技》量水器室特展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "鼓山區（高雄市）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "鼓山區（高雄市）=",
+   "feeText": null,
+   "description": "打狗水道淨水池量水器室於114年2月修復，11月完成佈展，首度開放百年量水器室現地參觀，結合修復成果、LINE互動導覽及文資網線上特展，引導民眾認識打狗自來水道工程智慧，提升文化資產保存與水資源教育推廣成效。",
+   "organizer": "高雄市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://heritage.kcg.gov.tw/KhccHeritageWebSite/ArticleManager/AssetsShowDetail/85380aba-040a-41b2-b",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "市定古蹟鳳儀書院常設展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區013鄰鳳明街62號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T10:30",
+   "endDateTime": "2026-12-31T18:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "10:30",
+     "endTime": "18:30",
+     "venue": "鳳儀書院"
+    }
+   ],
+   "timeText": "10:30 開始",
+   "venue": "鳳儀書院",
+   "feeText": "優惠票+25;優待票+39;全票+66",
+   "description": "鳳儀書院是台灣現存書院中年代最早，且規模完整與最大之書院，創建年代於清嘉慶19年(1814)。日治時期，台灣總督府大力推廣新式教育體制，書院因而日漸沒落，屋舍逐年殘破。戰後，屋舍相繼被租佔戶所用，書院格局嚴重受破壞。 文化局於民國96年發包整修，於102年10月修復完成，著手進行",
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6271266,
+    120.3589718
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "《畫雄影：港都扛棒仔》特展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區4鄰河西路10號",
+   "category": "展覽",
+   "startDate": "2026-01-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-01T13:30",
+   "endDateTime": "2026-12-31T21:30",
+   "sessions": [
+    {
+     "date": "2026-01-01",
+     "startTime": "13:30",
+     "endTime": "21:30",
+     "venue": "高雄市電影館"
+    }
+   ],
+   "timeText": "13:30 開始",
+   "venue": "高雄市電影館",
+   "feeText": null,
+   "description": "在數位娛樂尚未普及的年代，電影曾是大眾最重要的娛樂形式。戲院林立，百家爭鳴，觀眾絡繹不絕。為了吸引群眾進場，片商與戲院特別聘請專業畫師創作各式各樣的海報與手繪看板。這些作品色彩鮮明、構圖誇張，往往在觀眾尚未踏入戲院之前，就已經引發對電影劇情的無限想像。 當時街頭的廣告看板不只是宣",
+   "organizer": "高雄市電影館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.622671,
+    120.289122
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "「陳千武文學客廳」特色展覽",
    "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區精武路291之3號",
    "category": "展覽",
    "startDate": "2026-01-02",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T08:30",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "08:30",
+     "endTime": "21:00",
+     "venue": "臺中市精武圖書館"
+    }
+   ],
    "timeText": "08:30 開始",
    "venue": "臺中市精武圖書館",
    "feeText": null,
    "description": "卸下一天的疲憊，推開家門，迎面而來的是什麼呢？ˎˊ˗ 是舒適溫馨的生活感、還是每一天寫下的故事？ 是書香、還是流動中的空氣，所記錄下來的情感記憶。 ▪ 展覽介紹｜ 本次細膩溫潤的設計概念及展區布置，以作家陳千武客廳及書房為主體，輔以AI新科技，將珍貴的文史內容，如作家陳千武的手稿",
+   "organizer": "臺中市精武圖書館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/share/p/1CAKRmn7MY/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "彰化縣歷史建築-埔心羅厝天主堂文物館",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "埔心鄉",
+   "address": "彰化縣埔心鄉",
+   "category": "展覽",
+   "startDate": "2026-01-02",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T09:00",
+   "endDateTime": "2026-12-31T16:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "venue": "埔心鄉（彰化縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "埔心鄉（彰化縣）=",
+   "feeText": null,
+   "description": "埔心羅厝天主堂文物館，1905年設立為傳道師養成所，於2025年七月修復完畢，此建築被列入彰化縣的歷史建築，現階段展出許多珍貴文物，包括百年歷史的「天神鐘」，以及早期西索米樂團的樂器及古樂譜等。 羅厝天主堂占地約2430坪，環境幽静雅致，是中台灣天主教發源地，開創於清光緒元年(1",
+   "organizer": "彰化縣文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "2026年1月【雲林布袋戲館-「掌演乾坤」常設展】",
    "city": "雲林",
+   "county": "雲林縣",
+   "district": "虎尾鎮",
+   "address": "雲林縣虎尾鎮林森路一段498號",
    "category": "展覽",
    "startDate": "2026-01-02",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "雲林布袋戲館"
+    }
+   ],
    "timeText": "10:00 開始",
    "venue": "雲林布袋戲館",
    "feeText": null,
    "description": "「掌演乾坤」常設展依場館 最新公告為準1/2（五）起 地點：一樓常設展區 雲林是臺灣布袋戲的故鄉，這項風行百年的傳統表演藝術，在眾多在地藝師、劇團努力之下，不斷地與時俱進。透過策劃「掌演乾坤」展出館藏戲偶與文物的展示，期許能引發觀者對雲林地區發揚布袋戲文化有進一步認識，也讓初次認",
+   "organizer": "雲林縣政府文化觀光處",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yunlin.puppet",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "2026年1月【雲林布袋戲館-《傳藝之魂‧黃海岱與戲偶之道》特展】",
    "city": "雲林",
+   "county": "雲林縣",
+   "district": "虎尾鎮",
+   "address": "雲林縣虎尾鎮林森路一段498號",
    "category": "展覽",
    "startDate": "2026-01-02",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T10:00",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "venue": "雲林布袋戲館"
+    }
+   ],
    "timeText": "10:00 開始",
    "venue": "雲林布袋戲館",
    "feeText": null,
    "description": "《傳藝之魂‧黃海岱與戲偶之道》特展 地點：1樓特展區 黃海岱，一生與戲為伍，從學徒到師傅，從街頭戲棚走上國家舞台，是台灣布袋戲史上的重要推手。他不僅是技藝高超的偶師，更是擁有編、導、演全才的創作者。透過照片、手稿、戲服與珍貴文物，本展區呈現黃海岱的生命軌跡與創作歷程。從早年傳統演",
+   "organizer": "雲林縣政府文化觀光處",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yunlin.puppet",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "主題特展-旗津海洋舢舨系列特展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "旗津區",
+   "address": "高雄市旗津區中洲三路528號",
+   "category": "親子",
+   "startDate": "2026-01-02",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "高雄市立圖書館旗津分館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "高雄市立圖書館旗津分館",
+   "feeText": null,
+   "description": "主題特展-旗津海洋舢舨系列特展 藉由傳統工藝工法，運用木材縮小比例，手作手划舢舨船作品；一樓兒童閱讀區展出集結的作品，歡迎大家參觀作品展。",
+   "organizer": "高雄市立圖書館總館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.561674,
+    120.306998
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "主題特展-環保派對創藝綜合媒材特展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區4鄰鼓山三路19-3號",
+   "category": "親子",
+   "startDate": "2026-01-02",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "高雄市立圖書館鼓山分館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "高雄市立圖書館鼓山分館",
+   "feeText": null,
+   "description": "主題特展-環保派對創藝綜合媒材特展，集結小孩勇敢大膽的創作出專屬自己的創意作品在鼓山圖書館展出，本分館特別邀請Sandy老師及開心老師，一同推出「自然生活 創〝藝〞動動腦 兒童繪畫&手作課程」系列研習，以每月一堂課的方式，透過課程學習讓小孩增進生活中的美學涵養，並激發出孩子們更多",
+   "organizer": "高雄市立圖書館總館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6544722,
+    120.275386
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "樂齡幸福編織藝術讀書會與花語風車拼布手作讀書會作品展",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區1鄰大仁路179號5樓、6樓",
+   "category": "親子",
+   "startDate": "2026-01-02",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-02T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-02",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "高雄市立圖書館鹽埕分館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "高雄市立圖書館鹽埕分館",
+   "feeText": null,
+   "description": "樂齡幸福編織藝術讀書會和花語風車拼布手作讀書會上課學員作品成果展，利用館藏，共讀編織手作書籍，進行作品設計等。歡迎市民大小朋友一起來欣賞學員們的作品。",
+   "organizer": "高雄市立圖書館總館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.626715,
+    120.281874
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "纖維.種子花藝術裝置",
    "city": "台中",
+   "county": "臺中市",
+   "district": "大里區",
+   "address": "臺中市大里區勝利二路1號",
    "category": "展覽",
    "startDate": "2026-01-27",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-01-27T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-27",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "臺中市纖維工藝博物館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺中市纖維工藝博物館",
    "feeText": null,
    "description": "纖維，是植物留下的線索；種子，是時間孕育的起點；花，則是生命綻放的形貌。 《纖維，種子花》為臺中市纖維工藝博物館全新設置的纖維裝置藝術作品，由纖維藝術家陳淑燕創作，以自然纖維與植物意象為核心，透過編織語彙，將纖維的生命歷程轉化為一座持續生長的空間地景。 作品以竹構為骨架，運用植物",
+   "organizer": "臺中市纖維工藝博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://reurl.cc/NN3MQk",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "展覽",
@@ -1138,34 +4015,127 @@
    ],
    "timeText": "9:30-17:30（特展最後入場16:30）",
    "title": "奇美博物館《埃及之王：法老》",
-   "venue": "奇美博物館"
+   "venue": "奇美博物館",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "大英博物館鉅獻《埃及之王：法老》",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "展覽",
+   "startDate": "2026-01-29",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-29T09:30",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-01-29",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
+   "timeText": "09:30 開始",
+   "venue": "臺南市奇美博物館",
+   "feeText": "早鳥票+380;週三藝享票+2000;開幕限定票+2000;全   票+580;優惠票+480",
+   "description": "《埃及之王：法老》由奇美博物館與大英博物館共同合作，匯聚280件作品，是歷年埃及法老文物來臺規模之最！本次展覽以嶄新的觀點切入，透過七大主題探索法老的多元角色。藉由巨型雕像、金飾珍寶、外交泥板書信等珍貴文物，窺見統治歷史上最偉大的古代文明之一的神話與現實。 誠摯邀請您與我們一同穿",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "三昧堂精工布袋戲展",
    "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
    "category": "展覽",
    "startDate": "2026-01-31",
-   "endDate": "2027-01-31",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-01-31T10:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-01-31",
+     "startTime": "10:00",
+     "endTime": "17:00",
+     "venue": "嘉義縣表演藝術中心"
+    }
+   ],
    "timeText": "10:00 開始",
    "venue": "嘉義縣表演藝術中心",
    "feeText": null,
    "description": "展覽以「游於偶藝」為主題，展示由三昧堂創意木偶團隊製作的精緻戲偶，展現結合傳統工藝與現代時尚的「精工布袋戲」之美。",
+   "organizer": "嘉義縣表演藝術中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "篳路藍縷．大埔城故事多｜埔里社廳設治150年紀念主題特展",
    "city": "南投",
+   "county": "南投縣",
+   "district": "埔里鎮",
+   "address": "南投縣埔里鎮大學路500號",
    "category": "燈飾",
    "startDate": "2026-02-10",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-02-10T09:00",
+   "endDateTime": "2026-12-31T21:30",
+   "sessions": [
+    {
+     "date": "2026-02-10",
+     "startTime": "09:00",
+     "endTime": "21:30",
+     "venue": "國立暨南國際大學圖書館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立暨南國際大學圖書館",
    "feeText": null,
    "description": "本年度策展以科技兼具環保的方式呈現人文歷史記憶，利用圖像加強觀眾的印象，進入展場，走入時光隧道帶領大家穿越時空來到古早的大埔城探險，跟著年代的時間軸來認識各個主題，展區中充滿科技與人文藝術的結合，例如《蓽路藍縷 大埔城故事多》紀念專書的裝置藝術、故事導覽語音燈箱、竹林布幔與鏡面貼",
+   "organizer": "南投縣埔里鎮公所、南投縣埔里鎮民代表會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9511431,
+    120.9306649
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.lib.ncnu.edu.tw/index.php/tw/?fbclid=IwAR31wf7246eQMyBN4erTdYwfb4mC-0Trdib-kfTXSmN1kUqjxyLXIVAmfr0",
    "sourceKind": "official",
@@ -1174,89 +4144,424 @@
     "室內",
     "傍晚",
     "好拍照"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "工藝未來式-在山海間的冒險－工藝尋覓密&工藝玩玩聚（常設展）",
+   "city": "南投",
+   "county": "南投縣",
+   "district": "草屯鎮",
+   "address": "南投縣草屯鎮中正路573號",
+   "category": "親子",
+   "startDate": "2026-02-18",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-02-18T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-02-18",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+   "feeText": null,
+   "description": "【工藝未來式—在山海間的冒險】 本展以五感體驗為起點，展開一場屬於孩子的工藝冒險。4樓與5樓展間設計以一山一海為想像，營造如同走進臺灣島嶼自然風景中的探索旅程。 孩子們可以在「工藝尋覓密」裡，循著線索一步步探索工藝技法與製作工序的奧秘；也能在「工藝玩玩聚」中，透過遊戲化的體驗方式",
+   "organizer": "國立臺灣工藝研究發展中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9807747,
+    120.6918567
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "雕塑中的音符與舞步 常設展-纏繞的旋律",
    "city": "台中",
+   "county": "臺中市",
+   "district": "清水區",
+   "address": "臺中市清水區忠貞路21號",
    "category": "展覽",
    "startDate": "2026-03-01",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-03-01T09:00",
+   "endDateTime": "2026-12-31T17:30",
+   "sessions": [
+    {
+     "date": "2026-03-01",
+     "startTime": "09:00",
+     "endTime": "17:30",
+     "venue": "臺中市港區藝術中心"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "臺中市港區藝術中心",
    "feeText": null,
    "description": "1.〈形形色色（一）〉 創作理念：一對男女的對談，用鮮豔的色彩電纜線製作。表現出城市中的光明面，並充滿了朝氣，城市是由形形色色的人、事、物，我們的生活即是如此。 材質:電線、鐵 2.〈形形色色（二）〉 創作理念：爬樓梯的人用黑色的電線製作。表示城市中黑暗的角落及人心的提防。 材質",
+   "organizer": "臺中市港區藝術中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Exhibition/Exhibition_More?id=dea331196992437eb9b4577094aefe43",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
-   "title": "民間典藏與學術守護的傳承-胡秉正教授收藏展",
-   "city": "台中",
+   "title": "顏水龍的工藝精神與影響展",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "麻豆區",
+   "address": "臺南市麻豆區總爺5號",
    "category": "展覽",
-   "startDate": "2026-04-01",
+   "startDate": "2026-03-10",
    "endDate": "2026-12-31",
-   "timeText": "08:00 開始",
-   "venue": "南區（臺中市）=",
-   "feeText": null,
-   "description": "115.4.1-116.3.31 胡秉正教授收藏展 展示「民間典藏與學術守護的薪傳 」-原持政治大學胡秉正教授收藏由楊英邦及蔡碧璉教授捐贈之藏品 展覽亮點： 一盒火柴，承載了一個時代的記憶。本次特展展出胡秉正教授珍藏多年、並由楊英邦及蔡碧璉教授延續使命捐贈的火柴盒藏品。 從世界各",
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.south.taichung.gov.tw/2412362/post",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": []
-  },
-  {
-   "title": "2026 玩味六堆：從庄頭出發，走進屏東客庄的風土味緒",
-   "city": "屏東",
-   "category": "展覽",
-   "startDate": "2026-05-27",
-   "endDate": "2026-12-31",
+   "startDateTime": "2026-03-10T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-03-10",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "臺南市總爺藝文中心"
+    }
+   ],
    "timeText": "09:00 開始",
-   "venue": "竹田鄉（屏東縣）=",
+   "venue": "臺南市總爺藝文中心",
    "feeText": null,
-   "description": "一場關於歷史文物的陳列，更是一次關於「味道」與「記憶」的深度對話 在這裡，你會看見 📜 庄頭的記憶：那些傳承百年的器物，訴說著先民開拓的艱辛 🏔️ 六堆的靈魂：透過文物，重新連結起六堆不同庄頭的風貌 🥢 風土的味緒：每一件物件，都對應著土地長出來的在地滋味",
+   "description": "顏水龍為臺南下營人，1930年代留學日本及法國，為臺灣近代橫跨美術、工藝設計、設計教育與公共藝術領域之先驅。 本紀念館主要以「設計教育」、「工藝設計」及「美術與公共藝術」三大展覽主題，呈現顏先生對於臺灣各領域之重大貢敵與影響。",
+   "organizer": "臺南市政府文化局",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "民間典藏與學術守護的傳承-胡秉正教授收藏展",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "南區",
+   "address": "臺中市南區",
+   "category": "展覽",
+   "startDate": "2026-04-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-04-01T08:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-04-01",
+     "startTime": "08:00",
+     "endTime": "17:00",
+     "venue": "南區（臺中市）="
+    }
+   ],
+   "timeText": "08:00 開始",
+   "venue": "南區（臺中市）=",
+   "feeText": null,
+   "description": "115.4.1-116.3.31 胡秉正教授收藏展 展示「民間典藏與學術守護的薪傳 」-原持政治大學胡秉正教授收藏由楊英邦及蔡碧璉教授捐贈之藏品 展覽亮點： 一盒火柴，承載了一個時代的記憶。本次特展展出胡秉正教授珍藏多年、並由楊英邦及蔡碧璉教授延續使命捐贈的火柴盒藏品。 從世界各",
+   "organizer": "臺中市南區區公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.south.taichung.gov.tw/2412362/post",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "江村雄攝影美學教育館常設展",
+   "city": "南投",
+   "county": "南投縣",
+   "district": "埔里鎮",
+   "address": "南投縣埔里鎮大學路500號",
+   "category": "展覽",
+   "startDate": "2026-04-11",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-04-11T09:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-04-11",
+     "startTime": "09:00",
+     "endTime": "21:00",
+     "venue": "國立暨南國際大學圖書館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "國立暨南國際大學圖書館",
+   "feeText": null,
+   "description": "國立暨南國際大學與享譽國際的知名攝影師江村雄先生簽署合作意向書（MOU），宣布於暨大圖書館內設立「攝影美術館」。 攝影師江村雄提供其多年珍藏的攝影歷史資料、珍貴文物以及經典攝影作品，於館內進行長期展出，致力於梳理攝影歷史脈絡，為台灣影像藝術留下珍貴資產。 江村雄老師出身彰化員林，",
+   "organizer": "國立暨南國際大學",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9511431,
+    120.9306649
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/ncnulibrary",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "墨香茶藝──品茶．拓印質感體驗",
+   "city": "南投",
+   "county": "南投縣",
+   "district": "埔里鎮",
+   "address": "南投縣埔里鎮",
+   "category": "其他",
+   "startDate": "2026-05-09",
+   "endDate": "2026-12-26",
+   "startDateTime": "2026-05-09T10:00",
+   "endDateTime": "2026-12-26T15:40",
+   "sessions": [
+    {
+     "date": "2026-05-09",
+     "startTime": "10:00",
+     "endTime": "15:40",
+     "venue": "埔里鎮（南投縣）="
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "埔里鎮（南投縣）=",
+   "feeText": "茶道與拓印套組+500;茶道體驗+300;拓印卷軸手作體驗+200",
+   "description": "中台世界博物館推出「墨香茶藝」年度限定體驗行程，邀您暫別日常喧囂，體驗一場揉合茶與墨香的慢活時光。讓博物館不僅是知識的殿堂，也是療癒身心的場域。體驗由專人引領，帶您靜靜品味一杯好茶，以精心安排的茶席，讓溫潤的茶香陪伴沉澱思緒；隨後將邀您親自動手製作一幅拓印，從上墨、拍打到揭紙，專",
+   "organizer": "中台世界博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://ctwm-ma.oen.tw/events/3AYqUzBrLbLitUvMKo8UX22oafh",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "台灣演藝坊-風華再現",
+   "city": "南投",
+   "county": "南投縣",
+   "district": "草屯鎮",
+   "address": "南投縣草屯鎮中正路571之6號",
+   "category": "其他",
+   "startDate": "2026-05-15",
+   "endDate": "2026-12-28",
+   "startDateTime": "2026-05-15T10:00",
+   "endDateTime": "2026-12-28T15:00",
+   "sessions": [
+    {
+     "date": "2026-05-15",
+     "startTime": "10:00",
+     "endTime": "15:00",
+     "venue": "草屯鎮演藝中心"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "草屯鎮演藝中心",
+   "feeText": "全票+660;團體票+560;優待票價+330",
+   "description": "「台灣演藝坊」於2026年重磅回歸，此次活動不僅是精采絕倫的歌廳秀饗宴，更代表在地各界對長輩的暖心支持。希望透過這次活動能將溫暖傳遞至社會角落，讓長輩重溫昔日歌舞風華，並以實際行動落實企業社會責任，共同打造幸福宜居的草屯。",
+   "organizer": "台灣演藝坊",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    23.9791596,
+    120.6926463
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/taiwanshow571",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "哈囉，大笨鐘！",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鼓山區",
+   "address": "高雄市鼓山區6鄰美術館路80號",
+   "category": "親子",
+   "startDate": "2026-05-23",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-05-23T09:30",
+   "endDateTime": "2026-12-31T17:17",
+   "sessions": [
+    {
+     "date": "2026-05-23",
+     "startTime": "09:30",
+     "endTime": "17:17",
+     "venue": "高雄市立美術館"
+    }
+   ],
+   "timeText": "09:30 開始",
+   "venue": "高雄市立美術館",
+   "feeText": null,
+   "description": "參展藝術家︰BALLBOSS、李瑾倫、吳欣芷、吳紹華、季榆汝、張梓鈞 給小朋友的話 你去過英國嗎？你知道大笨鐘在哪裡？ 也許你看過電視裡的英國女王、紅色的雙層巴士，或是戴著高帽子的皇家衛兵。不然，你也一定聽過《愛麗絲夢遊仙境》、《小彼得兔》、《小熊維尼》，或是《哈利波特》的故事，",
+   "organizer": "高雄市立美術館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6566968,
+    120.2865511
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.kmfa.gov.tw/ExhibitionDetailC001100.aspx?Cond=d9e7d79d-4754-406c-b899-94fe5ad04419",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "2026 玩味六堆：從庄頭出發，走進屏東客庄的風土味緒",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "竹田鄉",
+   "address": "屏東縣竹田鄉",
+   "category": "展覽",
+   "startDate": "2026-05-27",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-05-27T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-05-27",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "竹田鄉（屏東縣）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "竹田鄉（屏東縣）=",
+   "feeText": null,
+   "description": "一場關於歷史文物的陳列，更是一次關於「味道」與「記憶」的深度對話 在這裡，你會看見 📜 庄頭的記憶：那些傳承百年的器物，訴說著先民開拓的艱辛 🏔️ 六堆的靈魂：透過文物，重新連結起六堆不同庄頭的風貌 🥢 風土的味緒：每一件物件，都對應著土地長出來的在地滋味",
+   "organizer": "屏東縣政府",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "星空音樂會-西伯米達部落樂團（5場）",
    "city": "南投",
+   "county": "南投縣",
+   "district": "仁愛鄉",
+   "address": "南投縣仁愛鄉",
    "category": "音樂",
    "startDate": "2026-06-20",
    "endDate": "2026-12-26",
+   "startDateTime": "2026-06-20T20:00",
+   "endDateTime": "2026-12-26T21:00",
+   "sessions": [
+    {
+     "date": "2026-06-20",
+     "startTime": "20:00",
+     "endTime": "21:00",
+     "venue": "仁愛鄉（南投縣）="
+    }
+   ],
    "timeText": "20:00 開始",
    "venue": "仁愛鄉（南投縣）=",
    "feeText": null,
    "description": "星空音樂會邀請原住民部落【西伯米達部落樂團】演出，並邀請現場熱情遊客獻唱。 演出地點：紅磚廣場 遇雨改至能高山莊交誼廳",
+   "organizer": "國立中興大學實驗林管理處",
+   "lineup": [
+    "(中華民國)西伯米達部落樂團"
+   ],
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://reurl.cc/M3QzNL",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "傍晚"
-   ]
+   ],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "《池上, ​ 凝視的刻度》",
    "city": "屏東",
+   "county": "屏東縣",
+   "district": "潮州鎮",
+   "address": "屏東縣潮州鎮",
    "category": "展覽",
    "startDate": "2026-06-26",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-06-26T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-06-26",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "潮州鎮（屏東縣）="
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "潮州鎮（屏東縣）=",
    "feeText": null,
    "description": "參展藝術家｜葉海地、范思琪、吳曉菁、馬克‧尼爾森、牛俊強、曾建穎、彭賢祥、劉致宏、黃青木 台灣好基金會推動「駐村藝術家計畫」，邀請藝術家走進池上居留一個月，在此放慢腳步，當腳步慢了下來，眼前的風景便有了深度；每一回對縱谷的屏息、每一次在土地的駐足，都是藝術家在池上重新定義時間的刻",
+   "organizer": "台灣好基金會",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "展覽",
@@ -1274,7 +4579,20 @@
    ],
    "timeText": null,
    "title": "市立美術館特展《麥可．克雷格-馬丁：日常・解碼》",
-   "venue": "高雄市立美術館"
+   "venue": "高雄市立美術館",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "燈飾",
@@ -1293,7 +4611,20 @@
    ],
    "timeText": "17:30–22:00",
    "title": "2026屏東聖誕節",
-   "venue": "屏東公園"
+   "venue": "屏東公園",
+   "county": "屏東縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -1312,23 +4643,56 @@
    ],
    "timeText": null,
    "title": "南紡購物中心 13 米 TOMICA 聖誕樹",
-   "venue": "南紡購物中心"
+   "venue": "南紡購物中心",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "temavelak 接手－承傳排灣族雙管口、鼻笛藝術行動展",
    "city": "屏東",
+   "county": "屏東縣",
+   "district": "瑪家鄉",
+   "address": "屏東縣瑪家鄉風景104號",
    "category": "展覽",
    "startDate": "2026-11-11",
    "endDate": "2026-12-31",
+   "startDateTime": "2026-11-11T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-11-11",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "原住民族委員會原住民族文化發展中心"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "原住民族委員會原住民族文化發展中心",
    "feeText": "全票+150;學生、軍警票+80;團體票+120",
    "description": "本展由伊誕創藝視界策劃執行，以排灣族珍貴的傳統樂器「口笛」與「鼻笛」為核心，透過聲音、故事與工藝，帶領觀眾以耳朵「看」見文化的形貌。 ． 展覽以單一動線設計，分為「主題說明」、「文化內涵」、「製作工藝」及「世界鼻笛比較」四大展區。觀眾可從排灣族達瓦蘭與比悠瑪部落的兄弟山與百步蛇傳",
+   "organizer": "原住民族委員會原住民族文化發展中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/tipcp.tw",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -1347,23 +4711,56 @@
    ],
    "timeText": "每日17:30-24:00",
    "title": "2026高雄聖誕生活節",
-   "venue": "高雄中央公園"
+   "venue": "高雄中央公園",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "森境中的精靈絮語_林秀娘個展",
    "city": "台中",
+   "county": "臺中市",
+   "district": "西區",
+   "address": "台中市西區英才路589巷6號1F(一館)、12號1F(二館)",
    "category": "展覽",
    "startDate": "2026-11-14",
    "endDate": "2026-12-26",
+   "startDateTime": "2026-11-14T15:00",
+   "endDateTime": "2026-12-26T18:00",
+   "sessions": [
+    {
+     "date": "2026-11-14",
+     "startTime": "15:00",
+     "endTime": "18:00",
+     "venue": "月臨畫廊"
+    }
+   ],
    "timeText": "15:00 開始",
    "venue": "月臨畫廊",
    "feeText": null,
    "description": "節錄自/廖仁義(國立臺北藝術大學博物館研究所退休教授，國立臺灣美術館前館長)〈心靈秘境的造型探險：林秀娘的陶瓷藝術世界〉 時間流逝，景物依舊，心境卻已改變。林秀娘持續發展「觀」系列作品，名稱雖有觀看之意，卻已逐漸從視覺視域轉移，準備從視覺經驗走向心靈經驗的造型。 好比「叢林」系列",
+   "organizer": "月臨畫廊",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.moongallery.com.tw/gallery_detail.asp?st=2&cat=381",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -1382,7 +4779,20 @@
    ],
    "timeText": "夜間亮燈",
    "title": "2026雲林Holy High聖誕月",
-   "venue": "斗六人文親水公園等十大光環境展區"
+   "venue": "斗六人文親水公園等十大光環境展區",
+   "county": "雲林縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -1400,7 +4810,20 @@
    ],
    "timeText": null,
    "title": "嘉義時光旅行案內所",
-   "venue": "嘉義文學館"
+   "venue": "嘉義文學館",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "展覽",
@@ -1418,7 +4841,20 @@
    ],
    "timeText": "週二至週日9:00-17:00（週一休館）",
    "title": "觀物視野―從物產至風景的生成",
-   "venue": "嘉義市立美術館本館棟1-3樓"
+   "venue": "嘉義市立美術館本館棟1-3樓",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "燈飾",
@@ -1437,7 +4873,20 @@
    ],
    "timeText": "每日17:30-22:30",
    "title": "2026台南聖誕燈節",
-   "venue": "河樂廣場"
+   "venue": "河樂廣場",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -1453,7 +4902,172 @@
    "tags": [],
    "timeText": "09:00-17:30",
    "title": "歐樂沃築夢城堡「粉紅耶誕」",
-   "venue": "歐樂沃築夢城堡（嘉義縣大林鎮大埔美園區九路18號）"
+   "venue": "歐樂沃築夢城堡（嘉義縣大林鎮大埔美園區九路18號）",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "2026年12月【大城鄉立圖書館-主題書展】",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "大城鄉",
+   "address": "彰化縣大城鄉中平路163號",
+   "category": "親子",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-01T08:30",
+   "endDateTime": "2026-12-31T18:00",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "startTime": "08:30",
+     "endTime": "18:00",
+     "venue": "彰化縣大城鄉立圖書館"
+    }
+   ],
+   "timeText": "08:30 開始",
+   "venue": "彰化縣大城鄉立圖書館",
+   "feeText": null,
+   "description": "2026年12月【大城鄉立圖書館-主題書展】 展期：12/1-12/31 展區： 1樓-兒童閱讀區、嬰幼兒閱讀區 2樓-主題書展示區 3樓-開架閱覽區",
+   "organizer": "彰化縣大城鄉立圖書館、彰化縣大城鄉公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/profile.php?id=100067193526955",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026年12月【和美鎮立圖書館-主題書展】",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "和美鎮",
+   "address": "彰化縣和美鎮道周路346號",
+   "category": "展覽",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-01T09:00",
+   "endDateTime": "2026-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "彰化縣和美鎮立圖書館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "彰化縣和美鎮立圖書館",
+   "feeText": null,
+   "description": "【12月份主題書展】 主題： 1F- 國語文圖書館 特展 2F- 與自己對話 特展 展書期間：115/12/01-115/12/31 展書地點：本館1F嬰幼兒區、本館2F展區",
+   "organizer": "彰化縣和美鎮立圖書館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/profile.php?id=100064506377025",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026年12月【埔鹽鄉立圖書館-主題書展】",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "埔鹽鄉",
+   "address": "彰化縣埔鹽鄉員鹿路2段60號",
+   "category": "展覽",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-01T09:00",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "startTime": "09:00",
+     "endTime": "21:00",
+     "venue": "彰化縣埔鹽鄉立圖書館"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "彰化縣埔鹽鄉立圖書館",
+   "feeText": null,
+   "description": "2026年12月【埔鹽鄉立圖書館-主題書展】 展期：12/1-12/31 展區：開架閱覽區",
+   "organizer": "彰化縣埔鹽鄉立圖書館、彰化縣埔鹽鄉公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/PuyanLibrary",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026年12月【員林市立圖書館-主題書展】",
+   "city": "彰化",
+   "county": "彰化縣",
+   "district": "員林市",
+   "address": "彰化縣員林市三民街2之1號",
+   "category": "展覽",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-01T08:30",
+   "endDateTime": "2026-12-31T21:00",
+   "sessions": [
+    {
+     "date": "2026-12-01",
+     "startTime": "08:30",
+     "endTime": "21:00",
+     "venue": "彰化縣員林市立圖書館"
+    }
+   ],
+   "timeText": "08:30 開始",
+   "venue": "彰化縣員林市立圖書館",
+   "feeText": null,
+   "description": "2026年12月【員林市立圖書館-主題書展】",
+   "organizer": "彰化縣員林市立圖書館、彰化縣員林市公所",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/yuanlinlibrary",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
   },
   {
    "title": "2026第30屆桃城美展",
@@ -1471,7 +5085,20 @@
    "sourceName": "wekengo.tw",
    "sourceUrl": "https://www.wekengo.tw/city/chiayi/weekend?when=all",
    "sourceKind": "info",
-   "isPier2": false
+   "isPier2": false,
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "市集",
@@ -1489,7 +5116,20 @@
    ],
    "timeText": null,
    "title": "風尚市集",
-   "venue": "新光三越台南西門新天地6F"
+   "venue": "新光三越台南西門新天地6F",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -1507,7 +5147,20 @@
    ],
    "timeText": "每日09:00-17:00",
    "title": "動物王國大探險－比薩大學自然史博物館",
-   "venue": "國立科學工藝博物館"
+   "venue": "國立科學工藝博物館",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "燈飾",
@@ -1526,7 +5179,20 @@
    ],
    "timeText": "17:30–22:00亮燈",
    "title": "台中耶誕嘉年華「夢幻童話」",
-   "venue": "舊台中火車站前廣場、綠川、柳川"
+   "venue": "舊台中火車站前廣場、綠川、柳川",
+   "county": "臺中市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -1544,7 +5210,20 @@
    ],
    "timeText": "週二至週日9:00-18:00（週一休館）",
    "title": "紙上征途：吉訶德大人的文學冒險",
-   "venue": "國立臺灣文學館"
+   "venue": "國立臺灣文學館",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "音樂",
@@ -1562,7 +5241,20 @@
    ],
    "timeText": "場次時間不一，含18:30-21:00場次",
    "title": "2026.12月東區公園街藝演出",
-   "venue": "臺南市東區公園"
+   "venue": "臺南市東區公園",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "美食",
@@ -1580,7 +5272,20 @@
    ],
    "timeText": null,
    "title": "南紡「冬日聖誕遊樂園」",
-   "venue": "南紡購物中心A2館1F南紡廣場"
+   "venue": "南紡購物中心A2館1F南紡廣場",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -1605,7 +5310,18 @@
    ],
    "schedule": [
     "12/18–1/1 室內音樂會、戶外演出與城市巡演，百場演出"
-   ]
+   ],
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -1624,7 +5340,20 @@
    ],
    "timeText": null,
    "title": "夜遊嘉城・冬夜奇境",
-   "venue": "嘉義市文化公園"
+   "venue": "嘉義市文化公園",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -1640,7 +5369,20 @@
    "tags": [],
    "timeText": null,
    "title": "《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
-   "venue": null
+   "venue": null,
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "燈飾",
@@ -1659,7 +5401,20 @@
    ],
    "timeText": "每週四至週日18:00-22:00",
    "title": "2027龍崎空山祭",
-   "venue": "虎形山公園"
+   "venue": "虎形山公園",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "高雄聖誕生活節・聖誕黃金週演唱會與市集",
@@ -1698,23 +5453,57 @@
     "12/25（五）聖誕節限定活動（無演唱會）",
     "12/26（六）15:50 逆行後室、17:00 INFERNAL CHAOS、18:10 漂流出口、19:20 大象體操、20:30 ABAO阿爆",
     "12/27（日）15:50 蕨鳴子、17:00 等阮返來、18:10 羊駝小姐、19:20 公館青少年、20:30 美秀集團"
-   ]
+   ],
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
    "city": "台中",
+   "county": "臺中市",
+   "district": null,
+   "address": "臺中市40453 臺中市北區館前路一號",
    "category": "展覽",
    "startDate": "2026-12-23",
    "endDate": "2028-12-31",
+   "startDateTime": "2026-12-23T09:00",
+   "endDateTime": "2028-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-12-23",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "人類文化廳二樓"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "人類文化廳二樓",
    "feeText": "全票100元，半票70元。",
    "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!",
+   "organizer": "國立自然科學博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    24.157234,
+    120.66606
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
-   "tags": []
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "其他",
@@ -1733,7 +5522,20 @@
    ],
    "timeText": null,
    "title": "2026草屯聖誕煙火嘉年華",
-   "venue": "台灣演藝坊（草屯）"
+   "venue": "台灣演藝坊（草屯）",
+   "county": "南投縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -1756,7 +5558,19 @@
     "婁峻碩SHOU",
     "PIZZALI＋林可綸",
     "白日夢廚房"
-   ]
+   ],
+   "county": "臺中市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "台南好Young搖滾耶誕演唱會",
@@ -1790,7 +5604,18 @@
    "schedule": [
     "18:00–22:30 演出（出場順序官方尚未公布）",
     "主持：徐凱希、籃籃、李多慧"
-   ]
+   ],
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "森之市「森誕小村」聖誕市集",
@@ -1809,7 +5634,20 @@
    "sourceName": "lantis.tw",
    "sourceUrl": "https://lantis.tw/tainan-mori-christmas-village-2026/",
    "sourceKind": "info",
-   "isPier2": false
+   "isPier2": false,
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "其他",
@@ -1827,18 +5665,53 @@
    ],
    "timeText": null,
    "title": "2026田中閃亮聖誕踩街嘉年華",
-   "venue": "田中站前廣場"
+   "venue": "田中站前廣場",
+   "county": "彰化縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "2026黃詩雅小提琴獨奏會《走向光明》",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
    "category": "音樂",
    "startDate": "2026-12-24",
    "endDate": "2026-12-24",
+   "startDateTime": "2026-12-24T19:30",
+   "endDateTime": "2026-12-24T21:15",
+   "sessions": [
+    {
+     "date": "2026-12-24",
+     "startTime": "19:30",
+     "endTime": "21:15",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
    "timeText": "19:30 開始",
    "venue": "衛武營國家藝術文化中心表演廳",
    "feeText": "800",
    "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.624172,
+    120.3422105
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
    "sourceKind": "official",
@@ -1846,7 +5719,8 @@
    "tags": [
     "室內",
     "傍晚"
-   ]
+   ],
+   "openDaysNote": null
   },
   {
    "category": "市集",
@@ -1865,7 +5739,20 @@
    ],
    "timeText": "15:00–22:00",
    "title": "勤美草悟聖誕村市集",
-   "venue": "PARK2草悟廣場"
+   "venue": "PARK2草悟廣場",
+   "county": "臺中市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "其他",
@@ -1883,7 +5770,20 @@
    ],
    "timeText": "12月25日至27日及1月1日至3日，每日10:00-12:00、14:00-16:00",
    "title": "2026繽紛綠聖誕－森林祝福卡",
-   "venue": "鰲鼓濕地生態展示館"
+   "venue": "鰲鼓濕地生態展示館",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "2026世界耶誕・異國風味嘉年華",
@@ -1899,7 +5799,20 @@
    "sourceName": "嘉義市立博物館",
    "sourceUrl": "https://www.facebook.com/cymmuseum/posts/pfbid02M1NSvCsD9jYcc9139m3z36auGoP6jmZv9tJjcXiYWmLF6ttfrE9MnQP5ks5oxpKil",
    "sourceKind": "official",
-   "isPier2": false
+   "isPier2": false,
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "小日市集冬日祭典",
@@ -1915,7 +5828,20 @@
    "sourceName": "udn.com",
    "sourceUrl": "https://udn.com/news/story/124378/9918483?from=searchresult",
    "sourceKind": "info",
-   "isPier2": false
+   "isPier2": false,
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -1947,7 +5873,18 @@
     "12/25（五）16:00 Juice Boy、17:00 someshiit山姆、18:00 FunkyMo、19:00 巴大雄、20:00 麋先生",
     "12/26（六）16:00 babyMINT、17:00 Sabrina胡恂舞、18:00 打倒三明治、19:00 小男孩樂團、20:00 洪佩瑜",
     "12/27（日）16:00 鄒序、17:00 西屯純愛組、18:00 魏嘉瑩、19:00 hue、20:00 鼓鼓呂思緯"
-   ]
+   ],
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -1965,7 +5902,20 @@
    ],
    "timeText": "週二至週四、週日10:30-17:30；週五、週六10:30-20:00；週一休館",
    "title": "山海匯藝-高雄市國際文化藝術協會會員聯展",
-   "venue": "高雄市文化中心至美軒"
+   "venue": "高雄市文化中心至美軒",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "衛武營黃昏市集－遇見冬日「聖誕夢」",
@@ -1984,25 +5934,142 @@
    "sourceName": "gliserland.com",
    "sourceUrl": "https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e9%ab%98%e9%9b%84%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c2026%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e7%94%9f%e6%b4%bb%e7%af%80%e3%80%81%e9%ab%98/",
    "sourceKind": "info",
-   "isPier2": false
+   "isPier2": false,
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區河西路99號",
    "category": "音樂",
    "startDate": "2026-12-25",
-   "endDate": "2026-12-27",
+   "endDate": "2026-12-25",
+   "startDateTime": "2026-12-25T19:30",
+   "endDateTime": "2026-12-25T21:10",
+   "sessions": [
+    {
+     "date": "2026-12-25",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "高雄市音樂館演奏廳"
+    }
+   ],
    "timeText": "19:30 開始",
    "venue": "高雄市音樂館演奏廳",
    "feeText": "2200、1800、1400、1000",
    "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6276246,
+    120.2868631
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "傍晚"
-   ]
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區金龍街112號",
+   "category": "音樂",
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-26",
+   "startDateTime": "2026-12-26T19:00",
+   "endDateTime": "2026-12-26T20:40",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "19:00",
+     "endTime": "20:40",
+     "venue": "新民高中藝術中心音樂廳"
+    }
+   ],
+   "timeText": "19:00 開始",
+   "venue": "新民高中藝術中心音樂廳",
+   "feeText": "2200、1800、1400、1000",
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    24.1583835,
+    120.687788
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "魔幻琺瑯/七宝烧體驗課程",
+   "city": "台南",
+   "county": "臺南市",
+   "district": null,
+   "address": "臺南市西門路一段６８９巷５９號",
+   "category": "親子",
+   "startDate": "2026-12-26",
+   "endDate": "2029-12-30",
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": null,
+     "endTime": null,
+     "venue": "藍晒圖文創園區"
+    }
+   ],
+   "timeText": null,
+   "venue": "藍晒圖文創園區",
+   "feeText": "1000↑",
+   "description": "琺瑯工藝/Enamel Process 琺瑯器即金屬胎琺瑯器，是一種集金屬製作與琺瑯釉料加工處理為一體的複合性工藝製品。它既具備金屬貴重、堅固的特點，又具備琺瑯釉料晶瑩、光滑及適用於裝飾的特點。 依據金屬胎琺瑯器在金屬加工工藝和琺瑯釉料具體處理方法上的不同，一般可將金屬胎琺瑯器分",
+   "organizer": "築好玩藝",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.986726,
+    120.196627
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/pg/juhauwanyi/events/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "音樂",
@@ -2020,25 +6087,144 @@
    ],
    "timeText": null,
    "title": "史蒂芬・賀夫和小提琴家黃俊文同台",
-   "venue": "嘉義縣表演藝術中心"
+   "venue": "嘉義縣表演藝術中心",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "新星扎根新秀鋼琴獨奏發表會",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區河西路99號",
    "category": "音樂",
    "startDate": "2026-12-26",
    "endDate": "2026-12-26",
+   "startDateTime": "2026-12-26T19:30",
+   "endDateTime": "2026-12-26T21:00",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "19:30",
+     "endTime": "21:00",
+     "venue": "高雄市音樂館演奏廳"
+    }
+   ],
    "timeText": "19:30 開始",
    "venue": "高雄市音樂館演奏廳",
    "feeText": "200",
    "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6276246,
+    120.2868631
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "傍晚"
-   ]
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "SOUNDS GREAT VOL.3",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區光遠路161號",
+   "category": "其他",
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-26",
+   "startDateTime": "2026-12-26T14:30",
+   "endDateTime": "2026-12-26T16:20",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "14:30",
+     "endTime": "16:20",
+     "venue": "大東文化藝術中心演藝廳"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "大東文化藝術中心演藝廳",
+   "feeText": "800、700、600、500",
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6247642,
+    120.3634355
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1H6Z2B3",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "SOUNDS GREAT VOL.3",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區光遠路161號",
+   "category": "其他",
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-26",
+   "startDateTime": "2026-12-26T18:00",
+   "endDateTime": "2026-12-26T18:00",
+   "sessions": [
+    {
+     "date": "2026-12-26",
+     "startTime": "18:00",
+     "endTime": "18:00",
+     "venue": "大東文化藝術中心演藝廳"
+    }
+   ],
+   "timeText": "18:00 開始",
+   "venue": "大東文化藝術中心演藝廳",
+   "feeText": "800、700、600、500",
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6247642,
+    120.3634355
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1H6Z2B3",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2057,25 +6243,61 @@
    ],
    "timeText": "晚上",
    "title": "2027嘉義新年音樂會",
-   "venue": "嘉義縣表演藝術中心"
+   "venue": "嘉義縣表演藝術中心",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "「拾」品樂十週年音樂會",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區河西路99號",
    "category": "音樂",
    "startDate": "2026-12-27",
    "endDate": "2026-12-27",
+   "startDateTime": "2026-12-27T19:00",
+   "endDateTime": "2026-12-27T21:00",
+   "sessions": [
+    {
+     "date": "2026-12-27",
+     "startTime": "19:00",
+     "endTime": "21:00",
+     "venue": "高雄市音樂館演奏廳"
+    }
+   ],
    "timeText": "19:00 開始",
    "venue": "高雄市音樂館演奏廳",
    "feeText": "500",
    "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.6276246,
+    120.2868631
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "傍晚"
-   ]
+   ],
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2103,7 +6325,19 @@
     "隨性樂團",
     "等阮返來",
     "IRIS賴儀雯"
-   ]
+   ],
+   "county": "南投縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -2122,7 +6356,20 @@
    ],
    "timeText": "00:00煙火",
    "title": "日月潭跨年煙火",
-   "venue": "日月潭水社／伊達邵碼頭"
+   "venue": "日月潭水社／伊達邵碼頭",
+   "county": "南投縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2150,7 +6397,18 @@
    ],
    "schedule": [
     "12/31晚間演出，00:00高空煙火（出場順序以官方公告為準）"
-   ]
+   ],
+   "county": "臺中市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "其他",
@@ -2168,7 +6426,20 @@
    ],
    "timeText": "12月31日19:00、1月1日18:00辦桌；營火晚會於晚間舉行",
    "title": "2027相聚好Young｜跨年迎新生活節",
-   "venue": "臺南柳營德元埤荷蘭村"
+   "venue": "臺南柳營德元埤荷蘭村",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2206,7 +6477,18 @@
    "schedule": [
     "18:00–00:30 跨年晚會，玖壹壹壓軸跨年",
     "主持：吳建恆、徐凱希"
-   ]
+   ],
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2246,7 +6528,18 @@
    ],
    "schedule": [
     "18:00–00:30 跨年晚會（出場順序以官方公告為準）"
-   ]
+   ],
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -2265,7 +6558,20 @@
    ],
    "timeText": "00:00煙火",
    "title": "大鵬灣跨年煙火",
-   "venue": "大鵬灣"
+   "venue": "大鵬灣",
+   "county": "屏東縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2292,7 +6598,19 @@
     "陳宇祥",
     "康庭瑋",
     "ZORN"
-   ]
+   ],
+   "county": "彰化縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2319,7 +6637,19 @@
     "申力安",
     "林琇琪",
     "Hot Shock樂團"
-   ]
+   ],
+   "county": "彰化縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2348,7 +6678,19 @@
     "李子森",
     "阿跨面",
     "BK"
-   ]
+   ],
+   "county": "雲林縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2376,7 +6718,19 @@
     "陳淑萍",
     "黃霆睿",
     "琳誼"
-   ]
+   ],
+   "county": "雲林縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2412,7 +6766,18 @@
     "19:00起演出，00:00倒數後亞灣跨年花火",
     "主持：木木林葦妮、黃偉晉",
     "FLOW與TRASH跨國限定合作"
-   ]
+   ],
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "市集",
@@ -2430,7 +6795,20 @@
    ],
    "timeText": "16:00至翌日01:00",
    "title": "今晚不關燈・高雄跨年青創市集",
-   "venue": "時代大道周邊"
+   "venue": "時代大道周邊",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "其他",
@@ -2448,7 +6826,20 @@
    ],
    "timeText": "23:52至翌日00:17",
    "title": "紫耀義大・樂享飛揚",
-   "venue": "義大世界"
+   "venue": "義大世界",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -2466,25 +6857,99 @@
    ],
    "timeText": null,
    "title": "斷與續：鳥居龍藏與當代臺灣原住民族的對話",
-   "venue": "國立臺灣史前文化博物館南科考古館2樓特展廳"
+   "venue": "國立臺灣史前文化博物館南科考古館2樓特展廳",
+   "county": "臺南市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "title": "字遊，自在：旅行文學展",
    "city": "台南",
+   "county": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區中正路1號",
    "category": "美食",
    "startDate": "2027-01-01",
    "endDate": "2027-01-03",
+   "startDateTime": "2027-01-01T09:00",
+   "endDateTime": "2027-01-03T18:00",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "09:00",
+     "endTime": "18:00",
+     "venue": "國立臺灣文學館"
+    }
+   ],
    "timeText": "09:00 開始",
    "venue": "國立臺灣文學館",
    "feeText": null,
    "description": "你最近一趟旅行是什麼時候？最喜歡去哪裡旅行？ 曾幾何時，旅行已經變成我們日常生活的一部份，不論是國旅或出國觀光，在社群上曬出風景與美食照，是許多人的共同經驗。 然而，旅行不只是身體的移動，更是視角與心境的轉換。當人們用文字記錄下旅途中的所見所聞，便是最初形式的旅行書寫。 臺灣的旅",
+   "organizer": "國立臺灣文學館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.992064,
+    120.203953
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=50194",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
     "室內"
-   ]
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "大英博物館鉅獻《埃及之王：法老》",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "仁德區",
+   "address": "臺南市仁德區文華路二段66號",
+   "category": "展覽",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-01T09:30",
+   "endDateTime": "2027-01-10T17:30",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "09:30",
+     "endTime": "17:30",
+     "venue": "臺南市奇美博物館"
+    }
+   ],
+   "timeText": "09:30 開始",
+   "venue": "臺南市奇美博物館",
+   "feeText": "早鳥票+380;週三藝享票+2000;開幕限定票+2000;全   票+580;優惠票+480",
+   "description": "《埃及之王：法老》由奇美博物館與大英博物館共同合作，匯聚280件作品，是歷年埃及法老文物來臺規模之最！本次展覽以嶄新的觀點切入，透過七大主題探索法老的多元角色。藉由巨型雕像、金飾珍寶、外交泥板書信等珍貴文物，窺見統治歷史上最偉大的古代文明之一的神話與現實。 誠摯邀請您與我們一同穿",
+   "organizer": "奇美博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
   },
   {
    "category": "市集",
@@ -2500,7 +6965,56 @@
    "tags": [],
    "timeText": null,
    "title": "貓來起大厝・檜意森活村",
-   "venue": "檜意森活村"
+   "venue": "檜意森活村",
+   "county": null,
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "三昧堂精工布袋戲展",
+   "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
+   "category": "展覽",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-31",
+   "startDateTime": "2027-01-01T10:00",
+   "endDateTime": "2027-01-31T17:00",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "10:00",
+     "endTime": "17:00",
+     "venue": "嘉義縣表演藝術中心"
+    }
+   ],
+   "timeText": "10:00 開始",
+   "venue": "嘉義縣表演藝術中心",
+   "feeText": null,
+   "description": "展覽以「游於偶藝」為主題，展示由三昧堂創意木偶團隊製作的精緻戲偶，展現結合傳統工藝與現代時尚的「精工布袋戲」之美。",
+   "organizer": "嘉義縣表演藝術中心",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
   },
   {
    "category": "音樂",
@@ -2516,7 +7030,20 @@
    "tags": [],
    "timeText": null,
    "title": "宇宙人《Dear You》Live Tour",
-   "venue": "高雄LIVE WAREHOUSE"
+   "venue": "高雄LIVE WAREHOUSE",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   },
   {
    "category": "展覽",
@@ -2534,18 +7061,89 @@
    ],
    "timeText": "週二至週四、週日10:30-17:30；週五、週六10:30-20:00；週一休館",
    "title": "痕跡之外－洪怡晴、沈美玲雙個展",
-   "venue": "高雄市文化中心至上館"
+   "venue": "高雄市文化中心至上館",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "郵玩數世界",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "三民區",
+   "address": "高雄市三民區",
+   "category": "展覽",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-01T09:00",
+   "endDateTime": "2027-01-10T17:00",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "三民區（高雄市）="
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "三民區（高雄市）=",
+   "feeText": null,
+   "description": "看看郵票裡的線條、形狀和色彩；找找那些熟悉的數字、規律和圖形；猜猜這些圖案背後藏著什麼數學故事?讓我們藉由一枚枚小小的郵票，踏上一場充滿數字、圖形和邏輯的冒險之旅。數學不只是計算，它也可以很美、很有趣，還能帶你去旅行，認識來自世界各地的文化。別擔心，這裡的數學一點也不難！只要用心",
+   "organizer": "郵政博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
   },
   {
    "title": "希望盛典・新・英雄再現",
    "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
    "category": "音樂",
    "startDate": "2027-01-04",
    "endDate": "2027-01-04",
+   "startDateTime": "2027-01-04T19:30",
+   "endDateTime": "2027-01-04T21:10",
+   "sessions": [
+    {
+     "date": "2027-01-04",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
    "timeText": "19:30 開始",
    "venue": "衛武營國家藝術文化中心音樂廳",
    "feeText": "1000、800、500",
    "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": [
+    22.624172,
+    120.3422105
+   ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
    "sourceKind": "official",
@@ -2553,7 +7151,8 @@
    "tags": [
     "室內",
     "傍晚"
-   ]
+   ],
+   "openDaysNote": null
   },
   {
    "category": "市集",
@@ -2571,7 +7170,20 @@
    ],
    "timeText": "12月31日17:00-00:30；1月1日至3日14:00-21:00",
    "title": "邊緣人市集 EDGEMAN MARKET｜DANCE 又何奈",
-   "venue": "駁二藝術特區大義區紅磚廊道暨大義公園"
+   "venue": "駁二藝術特區大義區紅磚廊道暨大義公園",
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "coord": null,
+   "openDaysNote": null
   }
  ]
 }
