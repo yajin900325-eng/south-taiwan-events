@@ -2,6 +2,7 @@ name: 每天更新活動資料
 
 on:
   schedule:
+    # 每天 00:00 UTC = 台灣時間每天 08:00
     - cron: "0 0 * * *"
   workflow_dispatch:
 
@@ -22,7 +23,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
+          git add data/events.json data/update-status.json
           if git diff --cached --quiet; then
             echo "資料無變更，不提交"
           else
