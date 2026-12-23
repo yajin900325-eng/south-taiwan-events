@@ -90,6 +90,7 @@ cursor:pointer;transition:transform .2s,box-shadow .2s;display:flex;flex-directi
 #map{height:min(68vh,620px);border-radius:var(--r);border:1px solid var(--line);box-shadow:var(--shadow);z-index:1}
 .mapbar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
 .leaflet-popup-content{font-family:inherit;font-size:14px;line-height:1.5}
+.navlink{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .dotpin{width:16px;height:16px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35)}
 .marker-cluster{background:rgba(125,111,146,.25)}
 .marker-cluster div{background:#7d6f92;color:#fff;font-weight:800;font-family:inherit}
@@ -257,8 +258,25 @@ async function copyText(t){try{await navigator.clipboard.writeText(t);toast("已
 async function shareText(title,text){if(navigator.share){try{await navigator.share({title,text});return}catch(e){if(e.name==="AbortError")return}}copyText(text)}
 function coordOf(city,text){const table=DISTRICT[city]||{};let best=null;
  for(const k of Object.keys(table).sort((a,b)=>b.length-a.length)){if(text&&text.includes(k)){best=table[k];break}}
- return best||CITY_CENTER[city]}
-function haversine(a,b){const R=6371,dLa=(b[0]-a[0])*Math.PI/180,dLo=(b[1]-a[1])*Math.PI/180;
+ return best||CITY_CENTER[city]||null}
+/* 座標可信度：verified=資料/地標搜尋的真實經緯度；approx=行政區或城市中心（僅概略展示，
+   不得用於精確導航或路線計算）；unknown=無可靠位置，不放標記。禁止 hash/隨機偏移假座標。 */
+function validCoord(c){return Array.isArray(c)&&c.length===2&&isFinite(c[0])&&isFinite(c[1])&&c[0]>21&&c[0]<26.5&&c[1]>118&&c[1]<123}
+function coordInfo(item){if(!item)return{coord:null,level:"unknown",label:"位置待確認"};
+ if(validCoord(item.coord))return{coord:item.coord,level:"verified",label:"已驗證位置"};
+ if(item.lat!=null&&item.lng!=null&&validCoord([+item.lat,+item.lng]))
+  return{coord:[+item.lat,+item.lng],level:"verified",label:"已驗證位置"};
+ const text=item.area||item.venue||item.address||"";
+ if(/線上|直播|未公布/.test(text)&&!item.area)return{coord:null,level:"unknown",label:"位置待確認"};
+ const dist=typeof districtOf==="function"?districtOf(item.city,text):"";
+ if(dist&&DISTRICT[item.city]&&DISTRICT[item.city][dist])
+  return{coord:DISTRICT[item.city][dist],level:"approx",label:"概略位置（"+dist+"中心，位置待確認）"};
+ if(item.city&&CITY_CENTER[item.city]&&(text||item.name||item.title))
+  return{coord:CITY_CENTER[item.city],level:"approx",label:"概略位置（"+item.city+"中心，位置待確認）"};
+ return{coord:null,level:"unknown",label:"位置待確認"}}
+function coordBadge(item){const ci=coordInfo(item);
+ return `<span class="tag ${ci.level==="verified"?"b":""}">${ci.label}</span>`}
+function haversine(a,b){if(!a||!b)return null;const R=6371,dLa=(b[0]-a[0])*Math.PI/180,dLo=(b[1]-a[1])*Math.PI/180;
  const h=Math.sin(dLa/2)**2+Math.cos(a[0]*Math.PI/180)*Math.cos(b[0]*Math.PI/180)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 /* ---------- filters ---------- */
 function isFree(e){return /免費/.test(e.feeText||"")||/(^|[^0-9,])0\s*元/.test(e.feeText||"")||(e.tags||[]).includes("免費")}
@@ -431,6 +449,7 @@ function eventCard(e){const id=evId(e);
  <div class="cbody"><h3>${esc(e.title)}</h3>
  <div class="meta"><i data-lucide="calendar"></i><span>${fmtD(e.startDate)}${e.endDate!==e.startDate?" – "+fmtD(e.endDate):""} ${esc(e.timeText||"")}</span></div>
  ${e.venue?`<div class="meta"><i data-lucide="map-pin"></i><span>${esc(e.venue)}</span></div>`:""}
+ <div class="meta">${coordBadge(e)}${e.venue&&!/線上|未公布|直播/.test(e.venue)?`<a class="navlink" target="_blank" rel="noopener" href="${itemNavUrl(e)}">Google Maps 搜尋</a>`:""}</div>
  <div class="meta"><i data-lucide="wallet"></i><span>${esc(e.feeText||"費用未公布")}</span></div>
  ${e.description?`<p class="desc">${esc(e.description)}</p>`:""}
  <div class="tags">${(e.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}${e.lineup&&e.lineup.length?`<span class="tag p">卡司 ${e.lineup.length} 組</span>`:""}</div>
@@ -443,11 +462,13 @@ function placeCard(p){const id=plId(p);
  <div class="thumb" style="background:${gradOf(p.name+p.city)}"><span class="citytag">${esc(p.city)}・${esc(p.category||p.type)}</span><i data-lucide="${placeIcon(p)}"></i>${favBtn(id)}</div>
  <div class="cbody"><h3>${esc(p.name)}</h3>${ratingHtml(p)}
  <p class="desc">${esc(p.desc||"")}</p>
- <div class="meta"><i data-lucide="map-pin"></i><span>${esc(p.area||"")}</span></div>
+ <div class="meta"><i data-lucide="map-pin"></i><span>${esc(p.area||"位置待確認")}</span></div>
+ <div class="meta">${coordBadge(p)}<a class="navlink" target="_blank" rel="noopener" href="${itemNavUrl(p)}">Google Maps 搜尋</a></div>
  <div class="meta"><i data-lucide="clock"></i><span>${esc(p.hours||"時間未公布")}</span></div>
  <div class="meta"><i data-lucide="wallet"></i><span>${esc(p.price||"價格未公布")}</span></div>
  <div class="tags">${(p.tags||[]).slice(0,4).map(t=>`<span class="tag b">${esc(t)}</span>`).join("")}</div></div></article>`}
-function bindCards(root){root.querySelectorAll("[data-fav]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();
+function bindCards(root){root.querySelectorAll(".navlink").forEach(a=>a.onclick=ev=>ev.stopPropagation());
+ root.querySelectorAll("[data-fav]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();
   const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);saveFavs();b.setAttribute("aria-pressed",favs.has(id))});
  root.querySelectorAll("[data-event]").forEach(c=>{const open=()=>openEvent(c.dataset.event);c.onclick=open;
   c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}}});
@@ -488,6 +509,15 @@ $("#scrim").onclick=closeDrawer;
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
 function navUrl(city,place){const q=place.includes(city)?place:city+" "+place;
  return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
+/* 導航一律用名稱+縣市+地址搜尋（降低同名誤判）；概略座標絕不用於導航。
+   僅已驗證座標且無地址時才以座標查詢。 */
+function itemNavUrl(item){const name=item.title||item.name||"";
+ const addr=item.address||item.area||item.venue||"";
+ const ci=coordInfo(item);
+ if(ci.level==="verified"&&!addr&&item.landmark)
+  return "https://www.google.com/maps/search/?api=1&query="+ci.coord[0]+","+ci.coord[1];
+ const parts=[name,item.city,addr].filter(Boolean);
+ return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([...new Set(parts)].join(" "))}
 function openEvent(id){const e=EVENTS.find(x=>evId(x)===id);if(!e)return;
  const highlights=[];if(e.description)highlights.push(e.description.slice(0,120));
  if(isFree(e))highlights.push("免費參加");(e.tags||[]).forEach(t=>highlights.push(t));
@@ -496,13 +526,14 @@ function openEvent(id){const e=EVENTS.find(x=>evId(x)===id);if(!e)return;
  <div class="drow"><i data-lucide="calendar"></i><span>${fmtD(e.startDate)}${e.endDate!==e.startDate?" – "+fmtD(e.endDate):""} ${esc(e.timeText||"")}</span></div>
  ${e.venue?`<div class="drow"><i data-lucide="map-pin"></i><span>${esc(e.venue)}</span></div>`:""}
  <div class="drow"><i data-lucide="wallet"></i><span>${esc(e.feeText||"費用未公布")}</span></div>
+ <div class="drow"><i data-lucide="locate-fixed"></i><span>${coordInfo(e).label}</span></div>
  ${e.lineup&&e.lineup.length?`<h3>卡司</h3><div class="lineup">${e.lineup.map(n=>`<span>${esc(n)}</span>`).join("")}</div>`:
    e.category==="音樂"?`<div class="drow"><i data-lucide="music"></i><span>卡司以官方公告為準</span></div>`:""}
  ${e.schedule&&e.schedule.length?`<h3>節目表</h3><ul class="sched">${e.schedule.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}
  <h3>活動重點</h3><ul class="sched">${[...new Set(highlights)].slice(0,5).map(s=>`<li>${esc(s)}</li>`).join("")}</ul>
  <div class="src">${e.sourceKind==="official"?"官方來源":"第三方整理"}・${esc(e.sourceName||"")}</div>
  <div class="dactions">
- ${e.venue&&!/線上|未公布|直播/.test(e.venue)?`<a class="btn primary" target="_blank" rel="noopener" href="${navUrl(e.city,e.venue)}"><i data-lucide="navigation"></i>導航到會場</a>`:""}
+ ${e.venue&&!/線上|未公布|直播/.test(e.venue)?`<a class="btn primary" target="_blank" rel="noopener" href="${itemNavUrl(e)}"><i data-lucide="navigation"></i>Google Maps 搜尋會場</a>`:""}
  <button class="btn purple" id="shareEv"><i data-lucide="share-2"></i>分享這場</button>
  ${e.sourceUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(e.sourceUrl)}"><i data-lucide="external-link"></i>查看來源</a>`:""}
  </div>`);
@@ -516,12 +547,13 @@ function openPlace(id){const p=PLACES.find(x=>plId(x)===id);if(!p)return;
  <span class="tag b">${esc(p.city)}・${esc(p.category||p.type)}</span><h2>${esc(p.name)}</h2>
  ${ratingHtml(p)?`<div class="drow"><i data-lucide="star"></i><span>Google 評價 ${ratingHtml(p)}</span></div>`:""}
  <p>${esc(p.desc||"")}</p>
- <div class="drow"><i data-lucide="map-pin"></i><span>${esc(p.area||"")}</span></div>
+ <div class="drow"><i data-lucide="map-pin"></i><span>${esc(p.area||"位置待確認")}</span></div>
+ <div class="drow"><i data-lucide="locate-fixed"></i><span>${coordInfo(p).label}</span></div>
  <div class="drow"><i data-lucide="clock"></i><span>${esc(p.hours||"時間未公布")}</span></div>
  <div class="drow"><i data-lucide="wallet"></i><span>${esc(p.price||"價格未公布")}</span></div>
  <div class="tags">${(p.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
  <div class="dactions">
- <a class="btn primary" target="_blank" rel="noopener" href="${navUrl(p.city,p.name+" "+(p.area||""))}"><i data-lucide="navigation"></i>導航</a>
+ <a class="btn primary" target="_blank" rel="noopener" href="${itemNavUrl(p)}"><i data-lucide="navigation"></i>Google Maps 搜尋</a>
  <button class="btn purple" id="sharePl"><i data-lucide="share-2"></i>分享</button>
  ${p.sourceUrl?`<a class="btn" target="_blank" rel="noopener" href="${esc(p.sourceUrl)}"><i data-lucide="external-link"></i>查看來源</a>`:""}
  </div>`);
@@ -537,38 +569,46 @@ const hasTrip=trip.stops.some(s=>s.item&&!s.removed);
  let h=`<div class="mapbar">${[["events","活動","calendar-days"],["spots","景點","map-pin"],["food","美食","utensils"]]
   .map(([k,l,ic])=>`<button class="chip" data-maptype="${k}" aria-pressed="${type===k}"><i data-lucide="${ic}"></i> ${l}</button>`).join("")}
   ${hasTrip?`<button class="chip blue" id="tripLayerBtn" aria-pressed="${state.showTrip}"><i data-lucide="route"></i> 一日遊路線</button>`:""}
-  <span class="count" style="margin:8px 4px">共 ${list.length} ${type==="events"?"場活動":type==="spots"?"個景點":"家美食"}・標記為城市／行政區中心位置（區域估算），點聚合數字可放大，點標記看資訊</span></div>
+  <span class="count" style="margin:8px 4px">共 ${list.length} ${type==="events"?"場活動":type==="spots"?"個景點":"家美食"}・標記僅已驗證座標或行政區／城市中心概略位置（同區標記會聚合），位置待確認者不放標記；點標記看資訊與導航</span></div>
 ${list.length?"":emptyHtml(type==="events"?"活動":type==="spots"?"景點":"美食")}<div id="map"></div>`;
   $("#main").innerHTML=h;icons();bindEmpty($("#main"));updateResultCount();
 $$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
  const tlb=$("#tripLayerBtn");if(tlb)tlb.onclick=()=>{state.showTrip=!state.showTrip;renderMap()};
- if(!window.L){$("#map").innerHTML='<div class="empty">地圖載入失敗，請檢查網路後重新整理</div>';return}
- if(map){map.remove();map=null}
+ if(!window.L){$("#map").innerHTML='<div class="empty">地圖載入失敗（地圖套件未載入），活動列表仍可使用；請檢查網路後重新整理</div>';return}
+ /* 單例管理：容器每次重建，先安全移除舊地圖避免重複初始化/空白 */
+ if(map){try{map.remove()}catch(e){} map=null;mapLayer=null;routeLine=null}
+ try{
  map=L.map("map",{scrollWheelZoom:true}).setView([23.6,120.6],8);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap 貢獻者",maxZoom:18}).addTo(map);
- mapLayer=(L.markerClusterGroup?L.markerClusterGroup({maxClusterRadius:55,spiderfyOnMaxZoom:true,showCoverageOnHover:false}):L.layerGroup()).addTo(map);
- const jitter=id=>{const h=hash(id);return[((h%100)/100-.5)*.03,(((h>>7)%100)/100-.5)*.03]};
- const dotIcon=color=>L.divIcon({className:"",html:`<div class="dotpin" style="background:${color}"></div>`,iconSize:[16,16],iconAnchor:[8,8]});
- const bounds=[];
- if(type==="events"){list.forEach(e=>{const c=coordOf(e.city,e.venue),j=jitter(evId(e));
-   const pt=[c[0]+j[0],c[1]+j[1]];bounds.push(pt);
-   L.marker(pt,{icon:dotIcon(CITY_COLOR[e.city])})
-   .addTo(mapLayer).bindPopup(`<b>${esc(e.title)}</b><br>${esc(e.city)}・${esc(e.category)}<br>${fmtD(e.startDate)} ${esc(e.timeText||"")}<br>${esc(e.venue||"")}<br><button class="btn" style="margin-top:8px" onclick="openEvent('${evId(e)}')">看詳情</button>`)})}
-  else{
-list.forEach(p=>{const hasReal=p.lat!=null&&p.lng!=null;const c=hasReal?[p.lat,p.lng]:coordOf(p.city,p.area),j=hasReal?[0,0]:jitter(plId(p));
-   const pt=[c[0]+j[0],c[1]+j[1]];bounds.push(pt);
-   L.marker(pt,{icon:dotIcon(CITY_COLOR[p.city])})
-   .addTo(mapLayer).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.city)}・${esc(p.area||"")}${p.rating?`<br>★ ${p.rating}／${p.reviews}則`:""}<br><button class="btn" style="margin-top:8px" onclick="openPlace('${plId(p)}')">看詳情</button>`)})}
+ mapLayer=(L.markerClusterGroup?L.markerClusterGroup({maxClusterRadius:55,spiderfyOnMaxZoom:true,showCoverageOnHover:false,chunkedLoading:true}):L.layerGroup()).addTo(map);
+ }catch(e){$("#map").innerHTML='<div class="empty">地圖初始化失敗，活動列表仍可使用</div>';map=null;return}
+ const dotIcon=(color,approx)=>L.divIcon({className:"",html:`<div class="dotpin" style="background:${color};${approx?"opacity:.55;border-style:dashed":""}"></div>`,iconSize:[16,16],iconAnchor:[8,8]});
+ const bounds=[];let unknownCount=0;
+ const addMarker=(item,popup)=>{const ci=coordInfo(item);
+  if(!ci.coord){unknownCount++;return}
+  bounds.push(ci.coord);
+  L.marker(ci.coord,{icon:dotIcon(CITY_COLOR[item.city]||"#64737e",ci.level!=="verified")})
+   .addTo(mapLayer).bindPopup(popup(ci))};
+ if(type==="events"){list.forEach(e=>addMarker(e,ci=>
+   `<b>${esc(e.title)}</b><br>${esc(e.city)}・${esc(e.category)}<br>${fmtD(e.startDate)} ${esc(e.timeText||"")}<br>${esc(e.venue||"位置待確認")}<br>${ci.label}<br><button class="btn" style="margin-top:8px" onclick="openEvent('${evId(e)}')">查看詳細資料</button> <a class="btn" style="margin-top:8px" target="_blank" rel="noopener" href="${itemNavUrl(e)}">導航</a>`))}
+  else{list.forEach(p=>addMarker(p,ci=>
+   `<b>${esc(p.name)}</b><br>${esc(p.city)}・${esc(p.category||p.type)}<br>${esc(p.area||"位置待確認")}${p.rating?`<br>★ ${p.rating}／${p.reviews}則`:""}<br>${ci.label}<br><button class="btn" style="margin-top:8px" onclick="openPlace('${plId(p)}')">查看詳細資料</button> <a class="btn" style="margin-top:8px" target="_blank" rel="noopener" href="${itemNavUrl(p)}">導航</a>`))}
+ if(unknownCount){const bar=document.createElement("p");bar.className="count";
+  bar.textContent="其中 "+unknownCount+" 筆位置待確認，未放標記，可由列表查看詳細資料與 Google Maps 搜尋。";
+  $("#map").before(bar)}
  if(state.showTrip&&hasTrip){const times=tripStartTimes();
   const active=trip.stops.map((s,i)=>({s,i})).filter(x=>x.s.item&&!x.s.removed);
-  const pts=active.map(x=>itemCoord(x.s.item));pts.forEach(pt=>bounds.push(pt));
-  routeLine=L.polyline(pts,{color:"#5d7488",weight:4,dashArray:"8 6"}).addTo(map);
-  active.forEach((x,k)=>{const it=x.s.item,name=it.title||it.name;
+  const pts=active.map(x=>coordInfo(x.s.item).coord);
+  const linePts=pts.filter(Boolean);linePts.forEach(pt=>bounds.push(pt));
+  if(linePts.length>1)routeLine=L.polyline(linePts,{color:"#5d7488",weight:4,dashArray:"8 6"}).addTo(map);
+  active.forEach((x,k)=>{if(!pts[k])return;const it=x.s.item,name=it.title||it.name,ci=coordInfo(it);
    L.marker(pts[k],{icon:L.divIcon({className:"",html:`<div class="tripnum">${k+1}</div>`,iconSize:[28,28],iconAnchor:[14,14]}),zIndexOffset:1000})
-   .addTo(map).bindPopup(`<b>第 ${k+1} 站・${esc(name)}</b><br>${fmtTime(times[x.i])} ${esc(stopMeta(x.s,x.i)[0])}<br>${esc(it.city)}・${esc(it.area||it.venue||"")}`)})}
+   .addTo(map).bindPopup(`<b>第 ${k+1} 站・${esc(name)}</b><br>${fmtTime(times[x.i])} ${esc(stopMeta(x.s,x.i)[0])}<br>${esc(it.city)}・${esc(it.area||it.venue||"位置待確認")}<br>${ci.label}<br><a class="btn" style="margin-top:8px" target="_blank" rel="noopener" href="${itemNavUrl(it)}">導航</a>`)})}
  if(bounds.length)map.fitBounds(bounds,{padding:[46,46],maxZoom:11});
- setTimeout(()=>{if(map){map.invalidateSize();
-   if(bounds.length)map.fitBounds(bounds,{padding:[46,46],maxZoom:11})}},80)}
+ /* 切換分頁/尺寸變化後修正空白與尺寸錯誤 */
+ requestAnimationFrame(()=>{if(map){try{map.invalidateSize();
+   if(bounds.length)map.fitBounds(bounds,{padding:[46,46],maxZoom:11})}catch(e){}}});
+ setTimeout(()=>{if(map){try{map.invalidateSize()}catch(e){}}},250)}
 /* ---------- day trip ---------- */
 const TRANSPORTS=[["car","開車","car"],["scooter","機車","bike"],["transit","大眾運輸","bus"],["walk","步行","footprints"]];
 let trip={city:"嘉義",date:null,transport:"car",stops:[],legs:[],autoShift:true,addOpen:false,replaceIdx:null};
@@ -600,14 +640,13 @@ function poolFor(idx,city,date){const inCity=PLACES.filter(p=>p.city===city&&!cl
  if(idx===2)return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p)&&!isDessert(p));
  if(idx===4)return inCity.filter(p=>p.type==="美食"&&isDessert(p));
  return inCity.filter(p=>p.type==="美食"&&!isBreakfast(p))}
-function itemCoord(item){if(item.coord)return item.coord;if(item.lat!=null&&item.lng!=null)return[item.lat,item.lng];const c=coordOf(item.city,item.area||item.venue||"");const h=hash(item.name||item.title||"");
- return[c[0]+(((h%100)/100)-.5)*.016,c[1]+((((h>>7)%100)/100)-.5)*.016]}
+function itemCoord(item){return coordInfo(item).coord}
 function pickStop(idx,prevCoord,used,lockedItem){if(lockedItem)return lockedItem;
  let pool=poolFor(idx,trip.city,trip.date).filter(p=>!used.has(plId(p)));
  if(idx===5){const evs=windowEvents().filter(e=>e.city===trip.city&&e.startDate<=trip.date&&trip.date<=e.endDate&&/1[7-9]:|2[0-2]:/.test(e.timeText||""));
   if(evs.length&&Math.random()<.75)return evs.sort((a,b)=>score(b)-score(a))[0]}
  if(!pool.length)pool=PLACES.filter(p=>p.city===trip.city&&!used.has(plId(p)));
- const scored=pool.map(p=>{const d=prevCoord?haversine(prevCoord,itemCoord(p)):0;
+ const scored=pool.map(p=>{const dd=prevCoord?haversine(prevCoord,itemCoord(p)):0;const d=dd==null?15:dd;
   let s=(p.rating||4)*10+Math.min(p.reviews||0,3000)/300+(favs.has(plId(p))?60:0)-d*6+Math.random()*14;
   if(idx===3&&(p.tags||[]).some(t=>t==="室內"||t==="遮蔭"))s+=18;
   return{p,s,d}}).sort((a,b)=>b.s-a.s);
@@ -620,21 +659,29 @@ function generateTrip(keepLocked=true){const old=trip.stops;const used=new Set()
   trip.stops.push({item,locked:!!locked,removed:false,dur:STOP_DEFS[i][2],fixed:false,startMin:null,label:null,icon:null});
   if(item)prev=itemCoord(item)}
  computeLegs()}
-async function legEstimate(a,b){const ca=itemCoord(a),cb=itemCoord(b),straight=haversine(ca,cb);
+async function legEstimate(a,b){const ca=itemCoord(a),cb=itemCoord(b);
+ const bothVerified=coordInfo(a).level==="verified"&&coordInfo(b).level==="verified";
+ if(!ca||!cb)return{min:15,km:0,label:"位置待確認，通勤為粗估值"};
+ const straight=haversine(ca,cb);
  const fallback=(speed,label)=>({min:Math.max(3,Math.round(straight*1.35/speed*60)),km:straight*1.35,label});
- if(trip.transport==="transit")return fallback(22,"大眾運輸估算");
+ if(!bothVerified)return fallback(trip.transport==="walk"?4.5:trip.transport==="transit"?22:32,
+  "估算值（概略位置，未用精確路線計算）");
+ if(trip.transport==="transit")return fallback(22,"大眾運輸估算值");
  const profile=trip.transport==="walk"?"foot":"driving";
  try{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),6000);
   const r=await fetch(`https://router.project-osrm.org/route/v1/${profile}/${ca[1]},${ca[0]};${cb[1]},${cb[0]}?overview=false`,{signal:ctl.signal});
-  clearTimeout(to);const j=await r.json();const route=j.routes&&j.routes[0];
+  clearTimeout(to);if(!r.ok)throw 0;const j=await r.json();const route=j.routes&&j.routes[0];
   if(route)return{min:Math.max(2,Math.round(route.duration/60)),km:route.distance/1000,
-   label:trip.transport==="scooter"?"機車（以開車路線估算）":trip.transport==="walk"?"步行路線":"開車路線"};
+   label:(trip.transport==="scooter"?"機車（以開車路線估算）":trip.transport==="walk"?"步行路線":"開車路線")+"・估算值"};
  }catch(e){}
- return fallback(trip.transport==="walk"?4.5:32,"直線距離估算")}
-function syncLeg(a,b){const straight=haversine(itemCoord(a),itemCoord(b));
+ return fallback(trip.transport==="walk"?4.5:32,"直線距離估算值")}
+function syncLeg(a,b){const ca=itemCoord(a),cb=itemCoord(b);
+ if(!ca||!cb)return{min:15,km:0,label:"位置待確認，通勤為粗估值"};
+ const straight=haversine(ca,cb);
  const speed=trip.transport==="walk"?4.5:trip.transport==="transit"?22:32;
+ const approx=coordInfo(a).level!=="verified"||coordInfo(b).level!=="verified";
  return{min:Math.max(3,Math.round(straight*1.35/speed*60)),km:straight*1.35,
-  label:trip.transport==="transit"?"大眾運輸估算":"直線距離估算"}}
+  label:approx?"估算值（概略位置）":trip.transport==="transit"?"大眾運輸估算值":"直線距離估算值"}}
 async function computeLegs(){const active=trip.stops.map((s,i)=>({...s,i})).filter(s=>s.item&&!s.removed);
  trip.legs=active.slice(1).map((s,k)=>({to:s.i,...syncLeg(active[k].item,s.item)}));
  if(state.tab==="trip")renderTripBody();
@@ -699,7 +746,7 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  <div class="addrow"><input type="text" id="customName" placeholder="地點名稱（必填）" aria-label="自訂地點名稱" style="flex:1 1 170px">
  <input type="text" id="customArea" placeholder="區域／地址（例：東區文化路）" aria-label="自訂地點區域或地址" style="flex:1 1 190px">
  <button class="btn primary" id="customAdd"><i data-lucide="plus"></i>${act}自訂地點</button></div>
- <p class="meta" style="margin-top:8px"><i data-lucide="info"></i><span>自訂地點座標以${trip.city}所選行政區中心估算（區域估算），通勤為估算值，實際以導航為準。</span></p></div></div>`;
+ <p class="meta" style="margin-top:8px"><i data-lucide="info"></i><span>自訂地點無真實座標，僅以行政區／城市中心概略展示（位置待確認），不用於精確導航；通勤為估算值，實際以 Google Maps 搜尋導航為準。</span></p></div></div>`;
  icons();
  $("#addCancel").onclick=()=>{trip.replaceIdx=null;trip.addOpen=false;renderTrip()};
  const draw=()=>{const q=($("#addQ").value||"").trim().toLowerCase();
@@ -736,64 +783,44 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
   if(lat==null&&!name)return null;
   return{name:name||"Google 地圖地點",lat,lng}}
 
- function parseGoogleHtml(html,finalUrl){
-  const text=String(html||"");
-  let name="",lat=null,lng=null,addr="";
-  const cand=[finalUrl||"",text];
-  for(const src of cand){
-   if(!name){const pm=src.match(/\/maps\/place\/([^/@?"]+)/);if(pm){try{name=decodeURIComponent(pm[1].replace(/\+/g," "))}catch(e){}}}
-   const d=src.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||src.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);
-   if(d&&lat==null){lat=parseFloat(d[1]);lng=parseFloat(d[2])}
-  }
-  if(!name){const og=text.match(/property=["']og:title["'][^>]*content=["']([^"']+)["']/i)||text.match(/content=["']([^"']+)["'][^>]*property=["']og:title["']/i);
-   if(og)name=og[1].replace(/\s*[-–|].*$/,"").trim()}
-  if(!name){const t=text.match(/<title[^>]*>([^<]+)<\/title>/i);if(t)name=t[1].replace(/\s*[-–|].*$/,"").trim()}
-  const ogd=text.match(/property=["']og:description["'][^>]*content=["']([^"']+)["']/i);
-  if(ogd)addr=ogd[1].trim();
-  if(lat==null){const m=text.match(/(-?\d{2}\.\d{5,}),\s*(-?\d{3}\.\d{5,})/);if(m){lat=parseFloat(m[1]);lng=parseFloat(m[2])}}
-  if(lat==null||isNaN(lat)||isNaN(lng))return null;
-  return{name:name||"Google 地圖地點",lat,lng,addr}}
- async function resolveShortLink(url,sig){
-  const enc=encodeURIComponent(url);
-  const proxies=[
-   "https://api.allorigins.win/raw?url="+enc,
-   "https://api.codetabs.com/v1/proxy?quest="+enc,
-   "https://corsproxy.io/?url="+enc,
-   "https://r.jina.ai/"+url,
-   "https://api.allorigins.win/get?url="+enc,
-   "https://test.cors.workers.dev/?"+url,
-   "https://cors.eu.org/"+url,
-   "https://cors.lol/?url="+enc,
-   "https://proxy.corsfix.com/?"+url];
-  for(const px of proxies){
-   try{
-    const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),10000);
-    const onAbort=()=>ctl.abort();if(sig)sig.addEventListener("abort",onAbort,{once:true});
-    const r=await fetch(px,{signal:ctl.signal});clearTimeout(to);
-    if(sig)sig.removeEventListener("abort",onAbort);
-    if(!r.ok)continue;
-    let body=await r.text();
-    try{const j=JSON.parse(body);if(j&&j.contents)body=j.contents}catch(e){}
-    const parsed=parseGoogleHtml(body,r.url);
-    if(parsed)return parsed;
-   }catch(e){if(sig&&sig.aborted)throw e}
-  }
-  return null}
  const CITY_BBOX={"台中":[23.9,120.4,24.4,121.0],"彰化":[23.75,120.25,24.15,120.75],"南投":[23.4,120.55,24.25,121.35],"雲林":[23.45,120.1,23.95,120.75],"嘉義":[23.2,120.1,23.65,120.85],"台南":[22.85,120.0,23.4,120.65],"高雄":[22.45,120.15,23.25,120.95],"屏東":[21.9,120.35,22.9,121.0]};
+ /* 地標搜尋政策：Nominatim 每秒至多 1 次、結果快取（記憶體+localStorage 7 天）、
+    逾時與錯誤處理；資料 © OpenStreetMap 貢獻者。Photon/Overpass 同樣節流。 */
+ const geoCacheMem=new Map();const geoLastReq={};
+ function geoCacheGet(k){if(geoCacheMem.has(k))return geoCacheMem.get(k);
+  try{const raw=store.get("south-geo-cache");if(!raw)return null;
+   const obj=JSON.parse(raw);const ent=obj&&obj[k];
+   if(ent&&Date.now()-ent.t<7*864e5){geoCacheMem.set(k,ent.v);return ent.v}}catch(e){}
+  return null}
+ function geoCacheSet(k,v){geoCacheMem.set(k,v);
+  try{let obj={};try{obj=JSON.parse(store.get("south-geo-cache")||"{}")}catch(e){obj={}}
+   obj[k]={t:Date.now(),v};const keys=Object.keys(obj);
+   if(keys.length>60)keys.slice(0,keys.length-60).forEach(x=>delete obj[x]);
+   store.set("south-geo-cache",JSON.stringify(obj))}catch(e){}}
+ async function geoThrottle(svc,minGap){const now=Date.now(),last=geoLastReq[svc]||0;
+  const wait=Math.max(0,last+minGap-now);if(wait)await new Promise(r=>setTimeout(r,wait));
+  geoLastReq[svc]=Date.now()}
+ async function geoFetchJson(svc,url,opts,timeoutMs,sig){
+  const cached=geoCacheGet(svc+"|"+url);if(cached)return cached;
+  await geoThrottle(svc,1100);
+  const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),timeoutMs||8000);
+  const onA=()=>ctl.abort();if(sig)sig.addEventListener("abort",onA,{once:true});
+  try{const r=await fetch(url,{...(opts||{}),signal:ctl.signal});
+   if(!r.ok)throw new Error("HTTP "+r.status);
+   const j=await r.json();geoCacheSet(svc+"|"+url,j);return j}
+  finally{clearTimeout(to);if(sig)sig.removeEventListener("abort",onA)}}
  const drawGeo=()=>{const q=($("#addQ").value||"").trim();const box=$("#geoResults");if(!box)return;
   if(q.length<2){box.innerHTML="";return}
   const gLink=parseGoogleLink(q);
   if(gLink&&gLink.short){
-   box.innerHTML='<p class="meta" style="margin:4px 2px">正在解析 Google 短連結…（最多約 10 秒）</p>';
-   if(geoCtl)geoCtl.abort();geoCtl=new AbortController();const sig2=geoCtl.signal;
+   /* 不使用不可靠的公開 CORS Proxy 解析短連結（政策與穩定性考量） */
    const urlMatch=q.match(/https?:\/\/\S+/);const shortUrl=urlMatch?urlMatch[0]:q;
-   resolveShortLink(shortUrl,sig2).then(parsed=>{
-    if(sig2.aborted)return;
-    if(!parsed){box.innerHTML='<p class="meta" style="margin:4px 2px"><b>短連結解析失敗</b>（代理服務無回應）。請改貼 Google 地圖完整連結，或直接打「店名＋地址」搜尋（例：無名早餐店 金華路四段46號），也可用下方自訂地點加入。</p>';return}
-    const item={name:parsed.name,city:trip.city,area:parsed.addr||"Google 地圖短連結地點",category:"地標",type:"地標",desc:"",hours:"",price:"",tags:[],coord:[parsed.lat,parsed.lng],landmark:true};
-    box.innerHTML='<p class="meta" style="margin:4px 2px"><b>Google 短連結解析結果</b></p><button class="addres" data-glink="1"><span class="tag b">地標</span><b>'+esc(item.name)+'</b><span class="meta">'+esc(item.area)+'・座標 '+parsed.lat.toFixed(5)+", "+parsed.lng.toFixed(5)+'</span><span class="plus"><i data-lucide="plus"></i>'+act+'</span></button>';
-    icons();box.querySelector("[data-glink]").onclick=()=>{addItemToTrip(item);renderAddPanel()}})
-   .catch(e=>{});return}
+   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>Google 短連結無法在此直接解析。</b>請開啟連結後複製瀏覽器網址列的完整 Google 地圖網址再貼回，或直接打「店名＋地址」搜尋，也可用下方手動輸入名稱與地址加入。</p>'
+    +'<p class="meta" style="margin:4px 2px"><a class="btn" target="_blank" rel="noopener" href="'+esc(shortUrl)+'">開啟此短連結（Google Maps）</a> '
+    +'<button class="btn" id="geoManual">手動輸入地址</button></p>';
+   icons();const mb=box.querySelector("#geoManual");
+   if(mb)mb.onclick=()=>{const a=$("#customArea");if(a){a.focus();a.scrollIntoView({block:"center"})}};
+   return}
   if(gLink&&(gLink.lat!=null)){const item={name:gLink.name,city:trip.city,area:"Google 地圖連結地點",category:"地標",type:"地標",desc:"",hours:"",price:"",tags:[],coord:[gLink.lat,gLink.lng],landmark:true};
    box.innerHTML='<p class="meta" style="margin:4px 2px"><b>Google 地圖連結</b></p><button class="addres" data-glink="1"><span class="tag b">地標</span><b>'+esc(item.name)+'</b><span class="meta">座標 '+gLink.lat.toFixed(5)+", "+gLink.lng.toFixed(5)+'</span><span class="plus"><i data-lucide="plus"></i>'+act+'</span></button>';
    icons();box.querySelector("[data-glink]").onclick=()=>{addItemToTrip(item);renderAddPanel()};return}
@@ -802,32 +829,37 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
   if(geoCtl)geoCtl.abort();geoCtl=new AbortController();const sig=geoCtl.signal;
   const stripped=query.replace(/(分店|店)$/,"").trim();
   const queries=[...new Set([query,trip.city+" "+query,stripped].filter(Boolean))];
-  const fetchNom=qq=>fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=10&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(qq),{signal:sig,headers:{"Accept-Language":"zh-TW"}})
-   .then(r=>{if(!r.ok)throw 0;return r.json()})
-   .then(raw=>raw.map(g=>({name:(g.name||g.display_name.split(",")[0]).trim(),addr:g.display_name,type:g.type,lat:parseFloat(g.lat),lng:parseFloat(g.lon),src:"OSM"})))
-   .catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
-  const pNom=Promise.all(queries.map(fetchNom)).then(rs=>rs.every(r=>r===null)?null:rs.flatMap(r=>r||[]));
+  const fetchNom=async qq=>{
+   try{const raw=await geoFetchJson("nominatim",
+    "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=10&countrycodes=tw&accept-language=zh-TW&q="+encodeURIComponent(qq),
+    {headers:{"Accept-Language":"zh-TW"}},8000,sig);
+    return raw.map(g=>({name:(g.name||g.display_name.split(",")[0]).trim(),addr:g.display_name,type:g.type,lat:parseFloat(g.lat),lng:parseFloat(g.lon),src:"OSM"}))}
+   catch(e){if(sig.aborted)throw e;return null}};
+  const pNom=(async()=>{let anyOk=false;const out=[];
+   for(const qq of queries){const r=await fetchNom(qq);
+    if(r===null)break;anyOk=true;out.push(...r);
+    if(out.length)break}
+   return anyOk?out:null})();
   const phoUrl="https://photon.komoot.io/api/?limit=8&lang=zh&bbox=119.3,21.8,122.1,25.4&q="+encodeURIComponent(trip.city+" "+query);
-  const pPho=fetch(phoUrl,{signal:sig}).then(r=>{if(!r.ok)throw 0;return r.json()})
+  const pPho=geoFetchJson("photon",phoUrl,{},8000,sig)
    .then(j=>(j.features||[]).map(f=>{const p=f.properties||{},c=(f.geometry&&f.geometry.coordinates)||[];
     const addr=[p.street&&(p.street+(p.housenumber||"")),p.district,p.city,p.state,p.country].filter(Boolean).join("，");
-    return{name:(p.name||addr||"地標").trim(),addr:addr||p.name||"",type:p.osm_value||p.type||"",lat:c[1],lng:c[0],src:"Photon"}})
-    .filter(g=>g.lat!=null&&g.lng!=null)).catch(e=>{if(e&&e.name==="AbortError")throw e;return null});
+    return{name:(p.name||addr||"地標").trim(),addr:addr||"",type:p.osm_value||p.type||"",lat:c[1],lng:c[0],src:"Photon"}})
+    .filter(g=>g.lat!=null&&g.lng!=null)).catch(e=>{if(sig.aborted)throw e;return null});
   const bb=CITY_BBOX[trip.city]||[21.8,119.3,25.4,122.1];
   const escRe=stripped.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
   const ovQ=`[out:json][timeout:8];(node["name"~"${escRe}"](${bb.join(",")});way["name"~"${escRe}"](${bb.join(",")}););out center 15 tags;`;
-  const pOv=(()=>{const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),9000);
-   const onA=()=>ctl.abort();sig.addEventListener("abort",onA,{once:true});
-   return fetch("https://overpass-api.de/api/interpreter",{method:"POST",signal:ctl.signal,
-    headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"data="+encodeURIComponent(ovQ)})
-   .then(r=>{clearTimeout(to);if(!r.ok)throw 0;return r.json()})
+  const pOv=geoFetchJson("overpass","https://overpass-api.de/api/interpreter#"+encodeURIComponent(ovQ),
+   {method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"data="+encodeURIComponent(ovQ)},10000,sig)
    .then(j=>(j.elements||[]).map(e=>{const t=e.tags||{},c=e.center||e;
-    const addr=[t["addr:full"],t["addr:city"],t["addr:district"],t["addr:street"]&&(t["addr:street"]+(t["addr:housenumber"]||""))].filter(Boolean).join("，");
-    return{name:(t.name||"地標").trim(),addr:addr||trip.city,type:t.amenity||t.shop||t.tourism||t.leisure||"",lat:c.lat,lng:c.lon,src:"Overpass"}})
+    const addr=t["addr:full"]||[t["addr:city"],t["addr:district"],t["addr:street"]&&(t["addr:street"]+(t["addr:housenumber"]||""))].filter(Boolean).join("，");
+    return{name:(t.name||"地標").trim(),addr:addr||"",type:t.amenity||t.shop||t.tourism||t.leisure||"",lat:c.lat,lng:c.lon,src:"Overpass"}})
     .filter(g=>g.lat!=null&&g.lng!=null))
-   .catch(e=>{clearTimeout(to);if(sig.aborted)throw e;return null})})();
+   .catch(e=>{if(sig.aborted)throw e;return null});
   Promise.all([pNom,pPho,pOv]).then(([nom,pho,ov])=>{
-   if(nom===null&&pho===null&&ov===null){box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試，或用下方自訂地點加入。</p>';return}
+   const altHtml='<p class="meta" style="margin:4px 2px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(trip.city+" "+query)+'">在 Google Maps 搜尋</a> <button class="btn" id="geoManual2">手動輸入地址</button></p>';
+   const bindManual=()=>{const b=box.querySelector("#geoManual2");if(b)b.onclick=()=>{const a=$("#customArea");if(a){a.focus();a.scrollIntoView({block:"center"})}}};
+   if(nom===null&&pho===null&&ov===null){box.innerHTML='<p class="meta" style="margin:4px 2px">地標搜尋失敗（網路或服務限制），可稍後再試、改用 Google Maps 搜尋，或手動輸入地址加入。</p>'+altHtml;icons();bindManual();return}
    let all=[...(nom||[]),...(pho||[]),...(ov||[])];
    const bodyNames=new Set(all.filter(g=>!GEO_DEMOTE.has(g.type)).map(g=>g.name));
    all=all.filter(g=>!(GEO_DEMOTE.has(g.type)&&bodyNames.has(g.name)));
@@ -837,14 +869,14 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
    all.sort((a,b)=>score(a)-score(b));
    for(const g of all){const k=g.name+"|"+g.lat.toFixed(3)+"|"+g.lng.toFixed(3);
     if(seen.has(k))continue;seen.add(k);list.push(g);if(list.length>=8)break}
-   if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改打「店名＋地址」，或用下方自訂地點加入。</p>';return}
-   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OSM＋Photon＋Overpass）</b></p>'+list.map((g,i)=>
+   if(!list.length){box.innerHTML='<p class="meta" style="margin:4px 2px">地圖上找不到這個地標，可改打「店名＋地址」、用 Google Maps 搜尋，或手動輸入地址加入。</p>'+altHtml;icons();bindManual();return}
+   box.innerHTML='<p class="meta" style="margin:4px 2px"><b>地圖地標（OSM＋Photon＋Overpass）</b>・資料 © OpenStreetMap 貢獻者・請依完整地址辨識同名地點</p>'+list.map((g,i)=>
     `<button class="addres" data-geo="${i}"><span class="tag b">${esc(geoTypeZh(g.type))}</span><b>${esc(g.name)}</b>
-     <span class="meta">${esc(g.addr)}</span>
+     <span class="meta">${esc(g.addr||"完整地址未提供")}・來源 ${esc(g.src)}</span>
      <span class="plus"><i data-lucide="plus"></i>${act}</span></button>`).join("");
    icons();
    box.querySelectorAll("[data-geo]").forEach(b=>b.onclick=()=>{const g=list[+b.dataset.geo];
-    addItemToTrip({name:g.name,city:trip.city,area:g.addr,
+    addItemToTrip({name:g.name,city:trip.city,area:g.addr||trip.city,
      category:geoTypeZh(g.type),type:"地標",desc:"",hours:"",price:"",tags:[],
      coord:[g.lat,g.lng],landmark:true});
     renderAddPanel()})})
@@ -852,13 +884,13 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  $("#addQ").addEventListener("input",()=>{clearTimeout(geoTimer);geoTimer=setTimeout(drawGeo,650)});
  $("#customAdd").onclick=()=>{const name=$("#customName").value.trim();if(!name){$("#customName").focus();return}
   addItemToTrip({name,city:trip.city,area:$("#customArea").value.trim(),category:"自訂地點",type:"自訂",
-   desc:"自訂地點（座標為區域估算）",hours:"",price:"",tags:[],custom:true});
+   desc:"自訂地點（位置待確認，通勤為估算值）",hours:"",price:"",tags:[],custom:true});
   renderAddPanel()}}
 function renderTripBody(){const el=$("#tripBody");if(!el)return;
  const totalLeg=trip.legs.reduce((a,l)=>a+l.min,0);
  const times=computeTimes();let h="";
- if(totalLeg>150)h+=`<div class="warn">⚠ 總通勤約 ${totalLeg} 分鐘偏長，建議換近一點的站或改開車。通勤以行政區中心估算，實際以導航為準。</div>`;
- h+=`<p class="count">${trip.city}・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・總通勤約 ${totalLeg} 分鐘（區域估算）・共 ${trip.stops.filter(s=>s.item&&!s.removed).length} 站・可拖曳排序、改時間、點站名更換地點</p><div class="stops" id="stops">`;
+ if(totalLeg>150)h+=`<div class="warn">⚠ 總通勤約 ${totalLeg} 分鐘偏長，建議換近一點的站或改開車。通勤為估算值，實際以導航為準。</div>`;
+ h+=`<p class="count">${trip.city}・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・總通勤約 ${totalLeg} 分鐘（估算值）・共 ${trip.stops.filter(s=>s.item&&!s.removed).length} 站・可拖曳排序、改時間、點站名更換地點</p><div class="stops" id="stops">`;
  trip.stops.forEach((s,i)=>{const leg=trip.legs.find(l=>l.to===i);
   if(leg&&s.item&&!s.removed){
    h+=`<div class="leg"><i data-lucide="${TRANSPORTS.find(t=>t[0]===trip.transport)[2]}"></i>通勤約 ${leg.min} 分鐘・${leg.km.toFixed(1)} km（${leg.label}）</div>`}
@@ -873,7 +905,7 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
    <span class="drag" aria-label="拖曳排序"><i data-lucide="grip-vertical"></i></span></div>
    <h3><button type="button" class="stop-title" data-change="${i}" aria-label="更換第 ${i+1} 站地點：${esc(name)}" title="點擊更換地點"><span class="stop-name">${esc(name)}</span><i data-lucide="pencil"></i><span class="change-hint">點擊更換</span></button></h3>${!isEv?ratingHtml(it):""}
    ${(!isEv&&(it.desc||"")&&(it.desc===it.area))?"":`<p class="desc">${esc(isEv?it.description||"":it.desc||"")}</p>`}
-   <div class="meta"><i data-lucide="map-pin"></i><span>${esc(isEv?it.venue||"":it.area||"")}・${esc(isEv?it.timeText||"":it.hours||"時間未公布")}・${esc(isEv?it.feeText||"費用未公布":it.price||"價格未公布")}</span></div>
+   <div class="meta"><i data-lucide="map-pin"></i><span>${esc(isEv?it.venue||"位置待確認":it.area||"位置待確認")}・${coordInfo(it).label}・${esc(isEv?it.timeText||"":it.hours||"時間未公布")}・${esc(isEv?it.feeText||"費用未公布":it.price||"價格未公布")}</span></div>
    <div class="timeedit">
    <label><i data-lucide="clock"></i>開始 <input type="time" data-start="${i}" value="${fmtTime(start)}" aria-label="第 ${i+1} 站開始時間"></label>
    <label>停留 <select data-dur="${i}" aria-label="第 ${i+1} 站停留時長">${[15,30,45,60,75,90,105,120,150,180,240].map(m=>`<option value="${m}" ${stopDur(s,i)===m?"selected":""}>${m} 分鐘</option>`).join("")}</select></label>
@@ -881,7 +913,7 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
    <span class="meta">${fmtTime(start)}–${fmtTime(start+stopDur(s,i))}${s.fixed?"（手動固定）":"（依前站順延）"}</span>
    </div>
    <div class="actions">
-   <a class="btn" target="_blank" rel="noopener" href="${navUrl(it.city,name+" "+(isEv?it.venue||"":it.area||""))}"><i data-lucide="navigation"></i>導航</a>
+   <a class="btn" target="_blank" rel="noopener" href="${itemNavUrl(it)}"><i data-lucide="navigation"></i>導航</a>
    <button class="btn" data-swap="${i}" ${s.locked?"disabled":""}><i data-lucide="repeat"></i>換一個</button>
    <button class="btn" data-lock="${i}"><i data-lucide="${s.locked?"lock":"lock-open"}"></i>${s.locked?"已鎖定":"鎖定"}</button>
    <button class="btn" data-remove="${i}" ${s.locked?"disabled":""}><i data-lucide="trash-2"></i>移除</button>
@@ -982,7 +1014,7 @@ async function loadData(isRetry){
    .catch(e=>{loadState.places="error";console.error("places load failed",e)}))}
  await Promise.allSettled(jobs);
  updateHero();
- try{$("#foot").innerHTML=`資料更新：${esc(String(UPDATED).slice(0,16).replace("T"," "))}・活動來源：文化部開放資料與人工整理，費用/卡司以官方公告為準<br>Google 評價為查證當下數值，會隨時間變動・地圖 © OpenStreetMap 貢獻者・通勤為區域估算`}catch(e){}
+ try{$("#foot").innerHTML=`資料更新：${esc(String(UPDATED).slice(0,16).replace("T"," "))}・活動來源：文化部開放資料與人工整理，費用/卡司以官方公告為準<br>Google 評價為查證當下數值，會隨時間變動・地圖 © OpenStreetMap 貢獻者・通勤為估算值、概略位置不用於精確導航`}catch(e){}
  showLoadErrors();
  try{refresh()}catch(e){console.error(e);
   $("#main").innerHTML='<div class="empty">畫面顯示失敗，請重新整理</div>'}
