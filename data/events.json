@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-22T08:36:56+08:00",
- "windowStart": "2026-12-22",
- "windowEnd": "2027-01-04",
+ "updatedAt": "2026-12-23T08:34:24+08:00",
+ "windowStart": "2026-12-23",
+ "windowEnd": "2027-01-05",
  "counts": {
-  "台中": 17,
+  "台中": 16,
   "彰化": 18,
   "南投": 18,
   "雲林": 6,
@@ -1704,7 +1704,7 @@
    "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
    "city": "台中",
    "category": "展覽",
-   "startDate": "2026-12-22",
+   "startDate": "2026-12-23",
    "endDate": "2028-12-31",
    "timeText": "09:00 開始",
    "venue": "人類文化廳二樓",
@@ -1998,24 +1998,6 @@
    "description": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "傍晚"
-   ]
-  },
-  {
-   "title": "2026蔡義德【聲聲不息】演唱會",
-   "city": "台中",
-   "category": "音樂",
-   "startDate": "2026-12-26",
-   "endDate": "2026-12-27",
-   "timeText": "18:00 開始",
-   "venue": "台中中興大學惠蓀堂",
-   "feeText": "12000、10000、6000、5000、3800、3000、2800、2200",
-   "description": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
