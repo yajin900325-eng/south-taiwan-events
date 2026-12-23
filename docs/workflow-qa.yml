@@ -1,9 +1,12 @@
-# 手動貼上用：複製到 .github/workflows/qa.yml（Muse GitHub App 無法推送 workflow）
+# 手動貼上用：複製本檔內容到 PR 分支 qa-2026-12-23 的 .github/workflows/qa.yml
+# （Muse GitHub App 無法推送 .github/workflows/*，需 repo 擁有者在 PR 分支建立此檔）
+# 建立後 PR 會自動執行；失敗時上傳截圖、trace、Lighthouse 報告為 Artifacts。
 name: QA 自動化測試
 on:
-  push:
-    branches: [main]
   pull_request:
+  push:
+    branches: [main, "qa-*"]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -17,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 單元與資料測試
+      - name: 單元與資料測試（71 項）
         run: |
           node tests/trip-planner.test.js
           node tests/library.test.js
@@ -26,10 +29,32 @@ jobs:
         run: |
           npm i --no-save jsdom
           NODE_PATH=$PWD/node_modules node tests/qa.test.js
-      - name: Playwright E2E
+      - name: 安裝 Playwright 三瀏覽器
         run: |
           npm i --no-save @playwright/test
-          npx playwright install --with-deps chromium
+          npx playwright install --with-deps chromium firefox webkit
+      - name: Playwright E2E（14 尺寸 x Chromium/Firefox/WebKit）
+        run: |
           python3 -m http.server 8000 &
           sleep 2
-          BASE_URL=http://127.0.0.1:8000/ npx playwright test tests/e2e.spec.js --project=chromium
+          BASE_URL=http://127.0.0.1:8000/ npx playwright test tests/e2e.spec.js --config=tests/playwright.config.js
+      - name: Lighthouse 手機與桌面
+        if: always()
+        run: |
+          npm i --no-save lighthouse
+          python3 -m http.server 8001 &
+          sleep 2
+          npx lighthouse http://127.0.0.1:8001/ --only-categories=performance,accessibility,best-practices,seo --output=html --output=json --output-path=qa-artifacts/lighthouse-mobile --chrome-flags="--no-sandbox" || true
+          npx lighthouse http://127.0.0.1:8001/ --preset=desktop --only-categories=performance,accessibility,best-practices,seo --output=html --output=json --output-path=qa-artifacts/lighthouse-desktop --chrome-flags="--no-sandbox" || true
+      - name: 上傳截圖與測試報告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-screenshots-and-reports
+          path: |
+            qa-screenshots/
+            qa-artifacts/
+            test-results/
+            playwright-report/
+          if-no-files-found: ignore
+          retention-days: 30

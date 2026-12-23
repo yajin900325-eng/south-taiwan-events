@@ -23,9 +23,9 @@ const HOLIDAYS=new Set(["2026-12-25","2027-01-01","2027-02-15","2027-02-16","202
 const CAT_ICON={"音樂":"music","演唱會":"mic","音樂祭":"guitar","展覽":"palette","市集":"store","美食":"utensils","燈飾":"sparkles","節慶":"party-popper","親子":"baby","地方特色":"landmark","其他":"ticket"};
 const GRAD=[["#5d7488","#7d6f92"],["#647a60","#93a98f"],["#a8894a","#d9c08a"],["#7d6f92","#a79bb5"],["#557468","#84a89b"],["#8f6d84","#c2a3b8"]];
 let EVENTS=[],PLACES=[],UPDATED="";
-let state={tab:"events",view:"list",city:"全部",cities:[],cat:"全部",date:null,dateMode:null,q:"",weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,sortReviews:false,limit:60,mapType:"events",showTrip:false};
+let state={tab:"events",view:"list",city:"全部",cities:[],cat:"全部",date:null,dateMode:null,q:"",weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,sortReviews:false,limit:30,mapType:"events",showTrip:false};
 const FILTER_TABS=["events","spots","food"];
-function defaultFilter(){return{q:"",city:"全部",cities:[],cat:"全部",date:null,dateMode:null,weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,sortReviews:false,limit:60,scrollY:0}}
+function defaultFilter(){return{q:"",city:"全部",cities:[],cat:"全部",date:null,dateMode:null,weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,sortReviews:false,limit:30,scrollY:0}}
 const tabStates={events:defaultFilter(),spots:defaultFilter(),food:defaultFilter()};
 function saveTabState(){if(!FILTER_TABS.includes(state.tab))return;const t=tabStates[state.tab];
 Object.keys(t).forEach(k=>{t[k]=k==="scrollY"?(window.scrollY||0):k==="cities"?[...(state.cities||[])]:state[k]})}
@@ -226,7 +226,7 @@ else if(a==="clear-date"){state.dateMode=null;state.date=null}
 else if(a==="clear-city"){state.cities=[];state.city="全部"}
 else if(a==="hot-cat"){Object.assign(state,{q:"",cat:state.cat==="音樂"?"市集":"音樂",dateMode:null,date:null,weekend:false,free:false,indoor:false,outdoor:false});const q=$("#q");if(q)q.value=""}
 else if(a==="sort-rating"){state.q="";state.sortRating=true;state.free=false;state.indoor=false;state.outdoor=false;const q=$("#q");if(q)q.value=""}
-state.limit=60;refresh()})}
+state.limit=30;refresh()})}
 function activeCount(){let n=0;if(state.cities&&state.cities.length)n++;if(state.cat!=="全部"&&state.tab==="events")n++;
 if(state.dateMode&&state.tab==="events")n++;if(state.weekend&&state.tab==="events")n++;
 if(state.free)n++;if(state.indoor)n++;if(state.outdoor)n++;if(state.favOnly)n++;
@@ -266,7 +266,7 @@ ${chip("戶外",state.outdoor,'data-toggle="outdoor"',"blue")}
  const _n=(typeof filteredList==="function"&&FILTER_TABS.includes(state.tab))?filteredList().length:0;
  h+=`<div class="panel-foot"><button class="btn" id="clearFilters"><i data-lucide="rotate-ccw"></i>重設</button><button class="btn" id="closePanel2">關閉</button><button class="btn primary" id="showResults">顯示 ${_n} 筆結果</button></div>`;
  p.innerHTML=h;icons();renderBadge();
- p.querySelectorAll("[data-city]").forEach(b=>b.onclick=()=>{const c=b.dataset.city;if(c==="全部")state.cities=[];else if(state.cities.includes(c))state.cities=state.cities.filter(x=>x!==c);else state.cities=[...state.cities,c];state.city=state.cities[0]||"全部";state.limit=60;refresh()});
+ p.querySelectorAll("[data-city]").forEach(b=>b.onclick=()=>{const c=b.dataset.city;if(c==="全部")state.cities=[];else if(state.cities.includes(c))state.cities=state.cities.filter(x=>x!==c);else state.cities=[...state.cities,c];state.city=state.cities[0]||"全部";state.limit=30;refresh()});
  p.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{state.cat=b.dataset.cat;refresh()});
   p.querySelectorAll("[data-date]").forEach(b=>b.onclick=()=>{
 if(b.dataset.date){state.date=b.dataset.date;state.dateMode="custom"}
@@ -286,7 +286,7 @@ if(k==="indoor"&&state.indoor)state.outdoor=false;
 if(k==="outdoor"&&state.outdoor)state.indoor=false;
 if(k==="sortRating"&&state.sortRating)state.sortReviews=false;
 if(k==="sortReviews"&&state.sortReviews)state.sortRating=false;
-state.limit=60;refresh()});
+state.limit=30;refresh()});
 const cf=$("#clearFilters");if(cf)cf.onclick=clearAllFilters;
 const cp=$("#closePanel");if(cp)cp.onclick=()=>setFilterOpen(false);
 const cp2=$("#closePanel2");if(cp2)cp2.onclick=()=>setFilterOpen(false);
@@ -296,7 +296,7 @@ const sr=$("#showResults");if(sr)sr.onclick=()=>{setFilterOpen(false);const m=$(
 function favBtn(id){return `<button class="fav" data-fav="${id}" aria-pressed="${favs.has(id)}" aria-label="${favs.has(id)?"取消收藏":"加入收藏"}"><i data-lucide="star"></i></button>`}
 function ratingHtml(p){const r=Number(p.rating);return isFinite(r)&&r>0?`<span class="rating">★ ${r}／${Number(p.reviews||0).toLocaleString()}則</span>`:""}
 function eventCard(e){const id=evId(e);
- return `<article class="card" data-event="${id}" tabindex="0" role="button" aria-label="${esc(e.title)}">
+ return `<article class="card" data-event="${id}" tabindex="0" aria-label="${esc(e.title)}">
  <div class="thumb" style="background:${gradOf(e.title+e.city)}"><span class="citytag">${esc(e.city)}・${esc(e.category)}</span><i data-lucide="${CAT_ICON[e.category]||"ticket"}"></i>${favBtn(id)}</div>
  <div class="cbody"><h3>${esc(e.title)}</h3>
  <div class="meta"><i data-lucide="calendar"></i><span>${fmtD(e.startDate)}${e.endDate!==e.startDate?" – "+fmtD(e.endDate):""} ${esc(e.timeText||"")}</span></div>
@@ -310,7 +310,7 @@ const PLACE_ICON={"博物館":"landmark","咖啡甜點":"coffee","早餐":"crois
 function placeIcon(p){for(const k in PLACE_ICON)if((p.category||"").includes(k))return PLACE_ICON[k];
  return p.type==="景點"?"camera":"utensils"}
 function placeCard(p){const id=plId(p);
- return `<article class="card" data-place="${id}" tabindex="0" role="button" aria-label="${esc(p.name)}">
+ return `<article class="card" data-place="${id}" tabindex="0" aria-label="${esc(p.name)}">
  <div class="thumb" style="background:${gradOf(p.name+p.city)}"><span class="citytag">${esc(p.city)}・${esc(p.category||p.type)}</span><i data-lucide="${placeIcon(p)}"></i>${favBtn(id)}</div>
  <div class="cbody"><h3>${esc(p.name)}</h3>${ratingHtml(p)||`<span class="unknown">評價未公布</span>`}
  <p class="desc">${esc(p.desc||"特色介紹未公布")}</p>
@@ -1312,7 +1312,7 @@ $$("[data-quick]").forEach(b=>b.onclick=()=>{const k=b.dataset.quick;
  else if(k==="free")state.free=!state.free;
  else if(k==="indoor"){state.indoor=!state.indoor;if(state.indoor)state.outdoor=false}
  else if(k==="fav"){switchTab("favs");return}
- state.limit=60;refresh()});
+ state.limit=30;refresh()});
 /* 桌面分頁鍵盤左右切換 */
 $(".tabs").addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
  const btns=$$(".tabs button");let i=btns.indexOf(document.activeElement);if(i<0)return;
