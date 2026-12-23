@@ -57,6 +57,11 @@ display:inline-flex;align-items:center;gap:7px;transition:transform .18s,box-sha
 .cal button[aria-pressed="true"]{background:var(--purple);color:#fff;border-color:var(--purple)}
 .cal button[aria-pressed="true"] .wk{color:#fff}
 .count{color:var(--muted);font-size:14px;margin:16px 2px 10px}
+.loadbox{text-align:center;padding:56px 20px;color:var(--muted)}
+.spinner{width:38px;height:38px;margin:0 auto 14px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--purple);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.errbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fdf3e7;border:1.5px solid #e8cf9f;color:#7a5a1e;border-radius:14px;padding:12px 16px;margin:14px 0;font-weight:600}
+.errbar .btn{min-height:44px}
 h2.sec{font-size:20px;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
 h2.sec svg{width:21px;height:21px;color:var(--purple)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
@@ -171,7 +176,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 <button class="btn" id="viewBtn"><i data-lucide="map"></i><span id="viewLabel">地圖</span></button>
 </div>
 <section class="panel" id="filterPanel" hidden></section>
-<main id="main" aria-live="polite"></main>
+<div id="errBar"></div><main id="main" aria-live="polite"><div class="loadbox" role="status"><div class="spinner"></div>資料載入中…</div></main>
 <footer id="foot"></footer>
 </div>
 <div class="drawer-wrap" id="drawerWrap" role="dialog" aria-modal="true"><div class="scrim" id="scrim"></div><div class="drawer" id="drawer"></div></div>
@@ -203,8 +208,14 @@ const CAT_ICON={"音樂":"music","展覽":"palette","市集":"store","美食":"u
 const GRAD=[["#5d7488","#7d6f92"],["#647a60","#93a98f"],["#a8894a","#d9c08a"],["#7d6f92","#a79bb5"],["#557468","#84a89b"],["#8f6d84","#c2a3b8"]];
 let EVENTS=[],PLACES=[],UPDATED="";
 let state={tab:"events",view:"list",city:"全部",cat:"全部",date:null,q:"",weekend:false,free:false,indoor:false,favOnly:false,sortRating:false,limit:60,mapType:"events",showTrip:false};
-let favs=new Set(JSON.parse(localStorage.getItem("south-favs")||"[]"));
-function saveFavs(){localStorage.setItem("south-favs",JSON.stringify([...favs]))}
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},
+ set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+function loadFavs(){try{const v=JSON.parse(store.get("south-favs")||"[]");
+ if(!Array.isArray(v))throw new Error("bad favs");
+ return new Set(v.filter(x=>typeof x==="string"))}
+ catch(e){store.del("south-favs");return new Set()}}
+let favs=loadFavs();
+function saveFavs(){store.set("south-favs",JSON.stringify([...favs]))}
 function hash(s){let h=5381;for(const c of s)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h}
 function evId(e){return hash(e.title+"|"+e.startDate).toString(36)}
 function plId(p){return "p"+hash(p.city+"|"+p.name).toString(36)}
@@ -213,7 +224,7 @@ function todayStr(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia
 function parseD(s){const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)}
 function fmtD(s){const d=parseD(s);return `${d.getMonth()+1}/${d.getDate()}（${"日一二三四五六"[d.getDay()]}）`}
 function addDays(s,n){const d=parseD(s);d.setDate(d.getDate()+n);return d.toLocaleDateString("en-CA")}
-function icons(){if(window.lucide)lucide.createIcons()}
+function icons(){try{if(window.lucide&&lucide.createIcons)lucide.createIcons()}catch(e){}}
 function animateIn(){if(REDUCED||!window.gsap)return;gsap.fromTo(".card,.stop",{opacity:0,y:14},{opacity:1,y:0,duration:.45,stagger:.035,ease:"power2.out",clearProps:"transform"})}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||REDUCED||!window.gsap)return;gsap.fromTo(b,{scale:.96},{scale:1,duration:.28,ease:"back.out(3)"})});
 function toast(msg){const t=document.createElement("div");t.className="toast";t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
@@ -790,21 +801,63 @@ $("#q").addEventListener("input",e=>{state.q=e.target.value;state.limit=60;
  if(state.tab!=="trip"&&state.view!=="map")refresh()});
 $("#filterBtn").onclick=()=>{const p=$("#filterPanel");p.hidden=!p.hidden;
  $("#filterBtn").setAttribute("aria-expanded",!p.hidden);
- localStorage.setItem("south-events-filter-open",p.hidden?"0":"1")};
+ store.set("south-events-filter-open",p.hidden?"0":"1")};
 $("#viewBtn").onclick=()=>{state.view=state.view==="map"?"list":"map";refresh()};
-async function init(){try{
- const[er,pr]=await Promise.all([fetch("data/events.json"),fetch("data/places.json")]);
- const ej=await er.json(),pj=await pr.json();
- EVENTS=ej.events||ej;PLACES=Array.isArray(pj)?pj:pj.places||[];UPDATED=ej.updatedAt||"";
- const t=todayStr();$("#heroSub").textContent=`未來 14 天 ${windowEvents().length} 場活動・${PLACES.length} 個景點美食・每天自動更新`;
- $("#foot").innerHTML=`資料更新：${esc(UPDATED.slice(0,16).replace("T"," "))}・活動來源：文化部開放資料與人工整理，費用/卡司以官方公告為準<br>Google 評價為查證當下數值，會隨時間變動・地圖 © OpenStreetMap 貢獻者・通勤為區域估算`;
+const loadState={events:"loading",places:"loading"};
+function showLoadErrors(){const bad=[];
+ if(loadState.events==="error")bad.push("活動資料");
+ if(loadState.places==="error")bad.push("景點美食資料");
+ const bar=$("#errBar");if(!bar)return;
+ if(!bad.length){bar.innerHTML="";return}
+ bar.innerHTML=`<div class="errbar" role="alert"><span>${bad.join("、")}載入失敗，其他功能仍可使用。</span><button class="btn" id="retryLoad">重新載入資料</button><button class="btn" onclick="location.reload()">重新整理頁面</button></div>`;
+ const b=$("#retryLoad");if(b)b.onclick=()=>{b.disabled=true;b.textContent="載入中…";loadData(true)}}
+async function fetchJsonRetry(url,validate){
+ let lastErr;
+ for(let attempt=0;attempt<3;attempt++){
+  const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),8000);
+  try{
+   const r=await fetch(url,{signal:ctl.signal,cache:"no-cache"});clearTimeout(to);
+   if(!r.ok)throw new Error("HTTP "+r.status);
+   let j;try{j=await r.json()}catch(e){throw new Error("JSON 格式錯誤")}
+   const v=validate(j);if(v===null)throw new Error("資料欄位不完整");
+   return v;
+  }catch(e){clearTimeout(to);lastErr=e;
+   if(attempt<2)await new Promise(res=>setTimeout(res,600*(attempt+1)))}}
+ throw lastErr}
+function validEvents(j){const list=Array.isArray(j)?j:(j&&Array.isArray(j.events)?j.events:null);
+ if(!list)return null;
+ const ok=list.filter(e=>e&&typeof e.title==="string"&&e.title&&typeof e.city==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(e.startDate||"")&&/^\d{4}-\d{2}-\d{2}$/.test(e.endDate||e.startDate||""));
+ return ok.length?{list:ok,updatedAt:(j&&j.updatedAt)||""}:null}
+function validPlaces(j){const list=Array.isArray(j)?j:(j&&Array.isArray(j.places)?j.places:null);
+ if(!list)return null;
+ const ok=list.filter(x=>x&&typeof x.name==="string"&&x.name&&typeof x.city==="string"&&(x.type==="景點"||x.type==="美食"));
+ return ok.length?ok:null}
+function updateHero(){try{$("#heroSub").textContent=`未來 14 天 ${windowEvents().length} 場活動・${PLACES.length} 個景點美食・每天自動更新`}catch(e){}}
+async function loadData(isRetry){
+ const jobs=[];
+ if(loadState.events!=="ok"||isRetry&&loadState.events==="error"){loadState.events="loading";
+  jobs.push(fetchJsonRetry("data/events.json",validEvents)
+   .then(v=>{EVENTS=v.list;UPDATED=v.updatedAt;loadState.events="ok"})
+   .catch(e=>{loadState.events="error";console.error("events load failed",e)}))}
+ if(loadState.places!=="ok"||isRetry&&loadState.places==="error"){loadState.places="loading";
+  jobs.push(fetchJsonRetry("data/places.json",validPlaces)
+   .then(v=>{PLACES=v;loadState.places="ok"})
+   .catch(e=>{loadState.places="error";console.error("places load failed",e)}))}
+ await Promise.allSettled(jobs);
+ updateHero();
+ try{$("#foot").innerHTML=`資料更新：${esc(String(UPDATED).slice(0,16).replace("T"," "))}・活動來源：文化部開放資料與人工整理，費用/卡司以官方公告為準<br>Google 評價為查證當下數值，會隨時間變動・地圖 © OpenStreetMap 貢獻者・通勤為區域估算`}catch(e){}
+ showLoadErrors();
+ try{refresh()}catch(e){console.error(e);
+  $("#main").innerHTML='<div class="empty">畫面顯示失敗，請重新整理</div>'}
+ return loadState}
+async function init(){
  const params=new URLSearchParams(location.search);
  if(params.get("tab")&&["events","spots","food","trip"].includes(params.get("tab")))state.tab=params.get("tab");
- if(localStorage.getItem("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;$("#filterBtn").setAttribute("aria-expanded","true")}
- refresh();
+ if(store.get("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;$("#filterBtn").setAttribute("aria-expanded","true")}
+ icons();
+ await loadData(false);
  const ev=params.get("event");
- if(ev){if(EVENTS.some(e=>evId(e)===ev))openEvent(ev);else toast("這場活動已結束或不在目前清單")}
-}catch(err){$("#main").innerHTML='<div class="empty">資料載入失敗，請重新整理</div>';console.error(err)}}
+ if(ev&&loadState.events==="ok"){if(EVENTS.some(e=>evId(e)===ev))openEvent(ev);else toast("這場活動已結束或不在目前清單")}}
 init();
 </script>
 </body>
