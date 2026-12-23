@@ -155,6 +155,11 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 .addres b{overflow-wrap:anywhere}.addres .meta{flex:1 1 160px}
 .addres .plus{margin-left:auto;color:var(--purple);font-weight:800;display:inline-flex;gap:4px;align-items:center;flex:none}
 .custombox{margin-top:14px;border-top:1px dashed var(--line);padding-top:13px}
+.resultcount{color:var(--muted);font-size:14px;font-weight:700;margin-left:2px}
+.empty .chips{justify-content:center;margin-top:14px}
+.datepick{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14px;color:var(--muted)}
+.datepick input[type=date]{min-height:44px;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font:inherit;background:#fff;color:var(--ink)}
+.daterange{color:var(--muted);font-size:13.5px;margin:8px 2px 0}
 @media(max-width:900px){.cal{grid-template-columns:repeat(8,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.wrap{padding:0 12px 80px}header.hero{padding:20px 16px}.cal{grid-template-columns:repeat(5,1fr)}
 .tabs button{padding:10px 13px}.route-controls select{flex:1}}
@@ -174,6 +179,8 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 <label class="search"><i data-lucide="search"></i><input id="q" type="search" placeholder="搜尋活動、景點、美食、卡司…" aria-label="搜尋"></label>
 <button class="btn" id="filterBtn" aria-expanded="false"><i data-lucide="sliders-horizontal"></i>篩選 <span class="badge" id="filterBadge" hidden>0</span></button>
 <button class="btn" id="viewBtn"><i data-lucide="map"></i><span id="viewLabel">地圖</span></button>
+<button class="btn" id="clearAll" hidden><i data-lucide="x"></i>清除搜尋與篩選</button>
+<span class="resultcount" id="resultCount" aria-live="polite"></span>
 </div>
 <section class="panel" id="filterPanel" hidden></section>
 <div id="errBar"></div><main id="main" aria-live="polite"><div class="loadbox" role="status"><div class="spinner"></div>資料載入中…</div></main>
@@ -207,7 +214,24 @@ const HOLIDAYS=new Set(["2026-12-25","2027-01-01","2027-02-15","2027-02-16","202
 const CAT_ICON={"音樂":"music","展覽":"palette","市集":"store","美食":"utensils","燈飾":"sparkles","其他":"ticket"};
 const GRAD=[["#5d7488","#7d6f92"],["#647a60","#93a98f"],["#a8894a","#d9c08a"],["#7d6f92","#a79bb5"],["#557468","#84a89b"],["#8f6d84","#c2a3b8"]];
 let EVENTS=[],PLACES=[],UPDATED="";
-let state={tab:"events",view:"list",city:"全部",cat:"全部",date:null,q:"",weekend:false,free:false,indoor:false,favOnly:false,sortRating:false,limit:60,mapType:"events",showTrip:false};
+let state={tab:"events",view:"list",city:"全部",cat:"全部",date:null,dateMode:null,q:"",weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,limit:60,mapType:"events",showTrip:false};
+const FILTER_TABS=["events","spots","food"];
+function defaultFilter(){return{q:"",city:"全部",cat:"全部",date:null,dateMode:null,weekend:false,free:false,indoor:false,outdoor:false,favOnly:false,sortRating:false,limit:60,scrollY:0}}
+const tabStates={events:defaultFilter(),spots:defaultFilter(),food:defaultFilter()};
+function saveTabState(){if(!FILTER_TABS.includes(state.tab))return;const t=tabStates[state.tab];
+Object.keys(t).forEach(k=>{t[k]=k==="scrollY"?(window.scrollY||0):state[k]})}
+function loadTabState(tab){Object.assign(state,tabStates[tab]||defaultFilter());
+const q=$("#q");if(q)q.value=state.q||""}
+function switchTab(tab){if(tab===state.tab){refresh();return}
+saveTabState();state.tab=tab;
+if(FILTER_TABS.includes(tab)){loadTabState(tab);state.mapType=tab}
+refresh();
+const y=(tabStates[tab]&&tabStates[tab].scrollY)||0;
+requestAnimationFrame(()=>{try{window.scrollTo(0,y)}catch(e){}})}
+function clearAllFilters(){Object.assign(state,defaultFilter());
+const q=$("#q");if(q)q.value="";
+if(FILTER_TABS.includes(state.tab))tabStates[state.tab]=defaultFilter();
+refresh();try{window.scrollTo(0,0)}catch(e){}}
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},
  set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 function loadFavs(){try{const v=JSON.parse(store.get("south-favs")||"[]");
@@ -223,7 +247,8 @@ function gradOf(s){const g=GRAD[hash(s)%GRAD.length];return `linear-gradient(125
 function todayStr(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Taipei"})}
 function parseD(s){const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)}
 function fmtD(s){const d=parseD(s);return `${d.getMonth()+1}/${d.getDate()}（${"日一二三四五六"[d.getDay()]}）`}
-function addDays(s,n){const d=parseD(s);d.setDate(d.getDate()+n);return d.toLocaleDateString("en-CA")}
+function fmtISO(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function addDays(s,n){const d=parseD(s);d.setDate(d.getDate()+n);return fmtISO(d)}
 function icons(){try{if(window.lucide&&lucide.createIcons)lucide.createIcons()}catch(e){}}
 function animateIn(){if(REDUCED||!window.gsap)return;gsap.fromTo(".card,.stop",{opacity:0,y:14},{opacity:1,y:0,duration:.45,stagger:.035,ease:"power2.out",clearProps:"transform"})}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||REDUCED||!window.gsap)return;gsap.fromTo(b,{scale:.96},{scale:1,duration:.28,ease:"back.out(3)"})});
@@ -236,58 +261,141 @@ function coordOf(city,text){const table=DISTRICT[city]||{};let best=null;
 function haversine(a,b){const R=6371,dLa=(b[0]-a[0])*Math.PI/180,dLo=(b[1]-a[1])*Math.PI/180;
  const h=Math.sin(dLa/2)**2+Math.cos(a[0]*Math.PI/180)*Math.cos(b[0]*Math.PI/180)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 /* ---------- filters ---------- */
-function isFree(e){return /免費/.test(e.feeText||"")||/(^|[^0-9,])0\s*元/.test(e.feeText||"")}
-function isIndoor(e){return (e.tags||[]).some(t=>t==="室內"||t==="遮蔭")}
-function coversWeekend(e){let d=e.startDate;const end=e.endDate;let guard=0;
- while(d<=end&&guard++<400){const wd=parseD(d).getDay();if(wd===0||wd===6||HOLIDAYS.has(d))return true;d=addDays(d,1)}return false}
+function isFree(e){return /免費/.test(e.feeText||"")||/(^|[^0-9,])0\s*元/.test(e.feeText||"")||(e.tags||[]).includes("免費")}
+function isFreePlace(p){return /免費/.test(p.price||"")||(p.tags||[]).includes("免費")}
+function isIndoorItem(x){return (x.tags||[]).some(t=>t==="室內"||t==="遮蔭")}
+function isIndoor(e){return isIndoorItem(e)}
+function isOutdoorItem(x){return (x.tags||[]).some(t=>t==="戶外")||/戶外/.test([x.venue,x.timeText].filter(Boolean).join(""))}
+function coversWeekend(e){const t=todayStr();
+for(let i=0;i<14;i++){const d=addDays(t,i),wd=parseD(d).getDay();
+if((wd===0||wd===6||HOLIDAYS.has(d))&&e.startDate<=d&&d<=e.endDate)return true}
+return false}
+function normText(v){return String(v??"").normalize("NFKC").toLowerCase().replace(/臺/g,"台")
+.replace(/[\s　・·.,，。:：;；/\\|()（）\[\]{}'"“”‘’_-]+/g,"")}
+const SYN_GROUPS=[["市集","市集活動","創意市集","手作市集"],["咖啡","咖啡廳","咖啡館","咖啡店"],
+["早餐","早午餐","早點"],["燈飾","燈會","燈節","燈光秀","點燈"],["展覽","特展","藝展"],
+["演唱會","音樂會","現場演出"],["甜點","下午茶","蛋糕"],["冰品","冰淇淋","冰店","剉冰","刨冰"],
+["親子","兒童","小孩"],["免費","免門票","免費入場"],["海景","海邊","海岸"],["步道","健行"],
+["景點","景區","觀光景點"],["卡司","演出者","表演者"],["夜市","夜間市集"]];
+function queryTokens(q){return String(q||"").trim().split(/\s+/).filter(Boolean).map(tok=>{
+const base=normText(tok),alts=new Set([base]);
+CITIES.forEach(c=>{if(base===normText(c+"市")||base===normText(c+"縣"))alts.add(normText(c))});
+SYN_GROUPS.forEach(g=>{const ng=g.map(normText);
+if(ng.includes(base))ng.forEach(x=>alts.add(x));
+else ng.forEach(x=>{if(x&&base.length>x.length&&base.includes(x))alts.add(base.replace(x,ng[0]))})});
+if(base.endsWith("活動")&&base.length>2)alts.add(base.slice(0,-2));
+return[...alts].filter(Boolean)})}
+function matchQuery(q,fields){const toks=queryTokens(q);if(!toks.length)return true;
+const hay=normText(fields.filter(Boolean).join(" "));
+return toks.every(alts=>alts.some(a=>hay.includes(a)))}
+function districtOf(city,text){const table=DISTRICT[city]||{};
+for(const k of Object.keys(table).sort((a,b)=>b.length-a.length))
+if(text&&text.includes(k))return k;
+return ""}
+const DATE_LABELS={today:"今天",tomorrow:"明天",weekend:"本週末",nextWeekend:"下週末",week:"本週",month:"本月",custom:"自訂日期"};
+function dateRange(mode,custom,today){const t=today||todayStr(),d=parseD(t),dow=d.getDay();
+if(mode==="today")return[t,t];
+if(mode==="tomorrow"){const n=addDays(t,1);return[n,n]}
+if(mode==="weekend"||mode==="nextWeekend"){
+const sat=addDays(t,(dow===0?-1:6-dow)+(mode==="nextWeekend"?7:0));
+return[sat,addDays(sat,1)]}
+if(mode==="week"){const mon=addDays(t,dow===0?-6:1-dow);return[mon,addDays(mon,6)]}
+if(mode==="month")return[fmtISO(new Date(d.getFullYear(),d.getMonth(),1)),
+fmtISO(new Date(d.getFullYear(),d.getMonth()+1,0))];
+if(mode==="custom"&&custom)return[custom,custom];
+return null}
+function eventInRange(e,range){return!range||(e.startDate<=range[1]&&range[0]<=e.endDate)}
 function score(e){let s=0;const t=e.title;
- if(/跨年|演唱會|音樂節|管樂節/.test(t))s+=50;if(/燈會|燈節|生活節|嘉年華/.test(t))s+=42;
- if(/好Young|森之市|晚會|煙火|國際|黃金週/.test(t))s+=30;if(/聖誕|耶誕|無人機/.test(t))s+=18;
- s+={"音樂":22,"市集":16,"燈飾":16,"美食":10,"展覽":4,"其他":6}[e.category]||6;
- if(e.lineup&&e.lineup.length)s+=15;if(isFree(e))s+=6;if(e.isPier2)s-=25;
- const dur=(parseD(e.endDate)-parseD(e.startDate))/864e5;if(dur>120)s-=30;else if(dur>30)s-=12;
- return s}
+if(/跨年|演唱會|音樂節|管樂節/.test(t))s+=50;if(/燈會|燈節|生活節|嘉年華/.test(t))s+=42;
+if(/好Young|森之市|晚會|煙火|國際|黃金週/.test(t))s+=30;if(/聖誕|耶誕|無人機/.test(t))s+=18;
+s+={"音樂":22,"市集":16,"燈飾":16,"美食":10,"展覽":4,"其他":6}[e.category]||6;
+if(e.lineup&&e.lineup.length)s+=15;if(isFree(e))s+=6;if(e.isPier2)s-=25;
+const dur=(parseD(e.endDate)-parseD(e.startDate))/864e5;if(dur>120)s-=30;else if(dur>30)s-=12;
+return s}
 function windowEvents(){const t=todayStr(),end=addDays(t,13);
- return EVENTS.filter(e=>e.endDate>=t&&e.startDate<=end)}
-function passEvent(e){const q=state.q.trim();
- if(state.city!=="全部"&&e.city!==state.city)return false;
- if(state.cat!=="全部"&&e.category!==state.cat)return false;
- if(state.date&&!(e.startDate<=state.date&&state.date<=e.endDate))return false;
- if(state.weekend&&!coversWeekend(e))return false;
- if(state.free&&!isFree(e))return false;
- if(state.indoor&&!isIndoor(e))return false;
- if(state.favOnly&&!favs.has(evId(e)))return false;
- if(q&&!(e.title+e.venue+e.city+e.category+(e.lineup||[]).join("")+(e.description||"")).includes(q))return false;
- return true}
-function passPlace(p){const q=state.q.trim();
- if(state.city!=="全部"&&p.city!==state.city)return false;
- if(state.favOnly&&!favs.has(plId(p)))return false;
- if(state.indoor&&!(p.tags||[]).some(t=>t==="室內"||t==="遮蔭"))return false;
- if(q&&!(p.name+p.area+p.city+p.category+(p.tags||[]).join("")).includes(q))return false;
- return true}
+return EVENTS.filter(e=>e.endDate>=t&&e.startDate<=end)}
+function baseEvents(){const t=todayStr(),range=state.dateMode?dateRange(state.dateMode,state.date):null;
+if(range&&(range[1]>addDays(t,13)||state.dateMode==="month"||state.dateMode==="custom"))
+return EVENTS.filter(e=>e.endDate>=t&&eventInRange(e,range));
+return windowEvents()}
+function passEvent(e){if(e.endDate<todayStr())return false;
+if(state.city!=="全部"&&e.city!==state.city)return false;
+if(state.cat!=="全部"&&e.category!==state.cat)return false;
+if(state.dateMode&&!eventInRange(e,dateRange(state.dateMode,state.date)))return false;
+if(state.weekend&&!coversWeekend(e))return false;
+if(state.free&&!isFree(e))return false;
+if(state.indoor&&!isIndoorItem(e))return false;
+if(state.outdoor&&!isOutdoorItem(e))return false;
+if(state.favOnly&&!favs.has(evId(e)))return false;
+return matchQuery(state.q,[e.title,e.city,districtOf(e.city,e.venue||""),e.venue,e.address,e.location,
+e.category,(e.lineup||[]).join(" "),(e.schedule||[]).join(" "),(e.tags||[]).join(" "),
+e.description,e.sourceName,e.feeText])}
+function passPlace(p){
+if(state.city!=="全部"&&p.city!==state.city)return false;
+if(state.favOnly&&!favs.has(plId(p)))return false;
+if(state.free&&!isFreePlace(p))return false;
+if(state.indoor&&!isIndoorItem(p))return false;
+if(state.outdoor&&!isOutdoorItem(p))return false;
+return matchQuery(state.q,[p.name,p.city,districtOf(p.city,p.area||""),p.area,p.address,
+p.category,p.type,p.desc,(p.tags||[]).join(" "),p.price,p.hours])}
+function filteredList(){if(state.tab==="events")return baseEvents().filter(passEvent);
+const type=state.tab==="spots"?"景點":"美食";
+return PLACES.filter(p=>p.type===type&&passPlace(p))}
+function updateResultCount(){const el=$("#resultCount");if(!el)return;
+if(!FILTER_TABS.includes(state.tab)){el.textContent="";return}
+const n=filteredList().length;
+el.textContent="共 "+n+(state.tab==="events"?" 場":state.tab==="spots"?" 個":" 家")}
+function updateClearBtn(){const b=$("#clearAll");if(b)b.hidden=!(state.q||activeCount())}
+function emptyHtml(kind){const btns=[`<button class="chip" data-empty-action="clear-all" aria-pressed="true">清除搜尋與全部篩選</button>`];
+if(state.q)btns.push(`<button class="chip" data-empty-action="clear-q">清除關鍵字</button>`);
+if(state.dateMode)btns.push(`<button class="chip" data-empty-action="clear-date">放寬日期（看未來 14 天）</button>`);
+if(state.city!=="全部")btns.push(`<button class="chip" data-empty-action="clear-city">看全部城市</button>`);
+if(state.tab==="events")btns.push(`<button class="chip" data-empty-action="hot-cat">看${state.cat==="音樂"?"市集":"音樂"}活動</button>`);
+else btns.push(`<button class="chip" data-empty-action="sort-rating">依評價看熱門</button>`);
+return `<div class="empty">沒有符合的${kind}，試試放寬條件<div class="chips">${btns.join("")}</div></div>`}
+function bindEmpty(root){if(!root)return;
+root.querySelectorAll("[data-empty-action]").forEach(b=>b.onclick=()=>{
+const a=b.dataset.emptyAction;
+if(a==="clear-all"){clearAllFilters();return}
+if(a==="clear-q"){state.q="";const q=$("#q");if(q)q.value=""}
+else if(a==="clear-date"){state.dateMode=null;state.date=null}
+else if(a==="clear-city")state.city="全部";
+else if(a==="hot-cat"){Object.assign(state,{q:"",cat:state.cat==="音樂"?"市集":"音樂",dateMode:null,date:null,weekend:false,free:false,indoor:false,outdoor:false});const q=$("#q");if(q)q.value=""}
+else if(a==="sort-rating"){state.q="";state.sortRating=true;state.free=false;state.indoor=false;state.outdoor=false;const q=$("#q");if(q)q.value=""}
+state.limit=60;refresh()})}
 function activeCount(){let n=0;if(state.city!=="全部")n++;if(state.cat!=="全部"&&state.tab==="events")n++;
- if(state.date&&state.tab==="events")n++;if(state.weekend&&state.tab==="events")n++;
- if(state.free&&state.tab==="events")n++;if(state.indoor)n++;if(state.favOnly)n++;if(state.sortRating&&state.tab!=="events")n++;return n}
-function renderBadge(){const n=activeCount(),b=$("#filterBadge");b.hidden=n===0;b.textContent=n}
+if(state.dateMode&&state.tab==="events")n++;if(state.weekend&&state.tab==="events")n++;
+if(state.free)n++;if(state.indoor)n++;if(state.outdoor)n++;if(state.favOnly)n++;
+if(state.sortRating&&state.tab!=="events")n++;return n}
+function renderBadge(){const n=activeCount(),b=$("#filterBadge");b.hidden=n===0;b.textContent=n;updateClearBtn()}
 function chip(label,pressed,attrs,cls=""){return `<button class="chip ${cls}" aria-pressed="${pressed}" ${attrs}>${esc(label)}</button>`}
 function renderPanel(){const p=$("#filterPanel");let h="";
  h+=`<div class="fgroup"><h3>城市</h3><div class="chips">${["全部",...CITIES].map(c=>chip(c,state.city===c,`data-city="${c}"`)).join("")}</div></div>`;
  if(state.tab==="events"){
   h+=`<div class="fgroup"><h3>分類</h3><div class="chips">${["全部","市集","展覽","音樂","美食","燈飾","其他"].map(c=>chip(c,state.cat===c,`data-cat="${c}"`)).join("")}</div></div>`;
   const t=todayStr(),evs=windowEvents();
-  let cal=`<button data-date="" aria-pressed="${!state.date}"><span class="wk">全部</span><span class="d">14天</span><span class="dots"></span></button>`;
+  let cal=`<button data-date="" aria-pressed="${!state.dateMode}"><span class="wk">全部</span><span class="d">14天</span><span class="dots"></span></button>`;
   for(let i=0;i<14;i++){const d=addDays(t,i),dt=parseD(d);
    const cities=[...new Set(evs.filter(e=>e.startDate<=d&&d<=e.endDate).map(e=>e.city))];
-   cal+=`<button data-date="${d}" aria-pressed="${state.date===d}" class="${d===t?"today":""}"><span class="wk">${dt.getMonth()+1}月・週${"日一二三四五六"[dt.getDay()]}</span><span class="d">${dt.getDate()}</span><span class="dots">${cities.slice(0,6).map(c=>`<i style="background:${CITY_COLOR[c]}"></i>`).join("")}</span></button>`}
-  h+=`<div class="fgroup"><h3>日期</h3><div class="cal">${cal}</div></div>`;
+   cal+=`<button data-date="${d}" aria-pressed="${state.dateMode==="custom"&&state.date===d}" class="${d===t?"today":""}"><span class="wk">${dt.getMonth()+1}月・週${"日一二三四五六"[dt.getDay()]}</span><span class="d">${dt.getDate()}</span><span class="dots">${cities.slice(0,6).map(c=>`<i style="background:${CITY_COLOR[c]}"></i>`).join("")}</span></button>`}
+  const range=state.dateMode?dateRange(state.dateMode,state.date):null;
+h+=`<div class="fgroup"><h3>日期（台北時間）</h3><div class="chips" style="margin-bottom:9px">
+${[["today","今天"],["tomorrow","明天"],["weekend","本週末"],["nextWeekend","下週末"],["week","本週"],["month","本月"],["custom","自訂日期"]]
+.map(([m,l])=>chip(l,state.dateMode===m,`data-datemode="${m}"`,"blue")).join("")}
+<label class="datepick">自訂<input type="date" id="customDate" value="${state.dateMode==="custom"&&state.date?state.date:""}" aria-label="自訂日期"></label></div>
+<div class="cal">${cal}</div>
+${range?`<p class="daterange">${DATE_LABELS[state.dateMode]}：${range[0]}${range[1]!==range[0]?" – "+range[1]:""}（多日活動只要期間重疊就會顯示）</p>`:""}</div>`;
   h+=`<div class="fgroup"><h3>快速篩選</h3><div class="chips">
    ${chip("週末模式（含假日）",state.weekend,'data-toggle="weekend"',"green")}
    ${chip("只看免費",state.free,'data-toggle="free"',"green")}
-   ${chip("室內／遮蔭",state.indoor,'data-toggle="indoor"',"blue")}
-   ${chip("我的收藏",state.favOnly,'data-toggle="favOnly"')}</div></div>`;
- }else if(state.tab==="spots"||state.tab==="food"){
-  h+=`<div class="fgroup"><h3>快速篩選</h3><div class="chips">
-   ${chip("室內／遮蔭",state.indoor,'data-toggle="indoor"',"blue")}
+    ${chip("室內／遮蔭",state.indoor,'data-toggle="indoor"',"blue")}
+${chip("戶外",state.outdoor,'data-toggle="outdoor"',"blue")}
+${chip("我的收藏",state.favOnly,'data-toggle="favOnly"')}</div></div>`;
+}else if(state.tab==="spots"||state.tab==="food"){
+   h+=`<div class="fgroup"><h3>快速篩選</h3><div class="chips">
+${chip("只看免費",state.free,'data-toggle="free"',"green")}
+${chip("室內／遮蔭",state.indoor,'data-toggle="indoor"',"blue")}
+${chip("戶外",state.outdoor,'data-toggle="outdoor"',"blue")}
    ${chip("我的收藏",state.favOnly,'data-toggle="favOnly"')}
    ${chip("★ 依評價排序",state.sortRating,'data-toggle="sortRating"',"green")}</div></div>`;
  }
@@ -295,9 +403,24 @@ function renderPanel(){const p=$("#filterPanel");let h="";
  p.innerHTML=h;icons();renderBadge();
  p.querySelectorAll("[data-city]").forEach(b=>b.onclick=()=>{state.city=b.dataset.city;state.limit=60;refresh()});
  p.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{state.cat=b.dataset.cat;refresh()});
- p.querySelectorAll("[data-date]").forEach(b=>b.onclick=()=>{state.date=b.dataset.date||null;refresh()});
- p.querySelectorAll("[data-toggle]").forEach(b=>b.onclick=()=>{state[b.dataset.toggle]=!state[b.dataset.toggle];state.limit=60;refresh()});
- const cf=$("#clearFilters");if(cf)cf.onclick=()=>{Object.assign(state,{city:"全部",cat:"全部",date:null,weekend:false,free:false,indoor:false,favOnly:false,sortRating:false,limit:60});refresh()};
+  p.querySelectorAll("[data-date]").forEach(b=>b.onclick=()=>{
+if(b.dataset.date){state.date=b.dataset.date;state.dateMode="custom"}
+else{state.date=null;state.dateMode=null}
+refresh()});
+p.querySelectorAll("[data-datemode]").forEach(b=>b.onclick=()=>{
+const m=b.dataset.datemode;
+if(state.dateMode===m){state.dateMode=null;state.date=null}
+else{state.dateMode=m;if(m==="custom"&&!state.date)state.date=todayStr()}
+refresh();
+if(state.dateMode==="custom")setTimeout(()=>{const i=$("#customDate");if(i)i.focus()},0)});
+const cd=p.querySelector("#customDate");
+if(cd)cd.onchange=()=>{if(cd.value){state.date=cd.value;state.dateMode="custom";refresh()}};
+p.querySelectorAll("[data-toggle]").forEach(b=>b.onclick=()=>{const k=b.dataset.toggle;
+state[k]=!state[k];
+if(k==="indoor"&&state.indoor)state.outdoor=false;
+if(k==="outdoor"&&state.outdoor)state.indoor=false;
+state.limit=60;refresh()});
+const cf=$("#clearFilters");if(cf)cf.onclick=clearAllFilters;
 }
 /* ---------- cards ---------- */
 function favBtn(id){return `<button class="fav" data-fav="${id}" aria-pressed="${favs.has(id)}" aria-label="收藏"><i data-lucide="star"></i></button>`}
@@ -330,12 +453,13 @@ function bindCards(root){root.querySelectorAll("[data-fav]").forEach(b=>b.onclic
   c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}}});
  root.querySelectorAll("[data-place]").forEach(c=>{const open=()=>openPlace(c.dataset.place);c.onclick=open;
   c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}}})}
-function renderEvents(){const all=windowEvents().filter(passEvent);
+function renderEvents(){const all=baseEvents().filter(passEvent);
  const focus=[...all].sort((a,b)=>score(b)-score(a)||a.startDate.localeCompare(b.startDate)).slice(0,5);
  const focusIds=new Set(focus.map(evId));const rest=all.filter(e=>!focusIds.has(evId(e)))
   .sort((a,b)=>a.startDate.localeCompare(b.startDate)||score(b)-score(a));
- let h=`<p class="count">共 ${all.length} 場活動（未來 14 天）${state.weekend?"・週末模式（含假日）":""}</p>`;
- if(!all.length)return h+`<div class="empty">沒有符合的活動，換個篩選試試</div>`;
+  const range=state.dateMode?dateRange(state.dateMode,state.date):null;
+let h=`<p class="count">共 ${all.length} 場活動（${range?DATE_LABELS[state.dateMode]+" "+range[0]+(range[1]!==range[0]?" – "+range[1]:""):"未來 14 天"}）${state.weekend?"・週末模式（含假日）":""}</p>`;
+if(!all.length)return h+emptyHtml("活動");
  if(focus.length)h+=`<h2 class="sec"><i data-lucide="flame"></i>本週焦點</h2><div class="grid">${focus.map(eventCard).join("")}</div>`;
  if(rest.length)h+=`<h2 class="sec"><i data-lucide="calendar-days"></i>全部活動</h2><div class="grid">${rest.map(eventCard).join("")}</div>`;
  return h}
@@ -345,15 +469,21 @@ function renderPlaces(){const type=state.tab==="spots"?"景點":"美食";
  else list.sort((a,b)=>CITIES.indexOf(a.city)-CITIES.indexOf(b.city)||(b.rating||0)-(a.rating||0));
  const shown=list.slice(0,state.limit);
  let h=`<p class="count">共 ${list.length} ${type==="景點"?"個景點":"家美食"}${state.sortRating?"・依 Google 評價排序":""}</p>`;
- if(!list.length)return h+`<div class="empty">沒有符合的${type}</div>`;
+ if(!list.length)return h+emptyHtml(type);
  h+=`<div class="grid">${shown.map(placeCard).join("")}</div>`;
  if(list.length>state.limit)h+=`<button class="btn primary more" id="moreBtn">載入更多（還有 ${list.length-state.limit}）</button>`;
  return h}
 /* ---------- detail ---------- */
-function openDrawer(html){const w=$("#drawerWrap");$("#drawer").innerHTML=html;w.classList.add("open");icons();
+let drawerScrollY=null;
+function openDrawer(html){const w=$("#drawerWrap");
+if(!w.classList.contains("open"))drawerScrollY=window.scrollY||0;
+$("#drawer").innerHTML=html;w.classList.add("open");icons();
  if(!REDUCED&&window.gsap&&innerWidth<=768)gsap.fromTo("#drawer",{y:60,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"});
  $("#drawer .x").onclick=closeDrawer}
-function closeDrawer(){$("#drawerWrap").classList.remove("open")}
+function closeDrawer(){const w=$("#drawerWrap");if(!w.classList.contains("open"))return;
+w.classList.remove("open");
+if(drawerScrollY!=null){const y=drawerScrollY;drawerScrollY=null;
+requestAnimationFrame(()=>{try{window.scrollTo(0,y)}catch(e){}})}}
 $("#scrim").onclick=closeDrawer;
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
 function navUrl(city,place){const q=place.includes(city)?place:city+" "+place;
@@ -402,13 +532,15 @@ function openPlace(id){const p=PLACES.find(x=>plId(x)===id);if(!p)return;
 let map=null,mapLayer=null,routeLine=null;
 function tripStartTimes(){return computeTimes()}
 function renderMap(){const type=state.mapType;
- const hasTrip=trip.stops.some(s=>s.item&&!s.removed);
+const list=filteredList();
+const hasTrip=trip.stops.some(s=>s.item&&!s.removed);
  let h=`<div class="mapbar">${[["events","活動","calendar-days"],["spots","景點","map-pin"],["food","美食","utensils"]]
   .map(([k,l,ic])=>`<button class="chip" data-maptype="${k}" aria-pressed="${type===k}"><i data-lucide="${ic}"></i> ${l}</button>`).join("")}
   ${hasTrip?`<button class="chip blue" id="tripLayerBtn" aria-pressed="${state.showTrip}"><i data-lucide="route"></i> 一日遊路線</button>`:""}
-  <span class="count" style="margin:8px 4px">標記為城市／行政區中心位置（區域估算），點聚合數字可放大，點標記看資訊</span></div><div id="map"></div>`;
- $("#main").innerHTML=h;icons();
- $$("[data-maptype]").forEach(b=>b.onclick=()=>{state.mapType=b.dataset.maptype;renderMap()});
+  <span class="count" style="margin:8px 4px">共 ${list.length} ${type==="events"?"場活動":type==="spots"?"個景點":"家美食"}・標記為城市／行政區中心位置（區域估算），點聚合數字可放大，點標記看資訊</span></div>
+${list.length?"":emptyHtml(type==="events"?"活動":type==="spots"?"景點":"美食")}<div id="map"></div>`;
+  $("#main").innerHTML=h;icons();bindEmpty($("#main"));updateResultCount();
+$$("[data-maptype]").forEach(b=>b.onclick=()=>switchTab(b.dataset.maptype));
  const tlb=$("#tripLayerBtn");if(tlb)tlb.onclick=()=>{state.showTrip=!state.showTrip;renderMap()};
  if(!window.L){$("#map").innerHTML='<div class="empty">地圖載入失敗，請檢查網路後重新整理</div>';return}
  if(map){map.remove();map=null}
@@ -418,12 +550,12 @@ function renderMap(){const type=state.mapType;
  const jitter=id=>{const h=hash(id);return[((h%100)/100-.5)*.03,(((h>>7)%100)/100-.5)*.03]};
  const dotIcon=color=>L.divIcon({className:"",html:`<div class="dotpin" style="background:${color}"></div>`,iconSize:[16,16],iconAnchor:[8,8]});
  const bounds=[];
- if(type==="events"){windowEvents().filter(passEvent).forEach(e=>{const c=coordOf(e.city,e.venue),j=jitter(evId(e));
+ if(type==="events"){list.forEach(e=>{const c=coordOf(e.city,e.venue),j=jitter(evId(e));
    const pt=[c[0]+j[0],c[1]+j[1]];bounds.push(pt);
    L.marker(pt,{icon:dotIcon(CITY_COLOR[e.city])})
    .addTo(mapLayer).bindPopup(`<b>${esc(e.title)}</b><br>${esc(e.city)}・${esc(e.category)}<br>${fmtD(e.startDate)} ${esc(e.timeText||"")}<br>${esc(e.venue||"")}<br><button class="btn" style="margin-top:8px" onclick="openEvent('${evId(e)}')">看詳情</button>`)})}
- else{const t=type==="spots"?"景點":"美食";
-  PLACES.filter(p=>p.type===t&&passPlace(p)).forEach(p=>{const hasReal=p.lat!=null&&p.lng!=null;const c=hasReal?[p.lat,p.lng]:coordOf(p.city,p.area),j=hasReal?[0,0]:jitter(plId(p));
+  else{
+list.forEach(p=>{const hasReal=p.lat!=null&&p.lng!=null;const c=hasReal?[p.lat,p.lng]:coordOf(p.city,p.area),j=hasReal?[0,0]:jitter(plId(p));
    const pt=[c[0]+j[0],c[1]+j[1]];bounds.push(pt);
    L.marker(pt,{icon:dotIcon(CITY_COLOR[p.city])})
    .addTo(mapLayer).bindPopup(`<b>${esc(p.name)}</b><br>${esc(p.city)}・${esc(p.area||"")}${p.rating?`<br>★ ${p.rating}／${p.reviews}則`:""}<br><button class="btn" style="margin-top:8px" onclick="openPlace('${plId(p)}')">看詳情</button>`)})}
@@ -533,7 +665,7 @@ function renderTrip(){if(!trip.date)trip.date=nearestSaturday();
  $("#shareRoute").onclick=shareRoute;
  $("#addStopBtn").onclick=()=>{trip.replaceIdx=null;trip.addOpen=!trip.addOpen;renderTrip()};
  $("#autoShiftBtn").onclick=()=>{trip.autoShift=!trip.autoShift;renderTrip()};
- $("#tripMapBtn").onclick=()=>{state.showTrip=true;state.tab="events";state.view="map";state.mapType="events";refresh()};
+ $("#tripMapBtn").onclick=()=>{state.showTrip=true;state.view="map";switchTab("events")};
  $$("[data-transport]").forEach(b=>b.onclick=()=>{trip.transport=b.dataset.transport;
   $$("[data-transport]").forEach(x=>x.setAttribute("aria-pressed",x===b));computeLegs()});
  renderAddPanel();renderTripBody()}
@@ -571,11 +703,10 @@ function renderAddPanel(){const el=$("#addPanel");if(!el)return;
  icons();
  $("#addCancel").onclick=()=>{trip.replaceIdx=null;trip.addOpen=false;renderTrip()};
  const draw=()=>{const q=($("#addQ").value||"").trim().toLowerCase();
-  const evs=windowEvents().filter(e=>e.startDate<=trip.date&&trip.date<=e.endDate)
-   .filter(e=>!q||(e.title+e.city+(e.venue||"")).toLowerCase().includes(q))
+   const evs=windowEvents().filter(e=>e.startDate<=trip.date&&trip.date<=e.endDate)
+.filter(e=>matchQuery(q,[e.title,e.city,districtOf(e.city,e.venue||""),e.venue,e.category,(e.lineup||[]).join(" ")]))
    .sort((a,b)=>(b.city===trip.city)-(a.city===trip.city)).slice(0,8);
-  const toks=q.split(/\s+/).filter(Boolean);
-  const pls=PLACES.filter(p=>!q||toks.every(t=>(p.name+p.city+(p.area||"")+(p.category||"")).toLowerCase().includes(t)))
+   const pls=PLACES.filter(p=>matchQuery(q,[p.name,p.city,districtOf(p.city,p.area||""),p.area,p.category,p.type,(p.tags||[]).join(" ")]))
    .sort((a,b)=>((b.city===trip.city)-(a.city===trip.city))||((b.rating||0)-(a.rating||0))).slice(0,q?24:12);
   const row=(it,isEv)=>`<button class="addres" data-add="${isEv?"e:"+evId(it):"p:"+plId(it)}">
    <span class="tag ${isEv?"p":it.type==="景點"?"b":"y"}">${isEv?"活動":esc(it.type)}</span>
@@ -789,20 +920,26 @@ function refresh(){renderPanel();
  $$(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===state.tab));
  $("#toolbar").style.display=state.tab==="trip"?"none":"flex";
  $("#viewLabel").textContent=state.view==="map"?"列表":"地圖";
- if(state.tab==="trip"){renderTrip();return}
- if(state.view==="map"){if(state.mapType==="trip")state.mapType="events";
-  if(state.tab==="spots")state.mapType="spots";else if(state.tab==="food")state.mapType="food";else state.mapType="events";
-  renderMap();return}
- $("#main").innerHTML=state.tab==="events"?renderEvents():renderPlaces();
- icons();bindCards($("#main"));animateIn();
+  if(state.tab==="trip"){const rc=$("#resultCount");if(rc)rc.textContent="";renderTrip();return}
+if(state.view==="map"){state.mapType=FILTER_TABS.includes(state.tab)?state.tab:"events";
+renderMap();return}
+$("#main").innerHTML=state.tab==="events"?renderEvents():renderPlaces();
+icons();bindCards($("#main"));bindEmpty($("#main"));animateIn();updateResultCount();
  const more=$("#moreBtn");if(more)more.onclick=()=>{state.limit+=60;refresh()}}
-$$(".tabs button").forEach(b=>b.onclick=()=>{state.tab=b.dataset.tab;state.limit=60;refresh()});
-$("#q").addEventListener("input",e=>{state.q=e.target.value;state.limit=60;
- if(state.tab!=="trip"&&state.view!=="map")refresh()});
+$$(".tabs button").forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+let qTimer=null;
+$("#q").addEventListener("input",e=>{state.q=e.target.value;state.limit=60;updateClearBtn();
+clearTimeout(qTimer);
+qTimer=setTimeout(()=>{if(state.tab!=="trip")refresh()},250)});
+const clearAllBtn=$("#clearAll");if(clearAllBtn)clearAllBtn.onclick=clearAllFilters;
 $("#filterBtn").onclick=()=>{const p=$("#filterPanel");p.hidden=!p.hidden;
  $("#filterBtn").setAttribute("aria-expanded",!p.hidden);
  store.set("south-events-filter-open",p.hidden?"0":"1")};
-$("#viewBtn").onclick=()=>{state.view=state.view==="map"?"list":"map";refresh()};
+$("#viewBtn").onclick=()=>{
+if(state.view!=="map"){saveTabState();state.view="map";state.mapType=state.tab;refresh()}
+else{state.view="list";refresh();
+const y=(tabStates[state.tab]&&tabStates[state.tab].scrollY)||0;
+requestAnimationFrame(()=>{try{window.scrollTo(0,y)}catch(e){}})}};
 const loadState={events:"loading",places:"loading"};
 function showLoadErrors(){const bad=[];
  if(loadState.events==="error")bad.push("活動資料");
@@ -852,7 +989,8 @@ async function loadData(isRetry){
  return loadState}
 async function init(){
  const params=new URLSearchParams(location.search);
- if(params.get("tab")&&["events","spots","food","trip"].includes(params.get("tab")))state.tab=params.get("tab");
+ if(params.get("tab")&&["events","spots","food","trip"].includes(params.get("tab"))){state.tab=params.get("tab");
+if(FILTER_TABS.includes(state.tab)){loadTabState(state.tab);state.mapType=state.tab}}
  if(store.get("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;$("#filterBtn").setAttribute("aria-expanded","true")}
  icons();
  await loadData(false);
