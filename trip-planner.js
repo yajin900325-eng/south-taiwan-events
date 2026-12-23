@@ -172,7 +172,7 @@ function normalizeSettings(s){
 /* ---------- 排程：給定站點序列，計算抵達/等待/開始/結束與問題 ---------- */
 function scheduleStops(stops,settings,helpers){
  const st=normalizeSettings(settings),pace=PACES[st.pace];
- const issues=[];let clock=st.startMin,prev=st.startPoint,prevName="出發地點";
+ const issues=[];let clock=st.startMin,prev=st.startPoint,prevName="出發地點",prevEnd=st.startMin;
  let totalTravel=0,totalWait=0,totalStay=0,totalKm=0,kmKnown=true;
  const legs=[],scheduled=[];
  stops.forEach((stop,i)=>{
@@ -185,10 +185,13 @@ function scheduleStops(stops,settings,helpers){
   let arrival=clock+leg.min,start=arrival,wait=0;
   if(stop.desiredStart!=null&&start<stop.desiredStart){wait+=stop.desiredStart-start;start=stop.desiredStart}
   const dur=stop.dur||60;
-  if(stop.fixedStart!=null){ /* 固定場次錨定 */
-   if(arrival>stop.fixedStart+5)issues.push({type:"time",stop:i,
-    msg:itemName(stop.item)+"：預計 "+fmtClock(arrival)+" 抵達，晚於固定場次 "+
-     fmtClock(stop.fixedStart)+"，可能錯過"});
+  if(stop.fixedStart!=null){ /* 固定時間錨定：不擅改使用者固定/鎖定時間 */
+   const tol=stop.userFixed?0:5;
+   if(arrival>stop.fixedStart+tol)issues.push({type:"time",stop:i,
+    msg:itemName(stop.item)+"：固定時間 "+fmtClock(stop.fixedStart)+
+     " 與前一站衝突——「"+prevName+"」"+fmtClock(prevEnd)+" 結束，交通約 "+
+     leg.min+" 分鐘，最早 "+fmtClock(arrival)+" 抵達，重疊 "+
+     (arrival-stop.fixedStart)+" 分鐘。未更動你設定的固定時間，請提早前站、縮短停留或調整固定時間"});
    start=Math.max(arrival,stop.fixedStart);wait=start-arrival}
   else if(stop.meal&&MEAL_WINDOWS[stop.meal]){
    const[w0,w1]=MEAL_WINDOWS[stop.meal];
@@ -215,7 +218,7 @@ function scheduleStops(stops,settings,helpers){
   const end=start+dur;
   scheduled.push(Object.assign({},stop,{arrival,start,end,wait,leg}));
   totalWait+=wait;totalStay+=dur;
-  clock=end+pace.buffer;prev=ci;prevName=itemName(stop.item)});
+  clock=end+pace.buffer;prevEnd=end;prev=ci;prevName=itemName(stop.item)});
  const endLeg=travelEstimate(prev,st.endPoint||st.startPoint,st.transport,helpers);
  legs.push(Object.assign({to:stops.length,fromName:prevName},endLeg));
  totalTravel+=endLeg.min;if(endLeg.km==null)kmKnown=false;else totalKm+=endLeg.km;
@@ -397,16 +400,18 @@ function planTrip(input){
   used.add(helpers.idOf(pick.p));
   if(pick.cost.known)knownCost+=pick.cost.amount;
   clock=pick.end+pace.buffer;prev=helpers.coordInfo(pick.p)}
- /* 鎖定站併入（依原順序附加於相近位置：直接放回並重新排程檢查） */
- locked.forEach(s=>{if(!stops.some(x=>helpers.idOf(x.item)===helpers.idOf(s.item)))
-  stops.push(Object.assign({},s,{locked:true,priority:90,
-   reason:s.reason||"你鎖定的地點"}))});
+ /* 鎖定/手動站併回原位置附近，完整保留固定時間、停留、備註與自訂資料 */
+ locked.slice().sort((a,b)=>(a.index||0)-(b.index||0)).forEach(s=>{
+  if(stops.some(x=>helpers.idOf(x.item)===helpers.idOf(s.item)))return;
+  const at=Math.max(0,Math.min(s.index!=null?s.index:stops.length,stops.length));
+  stops.splice(at,0,Object.assign({},s,{locked:!!s.locked,manual:!!s.manual,
+   priority:90,reason:s.reason||(s.locked?"你鎖定的地點":"你手動加入的地點")}))});
  let result=scheduleStops(stops,st,helpers);
  /* 超出結束時間：自動移除低優先站尋找可行方案 */
  let guard=0;
  while(result.finish>st.endMin&&result.stops.length>1&&guard++<10){
   const removable=result.stops.map((s,i)=>({s,i}))
-   .filter(x=>!x.s.locked&&x.s.fixedStart==null)
+   .filter(x=>!x.s.locked&&!x.s.manual&&x.s.fixedStart==null)
    .sort((a,b)=>(a.s.priority||50)-(b.s.priority||50)||b.s.dur-a.s.dur);
   if(!removable.length)break;
   const drop=removable[0];
@@ -428,11 +433,24 @@ function pickReplacement(input){
  for(const p of pool){
   const parsed=parseHours(p.hours,st.date,st.holidays);
   if(parsed.closed)continue;
+  /* 時間符合：已知營業時間須容納目標抵達+停留（容許等開門60分） */
+  if(input.targetStart!=null&&parsed.known){
+   const fit=fitInHours(parsed,input.targetStart,slot.dur||60,60);
+   if(!fit.ok)continue}
   const ci=helpers.coordInfo(p);
-  const distKm=input.prevCoord&&ci.coord?haversine(input.prevCoord,ci.coord)*1.35:null;
-  const{score,reasons}=candidateScore(p,{settings:st,helpers,prefs,distKm,
+  const distPrev=input.prevCoord&&ci.coord?haversine(input.prevCoord,ci.coord)*1.35:null;
+  const distNext=input.nextCoord&&ci.coord?haversine(ci.coord,input.nextCoord)*1.35:null;
+  const distKm=distPrev!=null||distNext!=null?(distPrev||0)+(distNext||0):null;
+  const{score:base,reasons}=candidateScore(p,{settings:st,helpers,prefs,distKm,
    hoursKnown:parsed.known});
-  evaluated.push({p,score,reasons,parsed})}
+  let score=base;
+  /* 同類型優先、附近優先（前後站距離合計） */
+  const cur=input.current;
+  if(cur){if(p.type&&cur.type&&p.type===cur.type){score+=25;reasons.unshift("同類型")}
+   if(p.category&&cur.category&&p.category===cur.category){score+=20;reasons.unshift("同分類 "+p.category)}}
+  if(distKm!=null&&distKm<=5)reasons.unshift("離前後站近（合計約 "+distKm.toFixed(1)+" km 估算）");
+  if(parsed.known)reasons.push("營業時間符合");
+  evaluated.push({p,score,reasons,parsed,distKm})}
  evaluated.sort((a,b)=>b.score-a.score||itemName(a.p).localeCompare(itemName(b.p)));
  if(!evaluated.length)return null;
  const pick=evaluated[Math.min(input.offset||0,evaluated.length-1)];

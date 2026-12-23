@@ -122,5 +122,42 @@ test("總計含距離/交通/停留/等待/已知花費",()=>{
  assert.ok(r.totals.travelMin>0&&r.totals.stayMin>0&&r.totals.km!=null);
  assert.ok(r.totals.knownPerPerson>0&&r.totals.knownTotal===r.totals.knownPerPerson*2);
  assert.ok(r.stops.every(s=>s.reason))});
+
+test("第五階段：固定時間彼此衝突顯示具體原因且不改固定時間",()=>{
+ const stops=[{item:place("固定A"),dur:120,fixedStart:9*60,userFixed:true,locked:true},
+  {item:place("固定B"),dur:60,fixedStart:10*60,userFixed:true,locked:true}];
+ const r=TP.scheduleStops(stops,baseSettings,helpers);
+ const issue=r.issues.find(i=>/固定時間 10:00 與前一站衝突/.test(i.msg));
+ assert.ok(issue,"應有具體衝突原因");assert.ok(/重疊 \d+ 分鐘/.test(issue.msg));
+ assert.ok(/未更動/.test(issue.msg));
+ assert.strictEqual(stops[1].fixedStart,10*60)});
+test("第五階段：固定時間與前站不重疊時等待不衝突",()=>{
+ const stops=[{item:place("早站"),dur:60},{item:place("固定站"),dur:60,fixedStart:12*60,userFixed:true}];
+ const r=TP.scheduleStops(stops,baseSettings,helpers);
+ assert.ok(!r.issues.some(i=>/衝突/.test(i.msg)));
+ assert.strictEqual(r.stops[1].start,12*60)});
+test("第五階段：只換此站優先附近同類型且時間符合",()=>{
+ const cur=place("原博物館",{category:"博物館"});
+ const near=place("附近博物館",{category:"博物館",coord:[23.481,120.451],rating:4.0,reviews:10});
+ const far=place("遠方博物館",{category:"博物館",coord:[23.9,120.9],rating:5,reviews:9999});
+ const closedAtTarget=place("附近公園",{category:"公園",coord:[23.4805,120.4505],
+  hours:"每日 18:00-20:00",rating:5,reviews:9999});
+ const r=TP.pickReplacement({places:[far,closedAtTarget,near],settings:baseSettings,helpers,
+  used:new Set(),prevCoord:[23.48,120.45],nextCoord:[23.482,120.452],
+  targetStart:10*60,current:cur,slot:{kind:"spot",dur:90}});
+ assert.strictEqual(r.item.name,"附近博物館");
+ assert.ok(/同分類|同類型/.test(r.reason))});
+test("第五階段：鎖定與手動站重新生成保留備註固定停留",()=>{
+ const lockedStop={item:place("鎖定景點"),label:"景點",icon:"camera",dur:75,index:1,
+  locked:true,manual:false,note:"先買票",fixed:true,startMin:11*60,fixedStart:11*60,
+  reason:"我指定"};
+ const manualStop={item:place("手動景點",{coord:[23.49,120.46]}),label:"景點",icon:"camera",
+  dur:45,index:2,locked:false,manual:true,note:"朋友推薦",fixed:false,startMin:null};
+ const r=TP.planTrip({places:manyPlaces,events:[],settings:baseSettings,helpers,
+  lockedStops:[lockedStop,manualStop]});
+ const a=r.stops.find(x=>x.item.name==="鎖定景點");
+ const b=r.stops.find(x=>x.item.name==="手動景點");
+ assert.ok(a&&a.locked&&a.note==="先買票"&&a.dur===75&&a.fixedStart===11*60);
+ assert.ok(b&&b.manual&&b.note==="朋友推薦"&&b.dur===45)});
 console.log("\n"+passed+" passed, "+failed+" failed");
 process.exit(failed?1:0);
