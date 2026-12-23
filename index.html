@@ -181,6 +181,20 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 @media(max-width:900px){.cal{grid-template-columns:repeat(8,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.wrap{padding:0 12px 80px}header.hero{padding:20px 16px}.cal{grid-template-columns:repeat(5,1fr)}
 .tabs button{padding:10px 13px}.route-controls select{flex:1}}
+.libbar{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:15px;margin-top:14px;box-shadow:var(--shadow)}
+.libbar h3{margin:0 0 8px;font-size:16px}.librow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.librow input[type=text],.librow select,.favtools input,.favtools select{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font:inherit;background:#fff}
+.librow input[type=text]{flex:1 1 180px;min-width:0}
+.savedtrip{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:8px 0;background:#fff}
+.savedtrip b{overflow-wrap:anywhere}.savedtrip .meta{flex:1 1 160px}
+.favtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.favtools input{flex:1 1 180px;min-width:0}
+.expiredtag{background:#f7e3e3;color:#8a3b3b;font-weight:800;padding:3px 9px;border-radius:999px;font-size:12px}
+.dirtytag{color:#8a5a1e;font-weight:800}
+.toast button{margin-left:10px;color:#ffd76a;font-weight:800;min-height:44px;padding:6px 10px}
+@media print{header.hero,.tabs,.toolbar,.quickrow,.bottomnav,#filterPanel,.route-controls,#addPanel,.stop-actions,.drawer-wrap,footer,.toast{display:none!important}
+body{background:#fff}.wrap{max-width:none;padding:0}.card,.trip-summary{box-shadow:none}
+#tripBody{font-size:14px}.stop{break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* ===== Phase 7: mobile app UX / responsive / a11y ===== */
@@ -252,6 +266,7 @@ input,select,textarea{max-width:100%}
 <button role="tab" data-tab="spots" aria-selected="false"><i data-lucide="map-pin"></i>景點</button>
 <button role="tab" data-tab="food" aria-selected="false"><i data-lucide="utensils"></i>美食</button>
 <button role="tab" data-tab="trip" aria-selected="false"><i data-lucide="route"></i>一日遊</button>
+<button role="tab" data-tab="favs" aria-selected="false"><i data-lucide="star"></i>收藏</button>
 </nav>
 <div class="toolbar" id="toolbar">
 <label class="search"><i data-lucide="search"></i><input id="q" type="search" placeholder="搜尋活動、景點、美食、卡司…" aria-label="搜尋"></label>
@@ -285,6 +300,7 @@ input,select,textarea{max-width:100%}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.2/Sortable.min.js"></script>
 <script src="trip-planner.js"></script>
+<script src="library.js"></script>
 <script>
 "use strict";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -327,15 +343,48 @@ if(FILTER_TABS.includes(state.tab))tabStates[state.tab]=defaultFilter();
 refresh();try{window.scrollTo(0,0)}catch(e){}}
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},
  set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+function hash(s){let h=5381;for(const c of String(s))h=((h<<5)+h+c.charCodeAt(0))>>>0;return h}
+/* 穩定 ID：活動=名稱+縣市+開始日+場地，景點美食=縣市+名稱；資料更新後仍可對應。
+   舊版活動 ID（名稱+開始日）保留對照，載入資料後自動遷移收藏。 */
+function evId(e){return "e"+hash([e.title,e.city,e.startDate,e.venue||e.address||""].join("|")).toString(36)}
+function legacyEvId(e){return hash(e.title+"|"+e.startDate).toString(36)}
+function plId(p){return "p"+hash(p.city+"|"+p.name).toString(36)}
+function itemId(it){return it.title?evId(it):plId(it)}
 function loadFavs(){try{const v=JSON.parse(store.get("south-favs")||"[]");
  if(!Array.isArray(v))throw new Error("bad favs");
  return new Set(v.filter(x=>typeof x==="string"))}
  catch(e){store.del("south-favs");return new Set()}}
 let favs=loadFavs();
-function saveFavs(){store.set("south-favs",JSON.stringify([...favs]))}
-function hash(s){let h=5381;for(const c of s)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h}
-function evId(e){return hash(e.title+"|"+e.startDate).toString(36)}
-function plId(p){return "p"+hash(p.city+"|"+p.name).toString(36)}
+function loadFavMeta(){try{const v=JSON.parse(store.get("south-favs-v2")||"{}");
+ if(!v||typeof v!=="object"||Array.isArray(v))throw new Error("bad");
+ const out={};Object.values(v).forEach(f=>{const c=window.SouthLibrary?SouthLibrary.sanitizeFav(f):null;
+  if(c)out[c.id]=c});return out}
+ catch(e){store.del("south-favs-v2");return{}}}
+let favMeta=loadFavMeta();
+function saveFavs(){store.set("south-favs",JSON.stringify([...favs]));
+ store.set("south-favs-v2",JSON.stringify(favMeta))}
+function favKindOf(it){return it.title?"event":it.type==="美食"?"food":"spot"}
+function snapshotFav(id,item){if(!item||!window.SouthLibrary)return;
+ const c=SouthLibrary.sanitizeFav({id,kind:favKindOf(item),
+  addedAt:(favMeta[id]&&favMeta[id].addedAt)||new Date().toISOString(),item});
+ if(c)favMeta[id]=c}
+function findItemById(id){return EVENTS.find(x=>evId(x)===id)||PLACES.find(x=>plId(x)===id)||
+ (favMeta[id]&&favMeta[id].item)||null}
+/* 舊收藏遷移 + 補快照：過期活動不在清單時靠快照保留紀錄 */
+function migrateFavs(){let changed=false;
+ EVENTS.forEach(e=>{const old=legacyEvId(e),nid=evId(e);
+  if(favs.has(old)&&old!==nid){favs.delete(old);favs.add(nid);
+   if(favMeta[old]){favMeta[nid]=favMeta[old];favMeta[nid].id=nid;delete favMeta[old]}
+   changed=true}});
+ [...favs].forEach(id=>{if(!favMeta[id]){const it=findItemById(id);
+  if(it){snapshotFav(id,it);changed=true}}});
+ if(changed)saveFavs()}
+function removeFav(id,offerUndo){const meta=favMeta[id];
+ favs.delete(id);delete favMeta[id];saveFavs();
+ if(offerUndo)toastAction("已取消收藏","復原",()=>{favs.add(id);
+  if(meta)favMeta[id]=meta;saveFavs();refresh()})}
+function toggleFav(id){if(favs.has(id)){removeFav(id,true);return false}
+ favs.add(id);snapshotFav(id,findItemById(id));saveFavs();return true}
 function gradOf(s){const g=GRAD[hash(s)%GRAD.length];return `linear-gradient(125deg,${g[0]},${g[1]})`}
 function todayStr(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Taipei"})}
 function parseD(s){const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)}
@@ -346,6 +395,11 @@ function icons(){try{if(window.lucide&&lucide.createIcons)lucide.createIcons()}c
 function animateIn(){if(REDUCED||!window.gsap)return;gsap.fromTo(".card,.stop",{opacity:0,y:14},{opacity:1,y:0,duration:.45,stagger:.035,ease:"power2.out",clearProps:"transform"})}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||REDUCED||!window.gsap)return;gsap.fromTo(b,{scale:.96},{scale:1,duration:.28,ease:"back.out(3)"})});
 function toast(msg){const t=document.createElement("div");t.className="toast";t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+function toastAction(msg,label,fn){const t=document.createElement("div");t.className="toast";
+ t.setAttribute("role","status");const sp=document.createElement("span");sp.textContent=msg;t.appendChild(sp);
+ const b=document.createElement("button");b.textContent=label;
+ b.onclick=()=>{t.remove();fn()};t.appendChild(b);document.body.appendChild(t);
+ setTimeout(()=>t.remove(),8000)}
 async function copyText(t){try{await navigator.clipboard.writeText(t);toast("已複製")}catch{prompt("複製以下內容",t)}}
 async function shareText(title,text){if(navigator.share){try{await navigator.share({title,text});return}catch(e){if(e.name==="AbortError")return}}copyText(text)}
 function coordOf(city,text){const table=DISTRICT[city]||{};let best=null;
@@ -563,7 +617,8 @@ function placeCard(p){const id=plId(p);
 function bindCards(root){root.querySelectorAll("[data-addtrip]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();const id=b.dataset.addtrip;const item=EVENTS.find(x=>evId(x)===id)||PLACES.find(x=>plId(x)===id);if(item)addToTripFromCard(item)});
  root.querySelectorAll(".navlink,.card-actions a").forEach(a=>a.onclick=ev=>ev.stopPropagation());
  root.querySelectorAll("[data-fav]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();
-  const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);saveFavs();b.setAttribute("aria-pressed",favs.has(id))});
+  const id=b.dataset.fav;const on=toggleFav(id);b.setAttribute("aria-pressed",on);
+  b.setAttribute("aria-label",on?"取消收藏":"加入收藏")});
  root.querySelectorAll("[data-event]").forEach(c=>{const open=()=>openEvent(c.dataset.event);c.onclick=open;
   c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}}});
  root.querySelectorAll("[data-place]").forEach(c=>{const open=()=>openPlace(c.dataset.place);c.onclick=open;
@@ -889,7 +944,7 @@ function renderTrip(){if(!trip.date)trip.date=nearestSaturday();
  <button class="btn" id="clearTripBtn"><i data-lucide="trash-2"></i>清空行程</button>
  <button class="chip" id="autoShiftBtn" aria-pressed="${trip.autoShift}"><i data-lucide="clock"></i>後續自動順延：${trip.autoShift?"開":"關"}</button>
  <p class="meta" style="width:100%"><i data-lucide="info"></i><span>改完設定按「生成路線」套用。規劃會檢查公休與營業時間、固定場次、預算與結束時間；營業時間或費用未知會明確標示，不會當成已知。交通時間為估算值。</span></p>
- </div><div id="addPanel"></div><div id="tripBody"></div>`;
+ </div><div id="addPanel"></div><div id="tripBody"></div>${libraryPanelHtml()}`;
  icons();
  const readSettings=()=>{trip.date=$("#tripDate").value||trip.date;
   trip.startPlace=$("#tripStartPlace").value.trim();
@@ -927,7 +982,7 @@ function renderTrip(){if(!trip.date)trip.date=nearestSaturday();
   const i=list.indexOf(v);if(i>=0)list.splice(i,1);else list.push(v);
   b.setAttribute("aria-pressed",list.includes(v))});
  prefToggle("spot-pref",trip.spotPrefs);prefToggle("food-pref",trip.foodPrefs);
- renderAddPanel();renderTripBody()}
+ renderAddPanel();renderTripBody();bindLibraryPanel()}
 function addItemToTrip(item){
  pushHistory();trip.cleared=false;
  if(trip.replaceIdx!=null&&trip.stops[trip.replaceIdx]){const idx=trip.replaceIdx;
@@ -1110,7 +1165,7 @@ function tripValidation(){if(!window.TripPlanner)return null;
  r.activeIndex=active.map(x=>x.i);return r}
 const ISSUE_LABEL={time:"時間衝突","hours-unknown":"營業時間未知",
  transport:"交通資料不足",budget:"超出預算"};
-function renderTripBody(){const el=$("#tripBody");if(!el)return;
+function renderTripBody(){const el=$("#tripBody");if(!el)return;autosaveDraft();
  const totalLeg=trip.legs.reduce((a,l)=>a+l.min,0);
  const times=computeTimes();let h="";
  const val=tripValidation();
@@ -1218,31 +1273,256 @@ function renderTripBody(){const el=$("#tripBody");if(!el)return;
    const rebuilt=[];let ai=0;
    trip.stops.forEach((s,k)=>{if(s.item&&!s.removed)rebuilt.push(activeStops[ai++]);else rebuilt.push(s)});
    trip.stops=rebuilt;computeLegs()}})}
-function shareRoute(){const times=computeTimes();const val=tripValidation();
- const lines=[`${trip.cities.join("＋")}一日遊・${fmtD(trip.date)}・${TRANSPORTS.find(t=>t[0]===trip.transport)[1]}・${TripPlanner.PACES[trip.pace].label}模式`,
-  `${trip.startTime} ${trip.startPlace||trip.cities[0]+"市中心"} 出發 → 預計 ${trip.endTime} 抵達 ${trip.endPlace||trip.startPlace||"出發地點"}`];
+/* ---------- 收藏頁 / 行程儲存 / 分享（第八階段） ---------- */
+const favPage={kind:"all",q:"",city:"全部",sort:"added"};
+function favRecords(){return [...favs].map(id=>{
+ const live=EVENTS.find(x=>evId(x)===id)||PLACES.find(x=>plId(x)===id);
+ const meta=favMeta[id];const item=live||(meta&&meta.item)||null;
+ return{id,item,kind:meta?meta.kind:(item?favKindOf(item):"spot"),
+  addedAt:(meta&&meta.addedAt)||"",
+  expired:!!(item&&item.title&&item.endDate&&item.endDate<todayStr())}})}
+function renderFavs(){const all=favRecords();
+ let list=all.filter(r=>r.item);
+ if(favPage.kind!=="all")list=list.filter(r=>r.kind===favPage.kind);
+ if(favPage.city!=="全部")list=list.filter(r=>r.item.city===favPage.city);
+ if(favPage.q)list=list.filter(r=>matchQuery(favPage.q,
+  [r.item.title||r.item.name,r.item.city,r.item.area,r.item.venue,r.item.category]));
+ if(favPage.sort==="name")list.sort((a,b)=>(a.item.title||a.item.name).localeCompare(b.item.title||b.item.name,"zh-Hant"));
+ else if(favPage.sort==="date")list.sort((a,b)=>String(a.item.startDate||"9999").localeCompare(String(b.item.startDate||"9999")));
+ else list.sort((a,b)=>String(b.addedAt).localeCompare(String(a.addedAt)));
+ const kindBtn=(k,l)=>`<button class="chip" data-favkind="${k}" aria-pressed="${favPage.kind===k}">${l}</button>`;
+ let h=`<h2 class="sec"><i data-lucide="star"></i>我的收藏（${all.length}）</h2>
+ <p class="meta"><i data-lucide="info"></i><span>收藏儲存在目前瀏覽器（localStorage），重新整理或關閉瀏覽器後仍保留，但不保證跨裝置同步；換裝置請用下方匯出／匯入備份。</span></p>
+ <div class="chips" style="margin:10px 0">${kindBtn("all","全部")}${kindBtn("event","活動")}${kindBtn("spot","景點")}${kindBtn("food","美食")}</div>
+ <div class="favtools"><input type="search" id="favQ" placeholder="搜尋收藏…" value="${esc(favPage.q)}" aria-label="搜尋收藏">
+ <select id="favCity" aria-label="縣市篩選">${["全部",...CITIES].map(c=>`<option ${favPage.city===c?"selected":""}>${c}</option>`).join("")}</select>
+ <select id="favSort" aria-label="排序">
+ <option value="added" ${favPage.sort==="added"?"selected":""}>依收藏日期</option>
+ <option value="date" ${favPage.sort==="date"?"selected":""}>依活動日期</option>
+ <option value="name" ${favPage.sort==="name"?"selected":""}>依名稱</option></select></div>`;
+ if(!list.length)h+=`<div class="empty">${all.length?"沒有符合條件的收藏":"還沒有收藏，在活動／景點／美食卡片點星星加入"}</div>`;
+ else h+=`<div class="grid">${list.map(r=>{const it=r.item;
+  const card=r.kind==="event"?eventCard(it):placeCard(it);
+  return `<div>${r.expired?'<p style="margin:0 0 6px"><span class="expiredtag">已過期活動（保留收藏紀錄）</span></p>':""}${card}
+  <div class="librow"><button class="btn" data-fav-addtrip="${r.id}">＋加入目前行程</button>
+  <button class="btn" data-fav-remove="${r.id}">取消收藏</button></div></div>`}).join("")}</div>`;
+ h+=`<section class="libbar"><h3>備份</h3>
+ <div class="librow"><button class="btn" id="exportBtn2"><i data-lucide="download"></i>匯出收藏＋行程 JSON</button>
+ <label class="btn" style="cursor:pointer"><i data-lucide="upload"></i>匯入備份<input type="file" id="importFile2" accept="application/json,.json" hidden></label></div>
+ <p class="meta">匯入會驗證格式與欄位，損毀或惡意內容會被拒絕或過濾，不會傳送到任何伺服器。</p></section>`;
+ $("#main").innerHTML=h;icons();bindCards($("#main"));
+ $$("[data-favkind]").forEach(b=>b.onclick=()=>{favPage.kind=b.dataset.favkind;renderFavs()});
+ let fqT=null;const fq=$("#favQ");
+ if(fq)fq.oninput=()=>{clearTimeout(fqT);fqT=setTimeout(()=>{favPage.q=fq.value;
+  const pos=fq.selectionStart;renderFavs();const n=$("#favQ");
+  if(n){n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}}},250)};
+ const fc=$("#favCity");if(fc)fc.onchange=()=>{favPage.city=fc.value;renderFavs()};
+ const fs=$("#favSort");if(fs)fs.onchange=()=>{favPage.sort=fs.value;renderFavs()};
+ $$("[data-fav-remove]").forEach(b=>b.onclick=()=>{removeFav(b.dataset.favRemove,true);renderFavs()});
+ $$("[data-fav-addtrip]").forEach(b=>b.onclick=()=>{const r=favRecords().find(x=>x.id===b.dataset.favAddtrip);
+  if(r&&r.item){addToTripFromCard(r.item);switchTab("trip")}});
+ bindBackupButtons("2")}
+/* ----- 行程序列化 / 儲存 / 草稿 ----- */
+let currentTripId=null,currentTripName="",savedFingerprint="",draftTimer=null;
+function serializeTrip(name){const raw={id:currentTripId||"",name:name!=null?name:currentTripName,
+ date:trip.date,cities:trip.cities,city:trip.city,startPlace:trip.startPlace,endPlace:trip.endPlace,
+ startTime:trip.startTime,endTime:trip.endTime,transport:trip.transport,budget:trip.budget,
+ people:trip.people,spotPrefs:trip.spotPrefs,foodPrefs:trip.foodPrefs,meals:trip.meals,
+ favFirst:trip.favFirst,pace:trip.pace,autoShift:trip.autoShift,cleared:trip.cleared,
+ stops:trip.stops};
+ return window.SouthLibrary?SouthLibrary.sanitizeTrip(raw):raw}
+function tripFingerprint(){try{const t=serializeTrip();delete t.id;
+ return JSON.stringify(t)}catch(e){return""}}
+function isTripDirty(){return trip.stops.some(s=>s.item&&!s.removed)&&
+ tripFingerprint()!==savedFingerprint}
+function loadSavedTrips(){try{const v=JSON.parse(store.get("south-trips-v1")||"[]");
+ if(!Array.isArray(v))throw new Error("bad");
+ return window.SouthLibrary?v.map(t=>SouthLibrary.sanitizeTrip(t)).filter(Boolean):[]}
+ catch(e){store.del("south-trips-v1");return[]}}
+let savedTrips=loadSavedTrips();
+function persistSavedTrips(){store.set("south-trips-v1",JSON.stringify(savedTrips))}
+function applyTripData(t,opts){opts=opts||{};if(!t)return false;
+ const c=window.SouthLibrary?SouthLibrary.sanitizeTrip(t):t;if(!c)return false;
+ Object.assign(trip,{cities:c.cities,city:c.city,date:c.date||nearestSaturday(),
+  startPlace:c.startPlace,endPlace:c.endPlace,startTime:c.startTime,endTime:c.endTime,
+  transport:c.transport,budget:c.budget,people:c.people,spotPrefs:c.spotPrefs,
+  foodPrefs:c.foodPrefs,meals:c.meals,favFirst:c.favFirst,pace:c.pace,
+  autoShift:c.autoShift,cleared:c.cleared,addOpen:false,replaceIdx:null,plan:null});
+ trip.stops=c.stops.map(s=>({...s}));
+ currentTripId=opts.keepId?(c.id||null):null;
+ currentTripName=c.name||"";
+ savedFingerprint=opts.markSaved?tripFingerprint():"";
+ computeLegs();return true}
+function saveCurrentTrip(){const nameEl=$("#tripName");
+ const name=(nameEl?nameEl.value.trim():"")||currentTripName||
+  (trip.cities.join("＋")+"一日遊 "+(trip.date||""));
+ const now=new Date().toISOString();
+ const data=serializeTrip(name);
+ if(currentTripId&&savedTrips.some(t=>t.id===currentTripId)){
+  const i=savedTrips.findIndex(t=>t.id===currentTripId);
+  data.id=currentTripId;data.savedAt=savedTrips[i].savedAt||now;data.updatedAt=now;
+  savedTrips[i]=data}
+ else{data.id="trip-"+Date.now().toString(36)+Math.floor(Math.random()*1e6).toString(36);
+  data.savedAt=now;data.updatedAt=now;currentTripId=data.id;savedTrips.unshift(data)}
+ currentTripName=name;persistSavedTrips();
+ savedFingerprint=tripFingerprint();store.del("south-trip-draft-v1");
+ toast("已儲存行程："+name);renderTrip()}
+function autosaveDraft(){clearTimeout(draftTimer);draftTimer=setTimeout(()=>{
+ try{if(!trip.stops.some(s=>s.item&&!s.removed))return;
+  store.set("south-trip-draft-v1",JSON.stringify(
+   {savedAt:new Date().toISOString(),currentTripId,currentTripName,
+    savedFingerprint,trip:serializeTrip()}));
+  const d=$("#dirtyTag");if(d)d.textContent=isTripDirty()?"● 未儲存修改（已自動存草稿）":""}
+ catch(e){}},600)}
+function restoreDraft(){try{const raw=store.get("south-trip-draft-v1");if(!raw)return false;
+ const d=JSON.parse(raw);if(!d||!d.trip||!Array.isArray(d.trip.stops)||!d.trip.stops.length)return false;
+ const ok=applyTripData(d.trip,{keepId:false});
+ if(ok){currentTripId=d.currentTripId||null;currentTripName=d.currentTripName||"";
+  savedFingerprint=d.savedFingerprint||"";
+  toast("已恢復自動儲存的草稿")}return ok}
+ catch(e){store.del("south-trip-draft-v1");return false}}
+window.addEventListener("beforeunload",e=>{if(isTripDirty()){
+ e.preventDefault();e.returnValue="行程有未儲存修改"}});
+/* ----- 匯出 / 匯入 ----- */
+function exportBackup(){if(!window.SouthLibrary){toast("備份模組未載入");return}
+ const trips=savedTrips.slice();
+ if(trip.stops.some(s=>s.item&&!s.removed)&&isTripDirty())
+  trips.unshift(serializeTrip(currentTripName||"目前行程（未儲存）"));
+ const data=SouthLibrary.makeBackup(Object.values(favMeta),trips);
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);
+ a.download="south-taiwan-events-backup-"+todayStr()+".json";
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast("已匯出備份 JSON")}
+async function importBackupFile(file){if(!file)return;
+ if(file.size>2*1024*1024){toast("檔案過大（上限 2 MB），已拒絕匯入");return}
+ let text;try{text=await file.text()}catch(e){toast("讀取檔案失敗");return}
+ if(!window.SouthLibrary){toast("備份模組未載入");return}
+ const r=SouthLibrary.parseBackup(text);
+ if(!r.ok){toast("匯入失敗："+r.error);return}
+ let favAdded=0;r.favs.forEach(f=>{if(!favs.has(f.id)){favs.add(f.id);favAdded++}
+  favMeta[f.id]=f});saveFavs();
+ let tripAdded=0;r.trips.forEach(t=>{const c={...t};
+  if(!c.id||savedTrips.some(x=>x.id===c.id))
+   c.id="trip-"+Date.now().toString(36)+Math.floor(Math.random()*1e6).toString(36)+tripAdded;
+  savedTrips.unshift(c);tripAdded++});persistSavedTrips();
+ toast("匯入完成：收藏 +"+favAdded+"、行程 +"+tripAdded+
+  (r.dropped?"（"+r.dropped+" 筆格式異常已過濾）":""));
+ refresh()}
+function bindBackupButtons(suffix){const ex=$("#exportBtn"+suffix);
+ if(ex)ex.onclick=exportBackup;
+ const im=$("#importFile"+suffix);
+ if(im)im.onchange=()=>{importBackupFile(im.files&&im.files[0]);im.value=""}}
+/* ----- 分享 ----- */
+function tripShareText(includeUrl){const times=computeTimes();const val=tripValidation();
+ const lines=[(currentTripName||trip.cities.join("＋")+"一日遊")+"・"+fmtD(trip.date)+"・"+
+  TRANSPORTS.find(t=>t[0]===trip.transport)[1]+"・"+TripPlanner.PACES[trip.pace].label+"模式",
+  trip.startTime+" "+(trip.startPlace||trip.cities[0]+"市中心")+" 出發 → 預計 "+
+  trip.endTime+" 抵達 "+(trip.endPlace||trip.startPlace||"出發地點")];
  trip.stops.forEach((s,i)=>{const leg=trip.legs.find(l=>l.to===i);
-  if(leg&&s.item&&!s.removed)lines.push(`　↓ 通勤約 ${leg.min} 分鐘${leg.km!=null?"（"+leg.km.toFixed(1)+" km）":""}（估算值）`);
-  if(s.item&&!s.removed)lines.push(`${fmtTime(times[i])}–${fmtTime(times[i]+stopDur(s,i))} ${stopMeta(s,i)[0]}：${s.item.title||s.item.name}${s.reason?"（"+s.reason+"）":""}`)});
+  if(leg&&s.item&&!s.removed)lines.push("　↓ 通勤約 "+leg.min+" 分鐘"+
+   (leg.km!=null?"（"+leg.km.toFixed(1)+" km）":"")+"（估算值）");
+  if(s.item&&!s.removed){const it=s.item;
+   lines.push(fmtTime(times[i])+"–"+fmtTime(times[i]+stopDur(s,i))+" "+
+    stopMeta(s,i)[0]+"："+(it.title||it.name)+
+    (it.city?"（"+it.city+"）":"")+(s.note?"・備註："+s.note:""));
+   const addr=it.address||it.area||it.venue;
+   if(addr)lines.push("　地址："+addr);
+   lines.push("　導航："+itemNavUrl(it))}});
  const endLeg=trip.legs.find(l=>l.to===trip.stops.length);
- if(endLeg)lines.push(`　↓ 回結束地點約 ${endLeg.min} 分鐘（估算值）`);
- if(val)lines.push(`總距離 ${val.totals.km==null?"未知":val.totals.km+" km"}・交通 ${trip.legs.reduce((a,l)=>a+l.min,0)} 分鐘・停留 ${val.totals.stayMin} 分鐘・等待 ${val.totals.waitMin} 分鐘・已知花費每人約 ${val.totals.knownPerPerson} 元${val.totals.unknownCostCount?"（另 "+val.totals.unknownCostCount+" 站費用未知）":""}`);
- lines.push(location.origin+location.pathname+"?tab=trip");
- shareText("一日遊路線",lines.join("\n"))}
+ if(endLeg)lines.push("　↓ 回結束地點約 "+endLeg.min+" 分鐘（估算值）");
+ if(val)lines.push("總距離 "+(val.totals.km==null?"未知":val.totals.km+" km")+
+  "・交通 "+trip.legs.reduce((a,l)=>a+l.min,0)+" 分鐘・停留 "+val.totals.stayMin+
+  " 分鐘・等待 "+val.totals.waitMin+" 分鐘・已知花費每人約 "+val.totals.knownPerPerson+" 元"+
+  (val.totals.unknownCostCount?"（另 "+val.totals.unknownCostCount+" 站費用未知）":""));
+ if(includeUrl)lines.push(includeUrl);
+ return lines.join("\n")}
+function sharePrivacyOk(){if(!trip.startPlace&&!trip.endPlace)return true;
+ return confirm("分享前請檢查：行程包含自訂出發／結束地點「"+
+  [trip.startPlace,trip.endPlace].filter(Boolean).join("／")+
+  "」，若是私人地址請先修改。確定要分享嗎？")}
+function shareLink(){if(!window.SouthLibrary){toast("分享模組未載入");return null}
+ const r=SouthLibrary.encodeShareTrip(serializeTrip());
+ if(!r.ok){toast(r.error);return null}
+ return location.origin+location.pathname+"#trip="+r.fragment}
+function shareRoute(){if(!sharePrivacyOk())return;
+ const url=shareLink();
+ shareText(currentTripName||"一日遊路線",tripShareText(url||""))}
+function copyShareLink(){if(!sharePrivacyOk())return;
+ const url=shareLink();if(url)copyText(url)}
+function shareToLine(){if(!sharePrivacyOk())return;
+ const url=shareLink();
+ const text=tripShareText(url||"");
+ window.open("https://line.me/R/share?text="+encodeURIComponent(text),"_blank","noopener")}
+function loadSharedTripFromHash(){const m=location.hash.match(/#trip=([A-Za-z0-9._-]+)/);
+ if(!m||!window.SouthLibrary)return false;
+ const r=SouthLibrary.decodeShareTrip(m[1]);
+ if(!r.ok){toast(r.error);return false}
+ if(applyTripData(r.trip,{keepId:false})){state.tab="trip";
+  toast("已開啟分享的行程（尚未儲存，可按儲存行程保留）");return true}
+ return false}
+function libraryPanelHtml(){const dirty=isTripDirty();
+ const saved=savedTrips.map(t=>{const n=(t.stops||[]).filter(s=>s.item&&!s.removed).length;
+  return `<div class="savedtrip"><div class="meta"><b>${esc(t.name||"未命名行程")}</b><br>
+  ${esc(t.date||"日期未定")}・${esc((t.cities||[]).join("＋"))}・${n} 站・
+  ${esc(TRANSPORTS.find(x=>x[0]===t.transport)?TRANSPORTS.find(x=>x[0]===t.transport)[1]:"")}</div>
+  <button class="btn" data-trip-open="${esc(t.id)}">開啟</button>
+  <button class="btn" data-trip-copy="${esc(t.id)}">複製</button>
+  <button class="btn" data-trip-del="${esc(t.id)}">刪除</button></div>`}).join("");
+ return `<section class="libbar" aria-label="行程儲存與分享"><h3>儲存與分享</h3>
+ <div class="librow"><input type="text" id="tripName" placeholder="行程名稱（例：台南週六小旅行）"
+  value="${esc(currentTripName)}" aria-label="行程名稱">
+ <button class="btn primary" id="saveTripBtn"><i data-lucide="save"></i>儲存行程</button>
+ <span class="dirtytag" id="dirtyTag">${dirty?"● 未儲存修改（已自動存草稿）":""}</span></div>
+ <div class="librow">
+ <button class="btn" id="copyTextBtn"><i data-lucide="copy"></i>複製文字行程</button>
+ <button class="btn purple" id="nativeShareBtn"><i data-lucide="share-2"></i>原生分享</button>
+ <button class="btn" id="copyLinkBtn"><i data-lucide="link"></i>複製分享連結</button>
+ <button class="btn" id="lineShareBtn">分享到 LINE</button>
+ <button class="btn" id="printBtn"><i data-lucide="printer"></i>列印／另存 PDF</button></div>
+ <div class="librow">
+ <button class="btn" id="exportBtn"><i data-lucide="download"></i>匯出收藏＋行程 JSON</button>
+ <label class="btn" style="cursor:pointer"><i data-lucide="upload"></i>匯入備份<input type="file" id="importFile" accept="application/json,.json" hidden></label></div>
+ <p class="meta">分享連結把行程編碼在網址裡，對方開啟即可還原，不依賴你的瀏覽器紀錄，也不會把私人行程傳到第三方伺服器。行程與收藏儲存在目前瀏覽器，不保證跨裝置同步。</p>
+ <h3 style="margin-top:14px">已儲存行程（${savedTrips.length}）</h3>
+ ${saved||'<p class="meta">尚無已儲存行程</p>'}</section>`}
+function bindLibraryPanel(){const sv=$("#saveTripBtn");if(sv)sv.onclick=saveCurrentTrip;
+ const ct=$("#copyTextBtn");if(ct)ct.onclick=()=>{if(sharePrivacyOk())copyText(tripShareText(shareLink()||""))};
+ const ns=$("#nativeShareBtn");if(ns)ns.onclick=shareRoute;
+ const cl=$("#copyLinkBtn");if(cl)cl.onclick=copyShareLink;
+ const ln=$("#lineShareBtn");if(ln)ln.onclick=shareToLine;
+ const pr=$("#printBtn");if(pr)pr.onclick=()=>window.print();
+ bindBackupButtons("");
+ $$("[data-trip-open]").forEach(b=>b.onclick=()=>{const t=savedTrips.find(x=>x.id===b.dataset.tripOpen);
+  if(!t)return;if(isTripDirty()&&!confirm("目前行程有未儲存修改，開啟其他行程會覆蓋（草稿已自動儲存）。確定開啟？"))return;
+  applyTripData(t,{keepId:true,markSaved:true});renderTrip();toast("已開啟："+(t.name||"行程"))});
+ $$("[data-trip-copy]").forEach(b=>b.onclick=()=>{const t=savedTrips.find(x=>x.id===b.dataset.tripCopy);
+  if(!t)return;const c=JSON.parse(JSON.stringify(t));
+  c.id="trip-"+Date.now().toString(36)+Math.floor(Math.random()*1e6).toString(36);
+  c.name=(t.name||"行程")+"（副本）";c.savedAt=new Date().toISOString();c.updatedAt=c.savedAt;
+  savedTrips.unshift(SouthLibrary?SouthLibrary.sanitizeTrip(c):c);
+  persistSavedTrips();renderTrip();toast("已複製行程")});
+ $$("[data-trip-del]").forEach(b=>b.onclick=()=>{const t=savedTrips.find(x=>x.id===b.dataset.tripDel);
+  if(!t||!confirm("確定刪除已儲存行程「"+(t.name||"未命名")+"」？"))return;
+  savedTrips=savedTrips.filter(x=>x.id!==t.id);
+  if(currentTripId===t.id)currentTripId=null;
+  persistSavedTrips();renderTrip();toast("已刪除行程")})}
+
 /* ---------- shell ---------- */
 function syncShell(){
  $$(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===state.tab));
  $$("[data-bottom]").forEach(b=>{const k=b.dataset.bottom;
-  const cur=k==="favs"?(state.favOnly&&FILTER_TABS.includes(state.tab)):state.tab===k;
+  const cur=state.tab===k;
   if(cur)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
- const qmap={today:state.tab==="events"&&state.dateMode==="today",weekend:state.tab==="events"&&state.dateMode==="weekend",free:!!state.free,indoor:!!state.indoor,fav:!!state.favOnly};
+ const qmap={today:state.tab==="events"&&state.dateMode==="today",weekend:state.tab==="events"&&state.dateMode==="weekend",free:!!state.free,indoor:!!state.indoor,fav:state.tab==="favs"};
  $$("[data-quick]").forEach(b=>b.setAttribute("aria-pressed",!!qmap[b.dataset.quick]));
- const qr=$("#quickRow");if(qr)qr.style.display=state.tab==="trip"?"none":"flex";
+ const qr=$("#quickRow");if(qr)qr.style.display=(state.tab==="trip"||state.tab==="favs")?"none":"flex";
 }
 function refresh(){renderPanel();syncShell();
- $("#toolbar").style.display=state.tab==="trip"?"none":"flex";
+ $("#toolbar").style.display=(state.tab==="trip"||state.tab==="favs")?"none":"flex";
  $("#viewLabel").textContent=state.view==="map"?"列表":"地圖";
   if(state.tab==="trip"){const rc=$("#resultCount");if(rc)rc.textContent="";renderTrip();return}
+ if(state.tab==="favs"){const rc=$("#resultCount");if(rc)rc.textContent="";renderFavs();return}
 if(state.view==="map"){state.mapType=FILTER_TABS.includes(state.tab)?state.tab:"events";
 renderMap();return}
 $("#main").innerHTML=state.tab==="events"?renderEvents():renderPlaces();
@@ -1260,17 +1540,14 @@ function setFilterOpen(open){const p=$("#filterPanel");p.hidden=!open;
  if(open&&innerWidth<=768)setTimeout(()=>{const c=$("#closePanel");if(c)c.focus()},0)}
 $("#filterBtn").onclick=()=>setFilterOpen($("#filterPanel").hidden);
 $("#heroTrip").onclick=()=>switchTab("trip");
-$("#heroMap").onclick=()=>{if(state.tab==="trip")switchTab("events");state.view="map";state.mapType=FILTER_TABS.includes(state.tab)?state.tab:"events";refresh()};
-$$("[data-bottom]").forEach(b=>b.onclick=()=>{const k=b.dataset.bottom;
- if(k==="favs"){if(state.tab==="trip")switchTab("events");state.favOnly=true;state.limit=60;refresh();return}
- if(FILTER_TABS.includes(k)&&state.tab===k&&state.favOnly){state.favOnly=false;refresh();return}
- switchTab(k)});
+$("#heroMap").onclick=()=>{if(state.tab==="trip"||state.tab==="favs")switchTab("events");state.view="map";state.mapType=FILTER_TABS.includes(state.tab)?state.tab:"events";refresh()};
+$$("[data-bottom]").forEach(b=>b.onclick=()=>switchTab(b.dataset.bottom));
 $$("[data-quick]").forEach(b=>b.onclick=()=>{const k=b.dataset.quick;
  if(k==="today"||k==="weekend"){if(state.tab!=="events")switchTab("events");
   state.dateMode=state.dateMode===k?null:k;if(!state.dateMode)state.date=null}
  else if(k==="free")state.free=!state.free;
  else if(k==="indoor"){state.indoor=!state.indoor;if(state.indoor)state.outdoor=false}
- else if(k==="fav")state.favOnly=!state.favOnly;
+ else if(k==="fav"){switchTab("favs");return}
  state.limit=60;refresh()});
 /* 桌面分頁鍵盤左右切換 */
 $(".tabs").addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
@@ -1331,13 +1608,18 @@ async function loadData(isRetry){
  return loadState}
 async function init(){
  const params=new URLSearchParams(location.search);
- if(params.get("tab")&&["events","spots","food","trip"].includes(params.get("tab"))){state.tab=params.get("tab");
+ if(params.get("tab")&&["events","spots","food","trip","favs"].includes(params.get("tab"))){state.tab=params.get("tab");
 if(FILTER_TABS.includes(state.tab)){loadTabState(state.tab);state.mapType=state.tab}}
  if(store.get("south-events-filter-open")==="1"){$("#filterPanel").hidden=false;$("#filterBtn").setAttribute("aria-expanded","true")}
  icons();
  await loadData(false);
+ migrateFavs();
+ const shared=loadSharedTripFromHash();
+ if(!shared)restoreDraft();
+ if(shared||state.tab==="trip"||state.tab==="favs")refresh();
  const ev=params.get("event");
- if(ev&&loadState.events==="ok"){if(EVENTS.some(e=>evId(e)===ev))openEvent(ev);else toast("這場活動已結束或不在目前清單")}}
+ if(ev&&loadState.events==="ok"){const hit=EVENTS.find(e=>evId(e)===ev||legacyEvId(e)===ev);
+  if(hit)openEvent(evId(hit));else toast("這場活動已結束或不在目前清單")}}
 init();
 </script>
 </body>
