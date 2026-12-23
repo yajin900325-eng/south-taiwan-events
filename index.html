@@ -182,11 +182,71 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 @media(max-width:640px){.grid{grid-template-columns:1fr}.wrap{padding:0 12px 80px}header.hero{padding:20px 16px}.cal{grid-template-columns:repeat(5,1fr)}
 .tabs button{padding:10px 13px}.route-controls select{flex:1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== Phase 7: mobile app UX / responsive / a11y ===== */
+:root{--muted:#5d584f;--yellow:#8a6d2f;--green:#52684e;--blue:#4d6478;--purple:#6d5f85;--pink:#7c5c70;--teal:#48665a}
+body{font-size:16px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 16px;border-radius:12px}
+.skip:focus{top:12px}
+.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;position:relative;z-index:1}
+.hero-trip{min-height:48px;padding:11px 18px;border-radius:999px;background:#fff;color:var(--ink);font-weight:800;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,.14)}
+.hero-trip svg{width:19px;height:19px}
+.quickrow{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.quickrow::-webkit-scrollbar{display:none}
+.quickrow .chip{flex:none;display:inline-flex;align-items:center;gap:6px}
+.quickrow .chip svg{width:16px;height:16px}
+.bottomnav{display:none}
+.card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.card-actions .btn{flex:1 1 128px;justify-content:center;text-decoration:none;min-height:44px}
+.status{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--green-l);color:var(--green)}
+.status.warnstatus{background:#fbeeee;color:#8a3b3b}
+.unknown{color:var(--muted)}
+button,a.btn,.chip,.tabs button{min-height:44px}
+.navlink{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+img,video{max-width:100%;height:auto}
+input,select,textarea{max-width:100%}
+.panel-head{display:none}
+@media(min-width:769px){
+ .tabs{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:10px 0}
+}
+@media(max-width:768px){
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+ .wrap{padding:0 12px calc(96px + env(safe-area-inset-bottom))}
+ header.hero{margin:10px 0 10px;padding:20px 16px;border-radius:20px}
+ header.hero h1{font-size:26px;line-height:1.25}
+ .tabs{display:none}
+ .toolbar{position:sticky;top:0;z-index:35;background:var(--bg);padding:8px 0}
+ .search{flex:1 1 100%;order:-1}
+ .toolbar .btn{flex:1 1 auto;justify-content:center}
+ .resultcount{flex:1 1 100%}
+ .bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(60,52,40,.10)}
+ .bottomnav button{min-height:56px;min-width:44px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:700;color:var(--muted)}
+ .bottomnav button svg{width:22px;height:22px}
+ .bottomnav button[aria-current="page"]{background:var(--purple-l);color:var(--purple)}
+ .toast{bottom:calc(88px + env(safe-area-inset-bottom))}
+ .panel{position:fixed;left:0;right:0;bottom:0;z-index:65;max-height:86dvh;overflow:auto;border-radius:24px 24px 0 0;margin:0;padding:18px 16px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -14px 44px rgba(0,0,0,.22)}
+ .panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+ .panel-head h2{margin:0;font-size:19px}
+ .chips.scrollx,.cal{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .chips.scrollx::-webkit-scrollbar,.cal::-webkit-scrollbar{display:none}
+ .chips.scrollx .chip{flex:none}
+ .cal button{flex:0 0 64px}
+ .card:hover{transform:none}
+ .thumb{height:72px}
+ .cbody{padding:13px 14px 15px}
+ #map{height:min(62dvh,560px)}
+ .drawer{max-height:92dvh}
+ .dactions .btn{flex:1 1 100%}
+}
+@media(max-width:380px){.trip-settings{grid-template-columns:1fr}.toolbar .btn{padding:10px 10px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">跳到主要內容</a>
 <div class="wrap">
-<header class="hero"><h1>台中到屏東每週活動</h1><p id="heroSub">載入中…</p></header>
+<header class="hero"><h1>台中到屏東每週活動</h1><p id="heroSub">載入中…</p><div class="hero-actions"><button class="hero-trip" id="heroTrip"><i data-lucide="route"></i>規劃一日遊</button><button class="hero-trip" id="heroMap"><i data-lucide="map"></i>用地圖找活動</button></div></header>
 <nav class="tabs" role="tablist" aria-label="主要分頁">
 <button role="tab" data-tab="events" aria-selected="true"><i data-lucide="calendar-days"></i>活動</button>
 <button role="tab" data-tab="spots" aria-selected="false"><i data-lucide="map-pin"></i>景點</button>
@@ -200,11 +260,25 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;margin-top:36px;lin
 <button class="btn" id="clearAll" hidden><i data-lucide="x"></i>清除搜尋與篩選</button>
 <span class="resultcount" id="resultCount" aria-live="polite"></span>
 </div>
-<section class="panel" id="filterPanel" hidden></section>
+<div class="quickrow" id="quickRow" aria-label="快速篩選">
+<button class="chip" data-quick="today" aria-pressed="false"><i data-lucide="calendar-check"></i>今天</button>
+<button class="chip" data-quick="weekend" aria-pressed="false"><i data-lucide="sun"></i>本週末</button>
+<button class="chip" data-quick="free" aria-pressed="false"><i data-lucide="badge-check"></i>免費活動</button>
+<button class="chip" data-quick="indoor" aria-pressed="false"><i data-lucide="umbrella"></i>室內／遮蔭</button>
+<button class="chip" data-quick="fav" aria-pressed="false"><i data-lucide="star"></i>我的收藏</button>
+</div>
+<section class="panel" id="filterPanel" hidden role="dialog" aria-label="進階篩選"></section>
 <div id="errBar"></div><main id="main" aria-live="polite"><div class="loadbox" role="status"><div class="spinner"></div>資料載入中…</div></main>
 <footer id="foot"></footer>
 </div>
-<div class="drawer-wrap" id="drawerWrap" role="dialog" aria-modal="true"><div class="scrim" id="scrim"></div><div class="drawer" id="drawer"></div></div>
+<nav class="bottomnav" aria-label="手機主要導覽">
+<button data-bottom="events" aria-current="page"><i data-lucide="calendar-days"></i>活動</button>
+<button data-bottom="spots"><i data-lucide="map-pin"></i>景點</button>
+<button data-bottom="food"><i data-lucide="utensils"></i>美食</button>
+<button data-bottom="trip"><i data-lucide="route"></i>一日遊</button>
+<button data-bottom="favs"><i data-lucide="star"></i>收藏</button>
+</nav>
+<div class="drawer-wrap" id="drawerWrap" role="dialog" aria-modal="true"><div class="scrim" id="scrim"></div><div class="drawer" id="drawer" tabindex="-1"></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
@@ -405,8 +479,8 @@ if(state.free)n++;if(state.indoor)n++;if(state.outdoor)n++;if(state.favOnly)n++;
 if(state.sortRating&&state.tab!=="events")n++;return n}
 function renderBadge(){const n=activeCount(),b=$("#filterBadge");b.hidden=n===0;b.textContent=n;updateClearBtn()}
 function chip(label,pressed,attrs,cls=""){return `<button class="chip ${cls}" aria-pressed="${pressed}" ${attrs}>${esc(label)}</button>`}
-function renderPanel(){const p=$("#filterPanel");let h="";
- h+=`<div class="fgroup"><h3>城市</h3><div class="chips">${["全部",...CITIES].map(c=>chip(c,state.city===c,`data-city="${c}"`)).join("")}</div></div>`;
+function renderPanel(){const p=$("#filterPanel");let h=`<div class="panel-head"><h2>篩選</h2><button class="btn" id="closePanel" aria-label="關閉篩選">完成</button></div>`;
+ h+=`<div class="fgroup"><h3>城市</h3><div class="chips scrollx">${["全部",...CITIES].map(c=>chip(c,state.city===c,`data-city="${c}"`)).join("")}</div></div>`;
  if(state.tab==="events"){
   h+=`<div class="fgroup"><h3>分類</h3><div class="chips">${["全部","市集","展覽","音樂","演唱會","音樂祭","美食","燈飾","節慶","親子","地方特色","其他"].map(c=>chip(c,state.cat===c,`data-cat="${c}"`)).join("")}</div></div>`;
   const t=todayStr(),evs=windowEvents();
@@ -415,7 +489,7 @@ function renderPanel(){const p=$("#filterPanel");let h="";
    const cities=[...new Set(evs.filter(e=>e.startDate<=d&&d<=e.endDate).map(e=>e.city))];
    cal+=`<button data-date="${d}" aria-pressed="${state.dateMode==="custom"&&state.date===d}" class="${d===t?"today":""}"><span class="wk">${dt.getMonth()+1}月・週${"日一二三四五六"[dt.getDay()]}</span><span class="d">${dt.getDate()}</span><span class="dots">${cities.slice(0,6).map(c=>`<i style="background:${CITY_COLOR[c]}"></i>`).join("")}</span></button>`}
   const range=state.dateMode?dateRange(state.dateMode,state.date):null;
-h+=`<div class="fgroup"><h3>日期（台北時間）</h3><div class="chips" style="margin-bottom:9px">
+h+=`<div class="fgroup"><h3>日期（台北時間）</h3><div class="chips scrollx" style="margin-bottom:9px">
 ${[["today","今天"],["tomorrow","明天"],["weekend","本週末"],["nextWeekend","下週末"],["week","本週"],["month","本月"],["custom","自訂日期"]]
 .map(([m,l])=>chip(l,state.dateMode===m,`data-datemode="${m}"`,"blue")).join("")}
 <label class="datepick">自訂<input type="date" id="customDate" value="${state.dateMode==="custom"&&state.date?state.date:""}" aria-label="自訂日期"></label></div>
@@ -457,9 +531,10 @@ if(k==="indoor"&&state.indoor)state.outdoor=false;
 if(k==="outdoor"&&state.outdoor)state.indoor=false;
 state.limit=60;refresh()});
 const cf=$("#clearFilters");if(cf)cf.onclick=clearAllFilters;
+const cp=$("#closePanel");if(cp)cp.onclick=()=>setFilterOpen(false);
 }
 /* ---------- cards ---------- */
-function favBtn(id){return `<button class="fav" data-fav="${id}" aria-pressed="${favs.has(id)}" aria-label="收藏"><i data-lucide="star"></i></button>`}
+function favBtn(id){return `<button class="fav" data-fav="${id}" aria-pressed="${favs.has(id)}" aria-label="${favs.has(id)?"取消收藏":"加入收藏"}"><i data-lucide="star"></i></button>`}
 function ratingHtml(p){return p.rating?`<span class="rating">★ ${p.rating}／${Number(p.reviews||0).toLocaleString()}則</span>`:""}
 function eventCard(e){const id=evId(e);
  return `<article class="card" data-event="${id}" tabindex="0" role="button" aria-label="${esc(e.title)}">
@@ -468,25 +543,25 @@ function eventCard(e){const id=evId(e);
  <div class="meta"><i data-lucide="calendar"></i><span>${fmtD(e.startDate)}${e.endDate!==e.startDate?" – "+fmtD(e.endDate):""} ${esc(e.timeText||"")}</span></div>
  ${e.venue?`<div class="meta"><i data-lucide="map-pin"></i><span>${esc(e.venue)}</span></div>`:""}
  <div class="meta">${coordBadge(e)}${e.venue&&!/線上|未公布|直播/.test(e.venue)?`<a class="navlink" target="_blank" rel="noopener" href="${itemNavUrl(e)}">Google Maps 搜尋</a>`:""}</div>
- <div class="meta"><i data-lucide="wallet"></i><span>${esc(e.feeText||"費用未公布")}</span></div>
- ${e.description?`<p class="desc">${esc(e.description)}</p>`:""}
+ <div class="meta"><i data-lucide="wallet"></i><span>${esc(e.feeText||"費用未公布")}</span><span class="status ${e.status&&e.status!=="正常"?"warnstatus":""}">${esc(e.status||"狀態未公布")}</span></div>
+ ${e.description?`<p class="desc">${esc(e.description)}</p>`:`<p class="desc unknown">活動介紹未公布</p>`}
  <div class="tags">${(e.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}${e.lineup&&e.lineup.length?`<span class="tag p">卡司 ${e.lineup.length} 組</span>`:""}</div>
- <div class="src">${e.sourceKind==="official"?"官方來源":"第三方整理"}・${esc(e.sourceName||"")}${e.lastConfirmedAt?"・最後確認 "+esc(String(e.lastConfirmedAt).slice(0,16).replace("T"," ")):""}</div><button class="btn addtrip" data-addtrip="${id}">＋加入一日遊</button></div></article>`}
+ <div class="src">${e.sourceKind==="official"?"官方來源":"第三方整理"}・${esc(e.sourceName||"來源未公布")}${e.lastConfirmedAt?"・最後確認 "+esc(String(e.lastConfirmedAt).slice(0,16).replace("T"," ")):""}</div><div class="card-actions"><button class="btn addtrip" data-addtrip="${id}">＋加入一日遊</button>${e.venue&&!/線上|未公布|直播/.test(e.venue)?`<a class="btn" target="_blank" rel="noopener" href="${itemNavUrl(e)}" aria-label="開啟 Google Maps 搜尋 ${esc(e.title)}"><i data-lucide="navigation"></i>導航</a>`:""}</div></div></article>`}
 const PLACE_ICON={"博物館":"landmark","咖啡甜點":"coffee","早餐":"croissant","小吃":"soup","餐廳":"utensils","夜市":"store","公園":"trees","老街":"store","步道":"footprints","海景":"waves","書店":"book-open","市集":"shopping-bag","甜點":"cake-slice","冰品":"ice-cream-cone","飲料":"cup-soda","麵食":"soup","飯食":"rice-bowl"};
 function placeIcon(p){for(const k in PLACE_ICON)if((p.category||"").includes(k))return PLACE_ICON[k];
  return p.type==="景點"?"camera":"utensils"}
 function placeCard(p){const id=plId(p);
  return `<article class="card" data-place="${id}" tabindex="0" role="button" aria-label="${esc(p.name)}">
  <div class="thumb" style="background:${gradOf(p.name+p.city)}"><span class="citytag">${esc(p.city)}・${esc(p.category||p.type)}</span><i data-lucide="${placeIcon(p)}"></i>${favBtn(id)}</div>
- <div class="cbody"><h3>${esc(p.name)}</h3>${ratingHtml(p)}
- <p class="desc">${esc(p.desc||"")}</p>
+ <div class="cbody"><h3>${esc(p.name)}</h3>${ratingHtml(p)||`<span class="unknown">評價未公布</span>`}
+ <p class="desc">${esc(p.desc||"特色介紹未公布")}</p>
  <div class="meta"><i data-lucide="map-pin"></i><span>${esc(p.area||"位置待確認")}</span></div>
  <div class="meta">${coordBadge(p)}<a class="navlink" target="_blank" rel="noopener" href="${itemNavUrl(p)}">Google Maps 搜尋</a></div>
  <div class="meta"><i data-lucide="clock"></i><span>${esc(p.hours||"時間未公布")}</span></div>
  <div class="meta"><i data-lucide="wallet"></i><span>${esc(p.price||"價格未公布")}</span></div>
- <div class="tags">${(p.tags||[]).slice(0,4).map(t=>`<span class="tag b">${esc(t)}</span>`).join("")}</div><button class="btn addtrip" data-addtrip="${id}">＋加入一日遊</button></div></article>`}
+ <div class="tags">${(p.tags||[]).slice(0,4).map(t=>`<span class="tag b">${esc(t)}</span>`).join("")}</div><div class="card-actions"><button class="btn addtrip" data-addtrip="${id}">＋加入一日遊</button><a class="btn" target="_blank" rel="noopener" href="${itemNavUrl(p)}" aria-label="開啟 Google Maps 搜尋 ${esc(p.name)}"><i data-lucide="navigation"></i>導航</a></div></div></article>`}
 function bindCards(root){root.querySelectorAll("[data-addtrip]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();const id=b.dataset.addtrip;const item=EVENTS.find(x=>evId(x)===id)||PLACES.find(x=>plId(x)===id);if(item)addToTripFromCard(item)});
- root.querySelectorAll(".navlink").forEach(a=>a.onclick=ev=>ev.stopPropagation());
+ root.querySelectorAll(".navlink,.card-actions a").forEach(a=>a.onclick=ev=>ev.stopPropagation());
  root.querySelectorAll("[data-fav]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();
   const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);saveFavs();b.setAttribute("aria-pressed",favs.has(id))});
  root.querySelectorAll("[data-event]").forEach(c=>{const open=()=>openEvent(c.dataset.event);c.onclick=open;
@@ -514,18 +589,27 @@ function renderPlaces(){const type=state.tab==="spots"?"景點":"美食";
  if(list.length>state.limit)h+=`<button class="btn primary more" id="moreBtn">載入更多（還有 ${list.length-state.limit}）</button>`;
  return h}
 /* ---------- detail ---------- */
-let drawerScrollY=null;
+let drawerScrollY=null,lastFocus=null;
 function openDrawer(html){const w=$("#drawerWrap");
-if(!w.classList.contains("open"))drawerScrollY=window.scrollY||0;
+if(!w.classList.contains("open")){drawerScrollY=window.scrollY||0;lastFocus=document.activeElement}
 $("#drawer").innerHTML=html;w.classList.add("open");icons();
  if(!REDUCED&&window.gsap&&innerWidth<=768)gsap.fromTo("#drawer",{y:60,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"});
- $("#drawer .x").onclick=closeDrawer}
+ $("#drawer .x").onclick=closeDrawer;
+ const h2=$("#drawer h2");if(h2){h2.id="drawerTitle";w.setAttribute("aria-labelledby","drawerTitle")}
+ setTimeout(()=>{const x=$("#drawer .x");if(x)x.focus()},0)}
 function closeDrawer(){const w=$("#drawerWrap");if(!w.classList.contains("open"))return;
 w.classList.remove("open");
+if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){} lastFocus=null}
 if(drawerScrollY!=null){const y=drawerScrollY;drawerScrollY=null;
 requestAnimationFrame(()=>{try{window.scrollTo(0,y)}catch(e){}})}}
 $("#scrim").onclick=closeDrawer;
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){if($("#drawerWrap").classList.contains("open"))closeDrawer();else if(!$("#filterPanel").hidden)setFilterOpen(false);return}
+ if(e.key==="Tab"&&$("#drawerWrap").classList.contains("open")){
+  const f=[...$("#drawer").querySelectorAll('button,a[href],input,select,textarea,[tabindex]:not([tabindex="-1"])')].filter(x=>!x.disabled&&x.offsetParent!==null);
+  if(!f.length)return;const first=f[0],last=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
 function navUrl(city,place){const q=place.includes(city)?place:city+" "+place;
  return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
 /* 導航一律用名稱+縣市+地址搜尋（降低同名誤判）；概略座標絕不用於導航。
@@ -1146,8 +1230,16 @@ function shareRoute(){const times=computeTimes();const val=tripValidation();
  lines.push(location.origin+location.pathname+"?tab=trip");
  shareText("一日遊路線",lines.join("\n"))}
 /* ---------- shell ---------- */
-function refresh(){renderPanel();
+function syncShell(){
  $$(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===state.tab));
+ $$("[data-bottom]").forEach(b=>{const k=b.dataset.bottom;
+  const cur=k==="favs"?(state.favOnly&&FILTER_TABS.includes(state.tab)):state.tab===k;
+  if(cur)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+ const qmap={today:state.tab==="events"&&state.dateMode==="today",weekend:state.tab==="events"&&state.dateMode==="weekend",free:!!state.free,indoor:!!state.indoor,fav:!!state.favOnly};
+ $$("[data-quick]").forEach(b=>b.setAttribute("aria-pressed",!!qmap[b.dataset.quick]));
+ const qr=$("#quickRow");if(qr)qr.style.display=state.tab==="trip"?"none":"flex";
+}
+function refresh(){renderPanel();syncShell();
  $("#toolbar").style.display=state.tab==="trip"?"none":"flex";
  $("#viewLabel").textContent=state.view==="map"?"列表":"地圖";
   if(state.tab==="trip"){const rc=$("#resultCount");if(rc)rc.textContent="";renderTrip();return}
@@ -1162,9 +1254,28 @@ $("#q").addEventListener("input",e=>{state.q=e.target.value;state.limit=60;updat
 clearTimeout(qTimer);
 qTimer=setTimeout(()=>{if(state.tab!=="trip")refresh()},250)});
 const clearAllBtn=$("#clearAll");if(clearAllBtn)clearAllBtn.onclick=clearAllFilters;
-$("#filterBtn").onclick=()=>{const p=$("#filterPanel");p.hidden=!p.hidden;
- $("#filterBtn").setAttribute("aria-expanded",!p.hidden);
- store.set("south-events-filter-open",p.hidden?"0":"1")};
+function setFilterOpen(open){const p=$("#filterPanel");p.hidden=!open;
+ $("#filterBtn").setAttribute("aria-expanded",String(open));
+ store.set("south-events-filter-open",open?"1":"0");
+ if(open&&innerWidth<=768)setTimeout(()=>{const c=$("#closePanel");if(c)c.focus()},0)}
+$("#filterBtn").onclick=()=>setFilterOpen($("#filterPanel").hidden);
+$("#heroTrip").onclick=()=>switchTab("trip");
+$("#heroMap").onclick=()=>{if(state.tab==="trip")switchTab("events");state.view="map";state.mapType=FILTER_TABS.includes(state.tab)?state.tab:"events";refresh()};
+$$("[data-bottom]").forEach(b=>b.onclick=()=>{const k=b.dataset.bottom;
+ if(k==="favs"){if(state.tab==="trip")switchTab("events");state.favOnly=true;state.limit=60;refresh();return}
+ if(FILTER_TABS.includes(k)&&state.tab===k&&state.favOnly){state.favOnly=false;refresh();return}
+ switchTab(k)});
+$$("[data-quick]").forEach(b=>b.onclick=()=>{const k=b.dataset.quick;
+ if(k==="today"||k==="weekend"){if(state.tab!=="events")switchTab("events");
+  state.dateMode=state.dateMode===k?null:k;if(!state.dateMode)state.date=null}
+ else if(k==="free")state.free=!state.free;
+ else if(k==="indoor"){state.indoor=!state.indoor;if(state.indoor)state.outdoor=false}
+ else if(k==="fav")state.favOnly=!state.favOnly;
+ state.limit=60;refresh()});
+/* 桌面分頁鍵盤左右切換 */
+$(".tabs").addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+ const btns=$$(".tabs button");let i=btns.indexOf(document.activeElement);if(i<0)return;
+ i=(i+(e.key==="ArrowRight"?1:-1)+btns.length)%btns.length;btns[i].focus();switchTab(btns[i].dataset.tab)});
 $("#viewBtn").onclick=()=>{
 if(state.view!=="map"){saveTabState();state.view="map";state.mapType=state.tab;refresh()}
 else{state.view="list";refresh();
