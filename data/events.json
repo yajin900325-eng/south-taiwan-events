@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23T11:34:02+08:00",
- "windowStart": "2026-12-23",
- "windowEnd": "2027-01-05",
+ "updatedAt": "2026-12-24T08:36:10+08:00",
+ "windowStart": "2026-12-24",
+ "windowEnd": "2027-01-06",
  "counts": {
   "台中": 17,
   "彰化": 33,
@@ -52,7 +52,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/fantastic/",
@@ -90,7 +90,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://web3.nmns.edu.tw/Exhibits/114/2025earths-treasures/",
@@ -128,7 +128,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9370101,
     120.700722
@@ -167,7 +167,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.908225,
     120.681559
@@ -209,7 +209,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.794722,
     120.710611
@@ -251,7 +251,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9370101,
     120.700722
@@ -290,7 +290,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9807747,
     120.6918567
@@ -329,7 +329,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9370101,
     120.700722
@@ -368,7 +368,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.794722,
     120.710611
@@ -407,7 +407,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.794722,
     120.710611
@@ -446,7 +446,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.7919524,
     120.8613785
@@ -485,7 +485,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://epbooks.com.tw/ep-museum",
@@ -523,7 +523,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.949518,
     120.694397
@@ -564,7 +564,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.949518,
     120.694397
@@ -605,7 +605,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9807747,
     120.6918567
@@ -644,7 +644,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     24.0212391,
     121.1345879
@@ -683,7 +683,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=eb3f40469c1b4122b5f25dc09b3ae6f2",
@@ -719,7 +719,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=b5177e51ea2a4f389854d4f3361ae78d",
@@ -755,7 +755,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.dadun.culture.taichung.gov.tw/Exhibition/ActiveDetail?g=AAD0001012",
@@ -793,7 +793,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.dadun.culture.taichung.gov.tw/MessagePublic/MessageDetail?MPID=MP00000832",
@@ -831,7 +831,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b964cb3ff31",
@@ -871,7 +871,7 @@
    ],
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -909,7 +909,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -947,7 +947,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -985,7 +985,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b9622897e39",
@@ -1023,7 +1023,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b96425d5e25",
@@ -1061,7 +1061,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/65a5df4f29d3c",
@@ -1099,7 +1099,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -1137,7 +1137,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -1175,7 +1175,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -1213,7 +1213,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100064371172026",
@@ -1251,7 +1251,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1289,7 +1289,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1327,7 +1327,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1365,7 +1365,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1403,7 +1403,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1441,7 +1441,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1479,7 +1479,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1517,7 +1517,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1555,7 +1555,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -1596,7 +1596,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -1637,7 +1637,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -1673,7 +1673,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -1709,7 +1709,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ricecastle.com.tw/",
@@ -1745,7 +1745,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/19",
@@ -1783,7 +1783,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.timingjump.com.tw/",
@@ -1819,7 +1819,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.cfa101.org.tw/BusinessIntroduction?enid=32085F977C307ADE0DC454D74F05C4FE",
@@ -1855,7 +1855,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://house.chcg.gov.tw/huatan/00home/index4.asp",
@@ -1891,7 +1891,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.ork.org.tw/",
@@ -1927,7 +1927,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.lukang.gov.tw/",
@@ -1963,7 +1963,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.cchhmuseum.org/archive/index.php",
@@ -1999,7 +1999,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://viablog.okmall.tw/blogview.php?blogid=1667",
@@ -2035,7 +2035,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/35",
@@ -2071,7 +2071,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.bocach.gov.tw/subject/history/index.asp?act_id=4",
@@ -2109,7 +2109,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://cchhmuseum.org/archive/index.php",
@@ -2145,7 +2145,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/140",
@@ -2181,7 +2181,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.bocach.gov.tw/cp.aspx?n=184",
@@ -2219,7 +2219,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -2255,7 +2255,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://tourism.chcg.gov.tw/AttractionsContent.aspx?id=30&chk=b11a2980-1154-43b4-be28-59c39fb6e8c2",
@@ -2291,7 +2291,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/wufigure/?fref=ts",
@@ -2327,7 +2327,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/tsc14.taisugar/",
@@ -2363,7 +2363,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.laiho.org.tw/",
@@ -2399,7 +2399,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://depoedu.org.tw/museum",
@@ -2435,7 +2435,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -2471,7 +2471,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -2507,7 +2507,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -2543,7 +2543,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=553372",
@@ -2579,7 +2579,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ntcri.gov.tw/home/zh-tw/placec/16982",
@@ -2615,7 +2615,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.76803,
     120.355896
@@ -2654,7 +2654,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.625059,
     120.363422
@@ -2693,7 +2693,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.618911,
     120.26685
@@ -2732,7 +2732,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -2771,7 +2771,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.7832758,
     120.2982709
@@ -2814,7 +2814,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nwac.org.tw/tw/news-content/0378575Ae540",
@@ -2850,7 +2850,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.surpriselab.com.tw/thegreattipsy/",
@@ -2888,7 +2888,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -2924,7 +2924,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.8903798,
     120.4811207
@@ -2963,7 +2963,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.622671,
     120.289122
@@ -3002,7 +3002,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6267591,
     120.2868723
@@ -3043,7 +3043,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6578576,
     120.2828147
@@ -3084,7 +3084,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://xiaolin.khcc.gov.tw/",
@@ -3120,7 +3120,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6783295,
     120.3046289
@@ -3161,7 +3161,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.5553185,
     120.3608455
@@ -3200,7 +3200,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.5553185,
     120.3608455
@@ -3239,7 +3239,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.8846224,
     120.4819792
@@ -3278,7 +3278,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3314,7 +3314,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3350,7 +3350,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3386,7 +3386,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3422,7 +3422,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.5047336,
     120.3948189
@@ -3461,7 +3461,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3497,7 +3497,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3533,7 +3533,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3569,7 +3569,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -3605,7 +3605,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://heritage.kcg.gov.tw/KhccHeritageWebSite/ArticleManager/AssetsShowDetail/85380aba-040a-41b2-b",
@@ -3641,7 +3641,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6271266,
     120.3589718
@@ -3680,7 +3680,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.622671,
     120.289122
@@ -3719,7 +3719,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/share/p/1CAKRmn7MY/",
@@ -3757,7 +3757,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -3793,7 +3793,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yunlin.puppet",
@@ -3829,7 +3829,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yunlin.puppet",
@@ -3865,7 +3865,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.561674,
     120.306998
@@ -3906,7 +3906,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6544722,
     120.275386
@@ -3947,7 +3947,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.626715,
     120.281874
@@ -3988,7 +3988,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://reurl.cc/NN3MQk",
@@ -4026,7 +4026,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4057,7 +4057,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
@@ -4095,7 +4095,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4131,7 +4131,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9511431,
     120.9306649
@@ -4174,7 +4174,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9807747,
     120.6918567
@@ -4213,7 +4213,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Exhibition/Exhibition_More?id=dea331196992437eb9b4577094aefe43",
@@ -4249,7 +4249,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4285,7 +4285,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.south.taichung.gov.tw/2412362/post",
@@ -4321,7 +4321,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9511431,
     120.9306649
@@ -4362,7 +4362,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ctwm-ma.oen.tw/events/3AYqUzBrLbLitUvMKo8UX22oafh",
@@ -4398,7 +4398,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     23.9791596,
     120.6926463
@@ -4437,7 +4437,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6566968,
     120.2865511
@@ -4478,7 +4478,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4516,7 +4516,7 @@
    ],
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://reurl.cc/M3QzNL",
@@ -4554,7 +4554,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4590,7 +4590,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4622,7 +4622,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4654,7 +4654,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4685,7 +4685,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/tipcp.tw",
@@ -4722,7 +4722,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4753,7 +4753,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.moongallery.com.tw/gallery_detail.asp?st=2&cat=381",
@@ -4790,7 +4790,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4821,7 +4821,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4852,7 +4852,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4884,7 +4884,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4913,7 +4913,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4944,7 +4944,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100067193526955",
@@ -4982,7 +4982,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100064506377025",
@@ -5020,7 +5020,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/PuyanLibrary",
@@ -5058,7 +5058,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yuanlinlibrary",
@@ -5096,7 +5096,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5127,7 +5127,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5158,7 +5158,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -5190,7 +5190,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5221,7 +5221,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -5252,7 +5252,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5283,7 +5283,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5319,7 +5319,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5351,7 +5351,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5380,7 +5380,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -5412,7 +5412,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5462,48 +5462,9 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
-  },
-  {
-   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
-   "city": "台中",
-   "county": "臺中市",
-   "district": null,
-   "address": "臺中市40453 臺中市北區館前路一號",
-   "category": "展覽",
-   "startDate": "2026-12-23",
-   "endDate": "2028-12-31",
-   "startDateTime": "2026-12-23T09:00",
-   "endDateTime": "2028-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2026-12-23",
-     "startTime": "09:00",
-     "endTime": "17:00",
-     "venue": "人類文化廳二樓"
-    }
-   ],
-   "timeText": "09:00 開始",
-   "venue": "人類文化廳二樓",
-   "feeText": "全票100元，半票70元。",
-   "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!",
-   "organizer": "國立自然科學博物館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
-   "coord": [
-    24.157234,
-    120.66606
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "其他",
@@ -5533,7 +5494,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5568,9 +5529,48 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
+  },
+  {
+   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
+   "city": "台中",
+   "county": "臺中市",
+   "district": null,
+   "address": "臺中市40453 臺中市北區館前路一號",
+   "category": "展覽",
+   "startDate": "2026-12-24",
+   "endDate": "2028-12-31",
+   "startDateTime": "2026-12-24T09:00",
+   "endDateTime": "2028-12-31T17:00",
+   "sessions": [
+    {
+     "date": "2026-12-24",
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "人類文化廳二樓"
+    }
+   ],
+   "timeText": "09:00 開始",
+   "venue": "人類文化廳二樓",
+   "feeText": "全票100元，半票70元。",
+   "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!",
+   "organizer": "國立自然科學博物館",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
+   "coord": [
+    24.157234,
+    120.66606
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "台南好Young搖滾耶誕演唱會",
@@ -5613,7 +5613,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5645,7 +5645,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5676,7 +5676,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5707,7 +5707,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.624172,
     120.3422105
@@ -5750,7 +5750,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5781,7 +5781,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5810,7 +5810,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5839,7 +5839,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5882,7 +5882,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5913,7 +5913,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5945,7 +5945,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5976,7 +5976,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6276246,
     120.2868631
@@ -6017,7 +6017,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     24.1583835,
     120.687788
@@ -6059,7 +6059,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.986726,
     120.196627
@@ -6098,7 +6098,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6129,7 +6129,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6276246,
     120.2868631
@@ -6170,7 +6170,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6247642,
     120.3634355
@@ -6211,7 +6211,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6247642,
     120.3634355
@@ -6254,7 +6254,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6285,7 +6285,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.6276246,
     120.2868631
@@ -6335,7 +6335,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6367,7 +6367,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6406,7 +6406,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6437,7 +6437,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6486,7 +6486,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6537,7 +6537,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6569,7 +6569,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6608,7 +6608,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6647,7 +6647,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6688,7 +6688,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6728,7 +6728,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6775,7 +6775,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6806,7 +6806,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6837,7 +6837,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6868,7 +6868,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6899,7 +6899,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -6940,7 +6940,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
@@ -6976,7 +6976,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -7007,7 +7007,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -7041,7 +7041,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -7072,7 +7072,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -7103,7 +7103,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
@@ -7139,7 +7139,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": [
     22.624172,
     120.3422105
@@ -7181,7 +7181,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-23T11:34:02+08:00",
+   "lastConfirmedAt": "2026-12-24T08:36:10+08:00",
    "coord": null,
    "openDaysNote": null
   }
