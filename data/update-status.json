@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T08:35:57+08:00",
+ "checkedAt": "2026-12-26T08:35:52+08:00",
  "sources": [
   {
    "name": "文化部 iCulture 全國藝文活動開放資料",
@@ -33,7 +33,7 @@
     },
     "2": {
      "ok": true,
-     "rows": 10,
+     "rows": 9,
      "kept": 0
     },
     "3": {
@@ -48,25 +48,25 @@
     },
     "15": {
      "ok": true,
-     "rows": 17,
+     "rows": 18,
      "kept": 5
     }
    },
    "errors": [],
-   "checkedAt": "2026-12-25T08:35:57+08:00"
+   "checkedAt": "2026-12-26T08:35:52+08:00"
   },
   {
    "name": "人工查證種子 data/curated.json",
    "ok": true,
    "fetched": 52,
    "errors": [],
-   "checkedAt": "2026-12-25T08:35:57+08:00"
+   "checkedAt": "2026-12-26T08:35:52+08:00"
   }
  ],
- "windowStart": "2026-12-25",
- "windowEnd": "2027-01-07",
+ "windowStart": "2026-12-26",
+ "windowEnd": "2027-01-08",
  "result": "updated",
- "lastSuccessAt": "2026-12-25T08:35:57+08:00",
+ "lastSuccessAt": "2026-12-26T08:35:52+08:00",
  "total": 191,
  "counts": {
   "台中": 16,
