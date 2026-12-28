@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-28T08:36:28+08:00",
+ "updatedAt": "2026-12-28T09:53:15+08:00",
  "windowStart": "2026-12-28",
  "windowEnd": "2027-01-10",
  "counts": {
-  "台中": 39,
+  "台中": 41,
   "彰化": 32,
   "南投": 20,
-  "雲林": 8,
+  "雲林": 9,
   "嘉義": 15,
   "台南": 40,
-  "高雄": 51,
-  "屏東": 23
+  "高雄": 52,
+  "屏東": 25
  },
  "sources": [
   {
@@ -3427,7 +3427,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -3915,7 +3915,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -3986,7 +3986,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4018,7 +4018,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4086,7 +4086,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4118,7 +4118,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4149,7 +4149,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4180,7 +4180,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4212,7 +4212,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4241,7 +4241,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4424,7 +4424,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4455,7 +4455,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4487,7 +4487,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4518,7 +4518,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4549,7 +4549,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4580,7 +4580,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4616,7 +4616,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4648,7 +4648,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4677,7 +4677,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4709,7 +4709,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4824,7 +4824,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4855,7 +4855,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5239,25 +5239,28 @@
    "endDate": "2027-01-01",
    "feeText": "免費",
    "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "sourceKind": "official",
+   "sourceName": "南投旅遊網",
+   "sourceUrl": "https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8e%e8%bf%8e%e6%8e%a52027%ef%bc%81-%f0%9f%8e%86/",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚",
     "好拍照"
    ],
-   "timeText": "18:00–00:10",
+   "timeText": "18:00起（結束時間未公布）",
    "title": "清境銀河跨年祭",
-   "venue": "清境農場遊客中心停車場",
+   "venue": "清境農場遊客休閒中心（清境統一商場）",
    "lineup": [
-    "草屯囝仔",
+    "草屯囝仔（壓軸）",
     "王艷薇",
     "李杰明",
     "莊蕎嫣",
-    "隨性樂團",
+    "隨性樂團Random",
     "等阮返來",
-    "IRIS賴儀雯"
+    "IRIS賴儀雯",
+    "巴蕯庭Tavalai",
+    "秉篆秉辰",
+    "伊斯昂原住民文化藝術團"
    ],
    "county": "南投縣",
    "district": null,
@@ -5266,9 +5269,11 @@
    "endDateTime": null,
    "sessions": null,
    "organizer": null,
-   "schedule": null,
+   "schedule": [
+    "18:00起演出，跨年倒數至2027年（逐組節目表未公布）"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5300,36 +5305,45 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
   {
    "category": "音樂",
    "city": "台中",
-   "description": "周湯豪、理想混蛋、美秀集團、icyball冰球樂團演出，高空煙火跨年。",
+   "description": "20組卡司跨年演出，180秒、1,888發高空煙火。",
    "endDate": "2027-01-01",
    "feeText": "免費",
    "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://niniandblue.com/blog/post/206836879",
+   "sourceKind": "official",
+   "sourceName": "臺中觀光旅遊網",
+   "sourceUrl": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10512",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚",
     "好拍照"
    ],
-   "timeText": "晚間起",
+   "timeText": "18:00–翌日01:00（19:00起轉播）",
    "title": "台中最強跨年夜",
    "venue": "水湳中央公園",
    "lineup": [
     "周湯豪",
+    "孫淑媚",
+    "TRASH",
     "理想混蛋",
     "美秀集團",
-    "icyball冰球樂團"
+    "GENBLUE幻藍小熊",
+    "icyball冰球樂團",
+    "ARKis",
+    "公館青少年",
+    "陳忻玥",
+    "等20組"
    ],
    "schedule": [
-    "12/31晚間演出，00:00高空煙火（出場順序以官方公告為準）"
+    "主持：阿KEN、蔡尚樺",
+    "理想混蛋開場、周湯豪倒數前壓軸、美秀集團倒數後第一唱",
+    "00:00 高空煙火180秒（逐組登台時間官方未公布）"
    ],
    "county": "臺中市",
    "district": null,
@@ -5339,7 +5353,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5452,7 +5466,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5501,7 +5515,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5542,7 +5556,8 @@
     "Milly楊婷婭"
    ],
    "schedule": [
-    "18:00–00:30 跨年晚會（出場順序以官方公告為準）"
+    "主持：陳明珠、劉傑中",
+    "18:00–00:30 跨年晚會，9m88壓軸（出場順序以官方公告為準）"
    ],
    "county": null,
    "district": null,
@@ -5552,7 +5567,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5584,7 +5599,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5676,8 +5691,8 @@
    "feeText": "免費",
    "isPier2": false,
    "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://applealmond.com/posts/336620",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚"
@@ -5701,9 +5716,14 @@
    "endDateTime": null,
    "sessions": null,
    "organizer": null,
-   "schedule": null,
+   "schedule": [
+    "19:30–21:50 在地團體演出",
+    "21:50–22:15 市長及貴賓致詞",
+    "22:15–00:30 藝人接力＋倒數（小男孩樂團、瑋瑋黃挺瑋陪倒數）",
+    "00:30–01:00 摸彩（主持人與逐組時間未公布）"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5715,23 +5735,27 @@
    "feeText": "免費",
    "isPier2": false,
    "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://www.ctee.com.tw/news/20261223701791-431401",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚"
    ],
-   "timeText": "19:00起",
+   "timeText": "19:00–翌日01:00",
    "title": "2027田中鎮跨年晚會",
-   "venue": "田中鎮",
+   "venue": "高鐵彰化站廣場",
    "lineup": [
     "羅時豐",
     "Kimberley陳芳語",
     "吳汶芳",
-    "吳勇濱",
     "申力安",
+    "吳勇濱",
     "林琇琪",
-    "Hot Shock樂團"
+    "鄺澤東",
+    "吳秉辰",
+    "Hot Shock樂團",
+    "U＆I你我樂團",
+    "你阿伯樂團"
    ],
    "county": "彰化縣",
    "district": null,
@@ -5740,9 +5764,13 @@
    "endDateTime": null,
    "sessions": null,
    "organizer": null,
-   "schedule": null,
+   "schedule": [
+    "主持：陳大天、小倩",
+    "摸彩20:00封箱；購物節1/1–1/3每日10:00–20:00",
+    "逐組登台時間未公布"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5754,8 +5782,8 @@
    "feeText": "免費",
    "isPier2": false,
    "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://news.ltn.com.tw/news/life/breakingnews/5685424",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚"
@@ -5781,9 +5809,13 @@
    "endDateTime": null,
    "sessions": null,
    "organizer": null,
-   "schedule": null,
+   "schedule": [
+    "主持：無尊、法比",
+    "蕭秉治開場、陳勢安倒數前壓軸、理想混蛋跨年後壓軸",
+    "00:00 210秒煙火；縣府YouTube直播（逐組時間未公布）"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5795,8 +5827,8 @@
    "feeText": "需購票入園（全日優惠票499元）",
    "isPier2": false,
    "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://applealmond.com/posts/336278",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚",
@@ -5811,8 +5843,13 @@
     "杜忻恬",
     "林姍",
     "陳淑萍",
-    "黃霆睿",
-    "琳誼"
+    "Ray黃霆睿",
+    "琳誼Ring",
+    "蕭玉芬",
+    "朱宇青",
+    "安勍",
+    "Dance Force舞朝",
+    "築夢者"
    ],
    "county": "雲林縣",
    "district": null,
@@ -5821,9 +5858,14 @@
    "endDateTime": null,
    "sessions": null,
    "organizer": null,
-   "schedule": null,
+   "schedule": [
+    "主持：王妃、阿健",
+    "19:20 Dance Force舞朝、19:40 安勍、20:00 林姍、20:30 陳淑萍、20:50 築夢者",
+    "21:00 蕭玉芬、21:30 朱宇青、22:20 琳誼Ring、22:40 Ray黃霆睿、23:00 翁立友",
+    "23:54起888秒大秀（600架柯南無人機＋摩天輪／千米煙火）、00:10 李子森"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5870,7 +5912,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5901,20 +5943,20 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
   {
    "category": "其他",
    "city": "高雄",
-   "description": "420秒無人機展演與999秒跨年煙火。",
+   "description": "7分鐘無人機展演與999秒跨年煙火（無跨年演唱會卡司）。",
    "endDate": "2027-01-01",
    "feeText": "指定觀賞區免費",
    "isPier2": false,
    "sourceKind": "info",
-   "sourceName": "gliserland.com",
-   "sourceUrl": "https://www.gliserland.com/2027-%e9%ab%98%e9%9b%84-%e8%b7%a8%e5%b9%b4%e6%b4%bb%e5%8b%95-%e6%8e%a8%e8%96%a6%ef%bd%9c%e5%a4%a2%e6%99%82%e4%bb%a3%e9%9b%84%e5%97%a8%e8%b6%b4%e5%8d%a1%e5%8f%b8%e3%80%81%e7%be%a9%e5%a4%a7999%e7%a7%92/",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://news.ltn.com.tw/news/life/breakingnews/5685080",
    "startDate": "2026-12-31",
    "tags": [
     "傍晚"
@@ -5930,9 +5972,13 @@
    "sessions": null,
    "organizer": null,
    "lineup": null,
-   "schedule": null,
+   "schedule": [
+    "18:00 義守大學校園6大免費觀賞區開放",
+    "23:52–23:59 無人機展演7分鐘",
+    "00:00 施放999秒煙火"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6005,7 +6051,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6113,7 +6159,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6320,14 +6366,14 @@
    "city": "高雄",
    "description": "宇宙人全新巡迴演唱會高雄場。",
    "endDate": "2027-01-02",
-   "feeText": null,
+   "feeText": "2,100元",
    "isPier2": false,
    "sourceKind": "info",
    "sourceName": "news.tvbs.com.tw",
    "sourceUrl": "https://news.tvbs.com.tw/entertainment/music/4043515",
    "startDate": "2027-01-01",
    "tags": [],
-   "timeText": null,
+   "timeText": "20:00開演",
    "title": "宇宙人《Dear You》Live Tour",
    "venue": "高雄LIVE WAREHOUSE",
    "county": "高雄市",
@@ -6337,10 +6383,15 @@
    "endDateTime": null,
    "sessions": null,
    "organizer": null,
-   "lineup": null,
-   "schedule": null,
+   "lineup": [
+    "宇宙人"
+   ],
+   "schedule": [
+    "2027-01-01（五）20:00 高雄LIVE WAREHOUSE",
+    "2027-01-02（六）20:00 高雄LIVE WAREHOUSE"
+   ],
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6371,7 +6422,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -8721,7 +8772,268 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "category": "音樂",
+   "city": "屏東",
+   "description": "屏東跨年主場，16組卡司、市集18:00起。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://www.nownews.com/news/6897516",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "19:00–翌日00:30",
+   "title": "歌舞昇屏 High歌之夜（屏東跨年晚會）",
+   "venue": "屏東縣立體育館前方草皮（仁愛路）",
+   "lineup": [
+    "李聖傑",
+    "龍大Set（高爾宣OSN、PIZZALI、黃祝賢儒、林可綸）",
+    "FEniX",
+    "閻奕格",
+    "曹雅雯",
+    "羅文裕",
+    "舞炯恩",
+    "戴曉君",
+    "洪暐哲",
+    "林亭翰",
+    "小樂吳思賢",
+    "Juice Boy",
+    "莊馨蒂"
+   ],
+   "schedule": [
+    "主持：陳漢典、DJ凱莉",
+    "18:00起市集、19:00–00:30晚會（逐組順序未公布）"
+   ],
+   "county": "屏東縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "category": "音樂",
+   "city": "屏東",
+   "description": "大鵬灣賽車場跨年演出。",
+   "endDate": "2027-01-01",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://www.rti.org.tw/news?uid=3&pid=1059491",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "17:30–翌日00:30",
+   "title": "東潮光年・潮向2027（大鵬灣跨年）",
+   "venue": "大鵬灣國際賽車場",
+   "lineup": [
+    "羅時豐",
+    "賴銘偉",
+    "黃美珍",
+    "熊仔",
+    "法克遊",
+    "羊米人",
+    "後山霓虹",
+    "山咩二重奏",
+    "即將成真火舞團",
+    "楊靜",
+    "江志豐",
+    "在地社團"
+   ],
+   "schedule": [
+    "17:30–00:30（逐組順序未公布）"
+   ],
+   "county": "屏東縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "category": "音樂",
+   "city": "台中",
+   "description": "麗寶渡假區跨年演唱會，300秒摩天輪煙火。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://www.nownews.com/news/6903842",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
+   "timeText": "21:00–翌日01:00",
+   "title": "2027包你發麗寶跨年演唱會",
+   "venue": "麗寶渡假區第二停車場",
+   "lineup": [
+    "孫淑媚",
+    "理想混蛋",
+    "icyball冰球樂團",
+    "怕胖團",
+    "Karencici",
+    "公館青少年",
+    "PALLAS",
+    "F.F.O",
+    "Breaking Bad Crew"
+   ],
+   "schedule": [
+    "主持：小龜",
+    "Breaking Bad Crew開場、孫淑媚倒數前、怕胖團與公館青少年倒數後壓軸",
+    "00:00 300秒摩天輪煙火（逐組時間未公布）"
+   ],
+   "county": "臺中市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "category": "音樂",
+   "city": "台中",
+   "description": "文心森林公園圓滿戶外劇場樂團跨年（售票）。",
+   "endDate": "2026-12-31",
+   "feeText": "售票",
+   "isPier2": false,
+   "sourceKind": "official",
+   "sourceName": "臺中市政府",
+   "sourceUrl": "https://www.taichung.gov.tw/8868/8872/9962/3436047",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "17:00起",
+   "title": "FOREVER YOUNG 2627’ 樂團跨年演唱會",
+   "venue": "文心森林公園圓滿戶外劇場",
+   "lineup": [
+    "美秀集團",
+    "溫蒂漫步",
+    "公館青少年",
+    "IRIS MONDO（日本）",
+    "胡凱兒",
+    "旅人",
+    "固定客",
+    "紙鳶"
+   ],
+   "schedule": [
+    "17:00起（逐組順序未公布）"
+   ],
+   "county": "臺中市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "category": "音樂",
+   "city": "雲林",
+   "description": "西螺大橋下草坪跨年演出。",
+   "endDate": "2027-01-01",
+   "feeText": "免費",
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://news.ltn.com.tw/news/life/breakingnews/5685424",
+   "startDate": "2026-12-31",
+   "tags": [
+    "傍晚"
+   ],
+   "timeText": "19:00起",
+   "title": "西螺羊漾紅跨年晚會",
+   "venue": "西螺大橋下草坪",
+   "lineup": [
+    "MOMO家族",
+    "琳娜",
+    "吳美琳",
+    "荒山亮",
+    "KIRIS",
+    "林珊",
+    "王茉聿",
+    "陳孟賢",
+    "郭書瑤"
+   ],
+   "schedule": [
+    "19:00起（逐組順序未公布）"
+   ],
+   "county": "雲林縣",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
+   "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "category": "音樂",
+   "city": "高雄",
+   "description": "告五人高雄巨蛋兩場演唱會。",
+   "endDate": "2027-01-10",
+   "feeText": null,
+   "isPier2": false,
+   "sourceKind": "info",
+   "sourceName": "媒體整理",
+   "sourceUrl": "https://news.tvbs.com.tw/entertainment/music/4043515",
+   "startDate": "2027-01-09",
+   "tags": [
+    "室內"
+   ],
+   "timeText": "18:30開演",
+   "title": "告五人《在這裡 @century》高雄巨蛋演唱會",
+   "venue": "高雄巨蛋",
+   "lineup": [
+    "告五人"
+   ],
+   "schedule": [
+    "2027-01-09（六）18:30 高雄巨蛋",
+    "2027-01-10（日）18:30 高雄巨蛋"
+   ],
+   "county": "高雄市",
+   "district": null,
+   "address": null,
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": null,
+   "organizer": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T09:53:15+08:00",
    "coord": null,
    "openDaysNote": null
   }

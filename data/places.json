@@ -243,7 +243,11 @@
   ],
   "hours": "濕地全天開放，木棧道依潮汐公告",
   "price": "免費",
-  "sourceUrl": "https://www.qingshui.taichung.gov.tw/982244/982418/982558/982565/1475550"
+  "sourceUrl": "https://www.qingshui.taichung.gov.tw/982244/982418/982558/982565/1475550",
+  "rating": 4.5,
+  "reviews": 40897,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://Wanderlog.com/place/details/537731"
  },
  {
   "city": "台中",
@@ -7143,7 +7147,11 @@
   ],
   "hours": "07:00-21:00",
   "price": "全票350元、優待票300元、博愛票200元",
-  "sourceUrl": "https://bobowin.blog/307-forest/"
+  "sourceUrl": "https://bobowin.blog/307-forest/",
+  "rating": 4.5,
+  "reviews": 23180,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://www.google.com.tw/travel/hotels/entity/ChcI7oLVxc7N_48HGgsvZy8xdGduems5cxAB"
  },
  {
   "city": "南投",
@@ -7677,7 +7685,11 @@
   ],
   "hours": "每日 06:30–22:00（全年無休）",
   "price": "全票NT$250",
-  "sourceUrl": "https://www.tsfa.com.tw/page/about/index.aspx?kind=35"
+  "sourceUrl": "https://www.tsfa.com.tw/page/about/index.aspx?kind=35",
+  "rating": 4.1,
+  "reviews": 7276,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://romantichakka.hakka.gov.tw/explore/HaFood?a=1955&id=769"
  },
  {
   "city": "台中",
@@ -7693,7 +7705,11 @@
   ],
   "hours": "園區 06:30–17:00；遊客中心 08:00–17:00",
   "price": "全票假日NT$150、非假日NT$100",
-  "sourceUrl": "https://taichung.forest.gov.tw/0000161"
+  "sourceUrl": "https://taichung.forest.gov.tw/0000161",
+  "rating": 4.3,
+  "reviews": 8365,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://www.postcard.inc/places/basianshan-national-forest-recreation-area-taichung-ZXKByoZBT73"
  },
  {
   "city": "台中",
@@ -8175,7 +8191,11 @@
   ],
   "hours": "週一至週日08:30-17:30",
   "price": "全票NT$70、半票NT$35，台南市民憑身分證免費",
-  "sourceUrl": "https://historic.tainan.gov.tw/index.php?id=1336&index=9&lang=cht&option=module&task=pageinfo"
+  "sourceUrl": "https://historic.tainan.gov.tw/index.php?id=1336&index=9&lang=cht&option=module&task=pageinfo",
+  "rating": 4.5,
+  "reviews": 7238,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://wanderlog.com/ja/list/geoCategory/104455"
  },
  {
   "city": "台南",
@@ -8499,7 +8519,11 @@
   ],
   "hours": "週一至週五11:00-01:30，週六至週日10:30-01:30，週四公休",
   "price": "約NT$120-200/人",
-  "sourceUrl": "https://travel.udn.com/travel/story/7208/9939185?from=udn-catebreaknews_ch2"
+  "sourceUrl": "https://travel.udn.com/travel/story/7208/9939185?from=udn-catebreaknews_ch2",
+  "rating": 4.3,
+  "reviews": 20779,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://www.fonfood.com/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80/%E5%9C%A8%E5%9C%B0%E7%BE%8E%E9%A3%9F"
  },
  {
   "city": "台南",
@@ -9043,7 +9067,7 @@
  },
  {
   "city": "嘉義",
-  "name": "阿宏師火雞肉飯",
+  "name": "光華阿宏火雞肉飯（原阿宏師）",
   "type": "美食",
   "category": "小吃",
   "area": "嘉義市東區",
@@ -9069,7 +9093,11 @@
   ],
   "hours": "10:00-03:00",
   "price": "雞肉飯45元",
-  "sourceUrl": "https://margaret.tw/turkey-rice-chiayi/"
+  "sourceUrl": "https://margaret.tw/turkey-rice-chiayi/",
+  "rating": 3.4,
+  "reviews": 9051,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://wanderlog.com/place/details/2674725/guos-chicken-rice"
  },
  {
   "city": "嘉義",
@@ -10397,7 +10425,7 @@
  },
  {
   "city": "彰化",
-  "name": "秀水湯包",
+  "name": "一籠湯包（原秀水湯包）",
   "type": "美食",
   "category": "小吃",
   "area": "秀水鄉",
@@ -10408,7 +10436,11 @@
   ],
   "hours": "週二至週五04:30-11:30，週六、週日04:30-12:30，週一休息",
   "price": "鮮肉湯包70元起",
-  "sourceUrl": "https://supertaste.tvbs.com.tw/infocard/30753"
+  "sourceUrl": "https://supertaste.tvbs.com.tw/infocard/30753",
+  "rating": 4.3,
+  "reviews": 3562,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://www.fonfood.com/%E5%BD%B0%E5%8C%8C%E7%B8%A3/%E5%9C%A8%E5%9C%B0%E7%BE%8E%E9%A3%9F/2"
  },
  {
   "city": "彰化",
@@ -10455,7 +10487,11 @@
   ],
   "hours": "08:30–17:30",
   "price": "門票250元，可折抵消費；120公分以下免費",
-  "sourceUrl": "https://myjourney.tw/chenglin-forest/"
+  "sourceUrl": "https://myjourney.tw/chenglin-forest/",
+  "rating": 4.1,
+  "reviews": 21664,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://www.google.co.jp/travel/hotels/entity/ChkIrMaUltnc1ZI2Gg0vZy8xMXZydGo4Z2o2EAE"
  },
  {
   "city": "雲林",
@@ -11379,7 +11415,11 @@
   ],
   "hours": "週一三四五 11:00-15:00、17:00-20:30；週六日 11:00-20:30；週二休",
   "price": "均消約150元",
-  "sourceUrl": "https://permio1.com/three-beef/"
+  "sourceUrl": "https://permio1.com/three-beef/",
+  "rating": 4.2,
+  "reviews": 8193,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://wanderlog.com/place/details/987248"
  },
  {
   "city": "高雄",
@@ -11576,5 +11616,261 @@
   "hours": "06:00-14:15，週三休",
   "price": "豬血湯約30元",
   "sourceUrl": "https://nellydyu.tw/blog/post/haokouwei"
+ },
+ {
+  "area": "西區・勤美術館",
+  "category": "咖啡廳",
+  "city": "台中",
+  "desc": "隈研吾設計的勤美術館內，Phase精品咖啡聯名碧月甜點，特調咖啡配奶黃芋泥巴斯克，看展順路喝咖啡。台中市西區館前路79號。",
+  "hours": "每日11:00–19:00",
+  "name": "Phase × 碧月（勤美術館店）",
+  "price": "人均約200–400元",
+  "sourceUrl": "https://www.bella.tw/articles/design&gadget/56934/taichung-park-lane-new-coffee-store-phase-coffee-biyue-basque",
+  "tags": [
+   "室內",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "西區・綠光計畫",
+  "category": "咖啡廳",
+  "city": "台中",
+  "desc": "老宅木質調日式復古咖啡廳，結合玩具公仔與絨毛盲盒選物，咖啡配肉桂捲。台中市西區中興一巷2號。",
+  "hours": "09:30–18:00，公休日以店家公告為準",
+  "name": "Koe Coffee",
+  "price": "未公布",
+  "sourceUrl": "https://www.bella.tw/articles/travel&foodies/61839/taichung-new-landmarks-design-cafes-top12",
+  "tags": [
+   "室內",
+   "好拍照"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "彰化市・八卦山麓",
+  "category": "文化園區",
+  "city": "彰化",
+  "desc": "1950年山東青島保安旅眷村修復活化，2026年12月全區開幕，29間文創餐飲手作店家與故事館導覽，可串聯八卦山。彰化市中山路二段790巷。",
+  "hours": "園區週三至週日10:00–17:00，週一二休館",
+  "name": "中興莊眷村文化園區",
+  "price": "未公布",
+  "sourceUrl": "https://www.chcg.gov.tw/ch2/print_all.aspx?bull_id=442570",
+  "tags": [
+   "遮蔭",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "景點"
+ },
+ {
+  "area": "鹿港鎮・自由路",
+  "category": "咖啡廳",
+  "city": "彰化",
+  "desc": "咖啡甜點結合品牌香水選物，懷舊家具配綠植，招牌提拉米蘇與檸檬美式。鹿港鎮自由路129號。",
+  "hours": "13:00–19:30，公休日未公布",
+  "name": "JIU Cafe & Scent",
+  "price": "未公布",
+  "sourceUrl": "https://ieatcandy.tw/jiu-cafe-scent/",
+  "tags": [
+   "室內",
+   "好拍照"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "草屯鎮",
+  "category": "樂園",
+  "city": "南投",
+  "desc": "全台首座繫留式氦氣球升空俯瞰九九峰，含山林步道、薰衣草田與森彥咖啡，可玩到夜間燈海。草屯鎮藝術路258號。",
+  "hours": "週日至週五08:30–20:00；週六08:30–20:30",
+  "name": "九九峰氦氣球樂園",
+  "price": "入園全票199元、優惠票100元、7歲以下免費；氦氣球另計499元起",
+  "sourceUrl": "https://lyes.tw/99peaks-balloon-park/",
+  "tags": [
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "景點",
+  "rating": 4.6,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://lyes.tw/99peaks-balloon-park/"
+ },
+ {
+  "area": "魚池鄉・台21線旁",
+  "category": "書店咖啡廳",
+  "city": "南投",
+  "desc": "清水模波浪牆與漂浮屋頂的山林建築，獲2026年德國iF設計獎，咖啡、選物與展覽，距日月潭水社碼頭約15–20分鐘車程。魚池鄉武登村銃櫃巷52號。",
+  "hours": "10:00–18:00，週二三公休",
+  "name": "亞當書店 Adam bookstore",
+  "price": "飲品約160–300元、輕食約200–220元，低消一杯飲品或一份餐點",
+  "sourceUrl": "https://travel.yam.com/article/140951",
+  "tags": [
+   "室內",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "景點"
+ },
+ {
+  "area": "古坑鄉・荷苞村",
+  "category": "景觀咖啡",
+  "city": "雲林",
+  "desc": "約9.6公頃新園區，季節花海、麝香木粉紅階梯與360度古坑山景，湖上愛心盪鞦韆與野放梅花鹿；戶外為主注意曝曬。古坑鄉荷苞村尖山坑13號。",
+  "hours": "09:30–17:00，公休日以店家公告為準",
+  "name": "有風的地方森林療癒咖啡",
+  "price": "門票200元（可折抵消費50元），6歲以下免費",
+  "sourceUrl": "https://fullfenblog.tw/windy-forest/",
+  "tags": [
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "景點"
+ },
+ {
+  "area": "古坑鄉・華山",
+  "category": "景觀咖啡",
+  "city": "雲林",
+  "desc": "華山山腰泡腳夜景咖啡，俯瞰古坑咖啡街與城市燈海，供應咖啡、火鍋、鬆餅與厚片，傍晚到夜間最適合。古坑鄉桂林村桃源路2-7號。",
+  "hours": "週二至週五14:00–23:00、週六12:00–01:00、週日12:00–23:00，週一公休（以店家公告為準）",
+  "name": "享樂咖泡腳咖啡",
+  "price": "低消150元；泡腳250元/人（含藥草包、棉巾和飲料）",
+  "sourceUrl": "https://fullfenblog.tw/enjoyment-coffee/",
+  "tags": [
+   "傍晚",
+   "好拍照"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "東區・興中街",
+  "category": "咖啡廳",
+  "city": "嘉義",
+  "desc": "Supiido團隊內用新作，改造50年老診所半側，湖水綠馬賽克磚窗席，手沖、特調檸鳳檸、可頌與鬆餅。嘉義市東區興中街134號。",
+  "hours": "11:00–18:00，公休日以店家公告為準",
+  "name": "Coffee Pantry",
+  "price": "未公布",
+  "sourceUrl": "https://www.vogue.com.tw/article/嘉義-咖啡店-2025-coffee-pantry-sensmo-咖啡感獸-淺花樓-山侘",
+  "tags": [
+   "室內",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "西區・垂楊路",
+  "category": "咖啡廳",
+  "city": "嘉義",
+  "desc": "自烘咖啡擴大為兩層樓街邊店，大面落地玻璃與半圓吧台的類公園空間，結合展覽音樂企劃，營業到深夜。嘉義市西區垂楊路429號。",
+  "hours": "每日08:00–23:00",
+  "name": "SENSMO 咖啡感獸",
+  "price": "中等價位",
+  "sourceUrl": "https://www.vogue.com.tw/article/嘉義-咖啡店-2025-coffee-pantry-sensmo-咖啡感獸-淺花樓-山侘",
+  "tags": [
+   "室內",
+   "好拍照"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "東區・大同市場",
+  "category": "咖啡廳",
+  "city": "台南",
+  "desc": "藏在50年大同市場裡的老宅咖啡廳，有店貓與二樓書籍區，招牌限量腿庫飯、昭和布丁與伯爵巴斯克。台南市東區立德十路30巷10號。",
+  "hours": "週四至週日11:00–18:30",
+  "name": "愛人那裏 there",
+  "price": "腿庫飯130元/份（限量）",
+  "sourceUrl": "https://supertaste.tvbs.com.tw/food/362987",
+  "tags": [
+   "室內",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "美食",
+  "rating": 5.0,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://supertaste.tvbs.com.tw/food/362987"
+ },
+ {
+  "area": "中西區・國華街",
+  "category": "餐酒館",
+  "city": "台南",
+  "desc": "2026年9月開業的國華街餐酒館，西式架構揉入紅糟、沙茶、老酒與台灣食材，馬祖淡菜義大利麵、涼筍Burrata與自製調酒。台南市中西區國華街二段92號。",
+  "hours": "17:00–01:00，週二三公休（試營運調整中，以店家公告為準）",
+  "name": "Gu-Sheng 谷上",
+  "price": "未公布（加收10%服務費）",
+  "sourceUrl": "https://n.yam.com/Article/20261209369765",
+  "tags": [
+   "室內",
+   "傍晚"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "鹽埕區・中正四路",
+  "category": "圖書館",
+  "city": "高雄",
+  "desc": "2026年11月遷址開幕，南台灣最大漫畫圖書館，約3.2萬冊漫畫、7座貨櫃閱讀空間與漫畫家簽繪牆。高雄市鹽埕區中正四路274號1樓。",
+  "hours": "週二至週六09:00–21:00、週日09:00–17:00，週一及國定假日休館",
+  "name": "高雄漫畫圖書館（鹽埕分館）",
+  "price": "免費入館",
+  "sourceUrl": "https://supertaste.tvbs.com.tw/travel/362403",
+  "tags": [
+   "室內",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "景點",
+  "rating": 4.3,
+  "ratingDate": "2026-12-28",
+  "ratingSource": "https://supertaste.tvbs.com.tw/travel/362403"
+ },
+ {
+  "area": "新興區・竹圍路",
+  "category": "咖啡廳",
+  "city": "高雄",
+  "desc": "2026年9月試營運的老宅咖啡廳，保留磨石子、紅磚與鐵窗花，主打冰滴咖啡與吐司輕食。高雄市新興區竹圍路20號。",
+  "hours": "09:30–18:30，週五公休",
+  "name": "Dopamoooo 多牧咖啡",
+  "price": "司康60元、冰滴約130–150元、輕食約210元",
+  "sourceUrl": "https://www.dcard.tw/@e0401/post/262578778",
+  "tags": [
+   "室內",
+   "好拍照"
+  ],
+  "type": "美食"
+ },
+ {
+  "area": "竹田鄉・竹田車站園區",
+  "category": "鐵道文化園區",
+  "city": "屏東",
+  "desc": "2026年3月開幕，台鐵舊倉庫活化為展演書坊、客家風味套餐餐廳與背包客旅宿，假日文創市集；與竹田驛園、驛前大和頓物所不同。竹田鄉豐明路31號。",
+  "hours": "平日10:00–17:00、假日09:00–17:00（午餐11:00–14:00）",
+  "name": "竹田頓物驛",
+  "price": "客家風味套餐380元起，住宿另計",
+  "sourceUrl": "https://woman.udn.com/woman/story/123162/9383511",
+  "tags": [
+   "遮蔭",
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "景點"
+ },
+ {
+  "area": "枋山鄉・台1線海豚灣旁",
+  "category": "咖啡廳",
+  "city": "屏東",
+  "desc": "恆春海景咖啡山男咖啡2026年4月開的枋山二店，台1線海景第一排，往墾丁台東途中的休息點。枋山鄉中山路三段61號（導航搜店名）。",
+  "hours": "平日11:00–18:00、週末10:00–18:00，最後點餐17:30（每月可能調整）",
+  "name": "山男咖啡枋山店",
+  "price": "美式120元、拿鐵140元、西西里160元、鬆餅180–200元",
+  "sourceUrl": "https://jasonslife.tw/sannan-cafe-fangshan/",
+  "tags": [
+   "好拍照",
+   "多人推薦"
+  ],
+  "type": "美食"
  }
 ]
