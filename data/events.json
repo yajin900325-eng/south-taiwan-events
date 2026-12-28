@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-27T08:33:28+08:00",
- "windowStart": "2026-12-27",
- "windowEnd": "2027-01-09",
+ "updatedAt": "2026-12-28T08:36:28+08:00",
+ "windowStart": "2026-12-28",
+ "windowEnd": "2027-01-10",
  "counts": {
-  "台中": 15,
+  "台中": 39,
   "彰化": 32,
   "南投": 20,
-  "雲林": 6,
-  "嘉義": 13,
-  "台南": 38,
-  "高雄": 54,
-  "屏東": 7
+  "雲林": 8,
+  "嘉義": 15,
+  "台南": 40,
+  "高雄": 51,
+  "屏東": 23
  },
  "sources": [
   {
    "name": "文化部 iCulture 全國藝文活動開放資料",
    "ok": true,
-   "fetched": 161
+   "fetched": 233
   },
   {
    "name": "人工查證種子 data/curated.json",
    "ok": true,
-   "fetched": 49
+   "fetched": 41
   }
  ],
  "events": [
@@ -52,7 +52,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/fantastic/",
@@ -90,7 +90,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://web3.nmns.edu.tw/Exhibits/114/2025earths-treasures/",
@@ -128,7 +128,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9370101,
     120.700722
@@ -167,7 +167,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.908225,
     120.681559
@@ -209,7 +209,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.794722,
     120.710611
@@ -251,7 +251,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9370101,
     120.700722
@@ -290,7 +290,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9807747,
     120.6918567
@@ -329,7 +329,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9370101,
     120.700722
@@ -368,7 +368,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.794722,
     120.710611
@@ -407,7 +407,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.794722,
     120.710611
@@ -446,7 +446,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.7919524,
     120.8613785
@@ -485,7 +485,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://epbooks.com.tw/ep-museum",
@@ -523,7 +523,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.949518,
     120.694397
@@ -564,7 +564,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.949518,
     120.694397
@@ -605,7 +605,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9807747,
     120.6918567
@@ -644,7 +644,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     24.0212391,
     121.1345879
@@ -683,7 +683,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=eb3f40469c1b4122b5f25dc09b3ae6f2",
@@ -719,7 +719,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Activity/Activity_More?id=b5177e51ea2a4f389854d4f3361ae78d",
@@ -755,7 +755,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.dadun.culture.taichung.gov.tw/Exhibition/ActiveDetail?g=AAD0001012",
@@ -793,7 +793,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.dadun.culture.taichung.gov.tw/MessagePublic/MessageDetail?MPID=MP00000832",
@@ -831,7 +831,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b964cb3ff31",
@@ -871,7 +871,7 @@
    ],
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -909,7 +909,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -947,7 +947,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -985,7 +985,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b9622897e39",
@@ -1023,7 +1023,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/62b96425d5e25",
@@ -1061,7 +1061,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/event/65a5df4f29d3c",
@@ -1099,7 +1099,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -1137,7 +1137,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -1175,7 +1175,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/",
@@ -1213,7 +1213,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100064371172026",
@@ -1251,7 +1251,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1289,7 +1289,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1327,7 +1327,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1365,7 +1365,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1403,7 +1403,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1441,7 +1441,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1479,7 +1479,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1517,7 +1517,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://stsp.nmp.gov.tw/",
@@ -1555,7 +1555,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -1596,7 +1596,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -1637,7 +1637,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -1673,7 +1673,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -1709,7 +1709,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ricecastle.com.tw/",
@@ -1745,7 +1745,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/19",
@@ -1783,7 +1783,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.timingjump.com.tw/",
@@ -1819,7 +1819,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.cfa101.org.tw/BusinessIntroduction?enid=32085F977C307ADE0DC454D74F05C4FE",
@@ -1855,7 +1855,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://house.chcg.gov.tw/huatan/00home/index4.asp",
@@ -1891,7 +1891,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.ork.org.tw/",
@@ -1927,7 +1927,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.lukang.gov.tw/",
@@ -1963,7 +1963,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.cchhmuseum.org/archive/index.php",
@@ -1999,7 +1999,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://viablog.okmall.tw/blogview.php?blogid=1667",
@@ -2035,7 +2035,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/35",
@@ -2071,7 +2071,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.bocach.gov.tw/subject/history/index.asp?act_id=4",
@@ -2109,7 +2109,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://cchhmuseum.org/archive/index.php",
@@ -2145,7 +2145,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.changhua.gov.tw/RowContent/140",
@@ -2181,7 +2181,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.bocach.gov.tw/cp.aspx?n=184",
@@ -2219,7 +2219,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -2255,7 +2255,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://tourism.chcg.gov.tw/AttractionsContent.aspx?id=30&chk=b11a2980-1154-43b4-be28-59c39fb6e8c2",
@@ -2291,7 +2291,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/wufigure/?fref=ts",
@@ -2327,7 +2327,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/tsc14.taisugar/",
@@ -2363,7 +2363,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "http://www.laiho.org.tw/",
@@ -2399,7 +2399,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://depoedu.org.tw/museum",
@@ -2435,7 +2435,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -2471,7 +2471,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -2507,7 +2507,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -2543,7 +2543,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=553372",
@@ -2579,7 +2579,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.ntcri.gov.tw/home/zh-tw/placec/16982",
@@ -2615,7 +2615,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.76803,
     120.355896
@@ -2654,7 +2654,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.625059,
     120.363422
@@ -2693,7 +2693,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.618911,
     120.26685
@@ -2732,7 +2732,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -2771,7 +2771,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.7832758,
     120.2982709
@@ -2814,7 +2814,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nwac.org.tw/tw/news-content/0378575Ae540",
@@ -2850,7 +2850,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.surpriselab.com.tw/thegreattipsy/",
@@ -2888,7 +2888,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -2924,7 +2924,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.8903798,
     120.4811207
@@ -2963,7 +2963,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.622671,
     120.289122
@@ -3002,7 +3002,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.6267591,
     120.2868723
@@ -3043,7 +3043,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.6578576,
     120.2828147
@@ -3084,728 +3084,13 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://xiaolin.khcc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "科學發展史/海報主題展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "左營區",
-   "address": "高雄市左營區博愛三路453號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T09:00",
-   "endDateTime": "2026-12-31T21:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "09:00",
-     "endTime": "21:00",
-     "venue": "高雄市立圖書館左新分館"
-    }
-   ],
-   "timeText": "09:00 開始",
-   "venue": "高雄市立圖書館左新分館",
-   "feeText": null,
-   "description": "海報展介紹科學發展史：物質、能(力.熱.光.電)、應用、生物與醫學..等。讓民眾到館藉由展覽了解阿基米德、牛頓、赫茲、孟德爾科學發展史的知識與由來。",
-   "organizer": "高雄市立圖書館總館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.6783295,
-    120.3046289
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "乘浪上港特展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "小港區",
-   "address": "高雄市小港區006鄰南星路2808號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T20:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "20:00",
-     "venue": "紅毛港文化園區"
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "紅毛港文化園區",
-   "feeText": "優惠票+49;團體優待票+79;全票+99",
-   "description": "展示館透過充滿創意的展示手法與體驗設計，讓來到紅毛港園區參訪的鄉親和遊客能夠在此緬懷先民胼手胝足的開創精神，並穿梭時空體會從純樸年代發展到現今的海洋生活各類風貌。",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.5553185,
-    120.3608455
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "紅毛港舊物件展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "小港區",
-   "address": "高雄市小港區006鄰南星路2808號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T20:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "20:00",
-     "venue": "紅毛港文化園區"
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "紅毛港文化園區",
-   "feeText": "優惠票+49;優待票+79;全票+99",
-   "description": "紅毛港舊物件展收集紅毛港居民未遷村前息息相關生活用品，藉由展示這些老舊物件追尋紅毛港前人的生活點滴。",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.5553185,
-    120.3608455
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "歷史建築旗山車站–糖鐵故事館常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "旗山區",
-   "address": "高雄市旗山區007鄰中山路1號",
-   "category": "地方特色",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T19:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "19:00",
-     "venue": "旗山車站(原旗山驛)"
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "旗山車站(原旗山驛)",
-   "feeText": "--+30",
-   "description": "「旗山車站-糖鐵故事館」漫步在旗山老街，一座青藍色的八角式屋頂的童話屋矗立在街道的底部。旗山車站，糖業鐵路-旗尾線最重要的站點，高雄內山九區的門戶，日治時代擔負起糖、甘蔗、香蕉等產業的運輸重任，支撐起屬於旗山最黃金的風華年代，2005年登錄為歷史建築，2016年以糖鐵故事館的面貌",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.8846224,
-    120.4819792
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "「解密哨船頭」歴史展覽",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鼓山區",
-   "address": "高雄市鼓山區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "鼓山區（高雄市）="
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "鼓山區（高雄市）=",
-   "feeText": null,
-   "description": "2018年高雄市政府透過「再造歷史現場–興濱計畫」，搬遷阻隔英國領事館與港灣長達33年的安檢所，使得水岸周邊歷史場域能延伸至港邊，融入市民生活，並且策畫「解密哨船頭」歴史展覽，藉由歷史描述、老照片、模型、影片等展示，讓民眾親臨歷史場景，一窺數百年來哨船頭的蛻變，具有絕佳景觀視野的",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "雄鎮北門常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鼓山區",
-   "address": "高雄市鼓山區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "鼓山區（高雄市）="
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "鼓山區（高雄市）=",
-   "feeText": null,
-   "description": "雄鎮北門自1876年完工以來，歷經軍事、鐵道部職工休閒場所、高雄港務單位工作及信號塔台等用途，古蹟輪廓隱沒於私人占用建物與廢棄宿舍間，甚為可惜。高雄市政府自2004年起努力溝通協調，陸續拆除古蹟周邊與景觀不相融之建物。迄2016年獲文化部經費支持進行興濱計畫，終於等到古蹟修復工程",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "解鎖！北號誌樓常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鼓山區",
-   "address": "高雄市鼓山區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "鼓山區（高雄市）="
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "鼓山區（高雄市）=",
-   "feeText": null,
-   "description": "高雄港站北號誌樓是目前全國唯一完整保存號誌樓建築及聯鎖裝置、聯動鐵管、轉轍器等設施的號誌樓。睽違14年的北號誌樓，111年修復完工啟用，以經典設計重現的型態展示百年前的鐵道聯鎖技術。 北號誌樓的核心號誌樓最核心、也最複雜的機能就是達成「號誌與號誌」、「號誌與道岔」、「道岔與道岔」",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "鳳鼻頭考古遺址常態展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "林園區",
-   "address": "高雄市林園區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "17:00",
-     "venue": "林園區（高雄市）="
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "林園區（高雄市）=",
-   "feeText": null,
-   "description": "高雄林園鳳鼻頭遺址為全台十一處國定遺址之一，豐厚的多文化層堆積完整展現南部史前文化的演變歷程；2021年文化部委託高市府設置「鳳鼻頭考古教育館」擔負鳳鼻頭遺址教育的推廣基地，歷經近一年多的籌劃建置，112年2月24日起開放民眾參觀。展場空間結合遺址影音資訊說明及出土文物展示，藉以",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "原頂林仔邊警察官吏派出所常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "林園區",
-   "address": "高雄市林園區002鄰福興街97號",
-   "category": "地方特色",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "17:00",
-     "venue": "原頂林仔邊警察官吏派出所"
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "原頂林仔邊警察官吏派出所",
-   "feeText": null,
-   "description": "原頂林仔邊警察官吏派出所展示林園歷史、產業及生活等樣貌，呈現林園文化內涵及特色，讓參訪民眾瞭解林園的各個面貌，達文化教育效益。展示內容說明如下： A區：本歷史建築發展歷程：包含老屋故事、日治時期警察制度及老照片展示。 B區：林園區導覽：以林園區大地圖介紹文化景點、重要信仰中心、產",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.5047336,
-    120.3948189
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "「黃埔新村展示館」歷史文物展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鳳山區",
-   "address": "高雄市鳳山區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T12:00",
-   "endDateTime": "2026-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "12:00",
-     "endTime": "17:00",
-     "venue": "鳳山區（高雄市）="
-    }
-   ],
-   "timeText": "12:00 開始",
-   "venue": "鳳山區（高雄市）=",
-   "feeText": null,
-   "description": "黃埔新村為台灣第一代眷村，因其建築特色及重要歷史背景，自2003年由高雄市政府登錄為文化景觀，全村完整保留。 「眷村」概指20世紀中葉，從大陸遷徙來臺的軍眷們居住以及後續發展的聚落，眷村文化更是紀敘臺灣移民史及多元族群象徵的重要成分。 因此「黃埔新村展示館」將臺灣眷村的文史脈絡，",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "歷史建築九曲堂泰芳商會鳳梨罐詰工場 (臺灣鳳梨工場)常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "大樹區",
-   "address": "高雄市大樹區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T12:00",
-   "endDateTime": "2026-12-31T17:30",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "12:00",
-     "endTime": "17:30",
-     "venue": "大樹區（高雄市）="
-    }
-   ],
-   "timeText": "12:00 開始",
-   "venue": "大樹區（高雄市）=",
-   "feeText": null,
-   "description": "大樹地區因為地理環境及氣侯條件適合鳳梨生長，成為鳳梨主要產區，先後曾有11家鳳梨罐頭工廠，而九曲堂因鐵路縱貫線設站以便於運輸，目前只剩泰芳商會第三、四工廠三棟建物，是全台唯一僅存日據時期的鳳梨產業建築，文化局歷經兩年修復工程，｢臺灣鳳梨工場｣於107年8月18日開放啟用。 臺灣鳳",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "POP! POP! POP!流行音樂互動展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區17鄰真愛路1號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "高雄流行音樂中心"
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "高雄流行音樂中心",
-   "feeText": "敬老及里民票+99;學生及團體票+149;全票+199",
-   "description": "111年3月1日「POP! POP! POP!流行音樂互動展」於高流中心音浪塔開展，透過「全民策展」與「南方在地」2大概念出發，共設7大展區，分別為從後台出發、好歌共鳴、樂音流域、走入發聲現場、走入流行影像、在地音樂能量、及美麗島旋律，更與知名鐵三角合作，提供最好的聲音品質。 展",
-   "organizer": "高雄市政府、高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "藍寶石大歌廳《秀場傳奇》故事展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區17鄰真愛路1號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:30",
-   "endDateTime": "2026-12-31T17:50",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:30",
-     "endTime": "17:50",
-     "venue": "高雄流行音樂中心"
-    }
-   ],
-   "timeText": "10:30 開始",
-   "venue": "高雄流行音樂中心",
-   "feeText": "敬老及里民票+88;學生及團體票+128;全票+168",
-   "description": "— ❋ 藍寶石大歌廳《秀場傳奇》故事展 ❋ — —— 𝘿𝘼𝙉𝘾𝙀 𝙁𝙊𝙍 𝙔𝙊𝙐 𝄪 𝙎𝙄𝙉𝙂 𝙁𝙊𝙍 𝙔𝙊𝙐 —— ⊹ 展覽亮點 ⊹ 2 大展區：回到一個群星匯聚，五光十色的藍寶石大歌廳。 8 組深度訪談：從台前藝人、幕後工作者，再到文史工作者，一窺歌舞廳風華。 11 套經典秀",
-   "organizer": "高雄流行音樂中心",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "《謎知的冒險─開箱百年前的量水黑科技》量水器室特展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鼓山區",
-   "address": "高雄市鼓山區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "鼓山區（高雄市）="
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "鼓山區（高雄市）=",
-   "feeText": null,
-   "description": "打狗水道淨水池量水器室於114年2月修復，11月完成佈展，首度開放百年量水器室現地參觀，結合修復成果、LINE互動導覽及文資網線上特展，引導民眾認識打狗自來水道工程智慧，提升文化資產保存與水資源教育推廣成效。",
-   "organizer": "高雄市政府文化局",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://heritage.kcg.gov.tw/KhccHeritageWebSite/ArticleManager/AssetsShowDetail/85380aba-040a-41b2-b",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "市定古蹟鳳儀書院常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鳳山區",
-   "address": "高雄市鳳山區013鄰鳳明街62號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:30",
-   "endDateTime": "2026-12-31T18:30",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:30",
-     "endTime": "18:30",
-     "venue": "鳳儀書院"
-    }
-   ],
-   "timeText": "10:30 開始",
-   "venue": "鳳儀書院",
-   "feeText": "優惠票+25;優待票+39;全票+66",
-   "description": "鳳儀書院是台灣現存書院中年代最早，且規模完整與最大之書院，創建年代於清嘉慶19年(1814)。日治時期，台灣總督府大力推廣新式教育體制，書院因而日漸沒落，屋舍逐年殘破。戰後，屋舍相繼被租佔戶所用，書院格局嚴重受破壞。 文化局於民國96年發包整修，於102年10月修復完成，著手進行",
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.6271266,
-    120.3589718
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "《畫雄影：港都扛棒仔》特展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區4鄰河西路10號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T13:30",
-   "endDateTime": "2026-12-31T21:30",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "13:30",
-     "endTime": "21:30",
-     "venue": "高雄市電影館"
-    }
-   ],
-   "timeText": "13:30 開始",
-   "venue": "高雄市電影館",
-   "feeText": null,
-   "description": "在數位娛樂尚未普及的年代，電影曾是大眾最重要的娛樂形式。戲院林立，百家爭鳴，觀眾絡繹不絕。為了吸引群眾進場，片商與戲院特別聘請專業畫師創作各式各樣的海報與手繪看板。這些作品色彩鮮明、構圖誇張，往往在觀眾尚未踏入戲院之前，就已經引發對電影劇情的無限想像。 當時街頭的廣告看板不只是宣",
-   "organizer": "高雄市電影館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.622671,
-    120.289122
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "舊打狗驛故事館常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鼓山區",
-   "address": "高雄市鼓山區鼓山一路32號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "舊打狗驛故事館"
-    }
-   ],
-   "timeText": "10:00 開始",
-   "venue": "舊打狗驛故事館",
-   "feeText": null,
-   "description": "打狗鐵道故事館為台鐵高雄港車站轉變而來，目前館內保留了許多珍貴的鐵道文化資產，並將1960-70年代鐵道貨運全盛時期的氛圍，原汁原味保存展示，提供參觀者豐富的時空體驗。2017年9月輕軌哈瑪星站通車，10月1日起本館更名為舊打狗驛故事館。",
-   "organizer": "高雄市立歷史博物館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.621913,
-    120.275732
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "南國故鄉：柯旗化故居常設展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "新興區",
-   "address": "高雄市新興區",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T13:00",
-   "endDateTime": "2026-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "13:00",
-     "endTime": "17:00",
-     "venue": "新興區（高雄市）="
-    }
-   ],
-   "timeText": "13:00 開始",
-   "venue": "新興區（高雄市）=",
-   "feeText": null,
-   "description": "為紀念已故柯旗化先生的貢獻，以其故居轉化為展示空間，部分家具陳設保留當時生活場景，搭配書信、照片等相關文物展示；並以柯旗化先生經歷為切入點，以情境互動裝置設計，帶出白色恐怖與高雄人權運動的時代背景，期望呈現台灣民主進程，並紀念這位及英文文法家、作家與政治受難者等多重身分於一身的先",
-   "organizer": "高雄市立歷史博物館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
-  },
-  {
-   "title": "鳳邑雙城記線上展",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區019鄰中正四路272號",
-   "category": "展覽",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T09:00",
-   "endDateTime": "2026-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2026-01-01",
-     "startTime": "09:00",
-     "endTime": "17:00",
-     "venue": "高雄市立歷史博物館"
-    }
-   ],
-   "timeText": "09:00 開始",
-   "venue": "高雄市立歷史博物館",
-   "feeText": null,
-   "description": "清治臺灣鳳山縣，曾經有過兩個縣治，一新一舊。這在臺灣歷史上絕無僅有，而且對後來高雄的歷史發展也影響深遠。 鳳山縣舊城和新城之形成除了地方上民變動亂，也跟統治者與人民對縣城應該側重何種功能有關。究竟應該落腳於有利於海防的左營舊城，還是要選擇經濟重心的下埤頭，兩種看法相持百餘年。最終",
-   "organizer": "高雄市立歷史博物館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": [
-    22.6267591,
-    120.2868723
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ],
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
@@ -3835,7 +3120,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/share/p/1CAKRmn7MY/",
@@ -3873,7 +3158,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://culture.bocach.gov.tw/portfolio/",
@@ -3909,7 +3194,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yunlin.puppet",
@@ -3945,7 +3230,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yunlin.puppet",
@@ -3981,7 +3266,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.561674,
     120.306998
@@ -4022,7 +3307,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.6544722,
     120.275386
@@ -4063,7 +3348,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.626715,
     120.281874
@@ -4104,7 +3389,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://reurl.cc/NN3MQk",
@@ -4142,7 +3427,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4173,7 +3458,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
@@ -4211,7 +3496,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4247,7 +3532,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9511431,
     120.9306649
@@ -4290,7 +3575,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9807747,
     120.6918567
@@ -4329,7 +3614,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://tcsac.taichung.gov.tw/Exhibition/Exhibition_More?id=dea331196992437eb9b4577094aefe43",
@@ -4365,7 +3650,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4401,7 +3686,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.south.taichung.gov.tw/2412362/post",
@@ -4437,7 +3722,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9511431,
     120.9306649
@@ -4478,7 +3763,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     23.9791596,
     120.6926463
@@ -4517,7 +3802,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.6566968,
     120.2865511
@@ -4558,7 +3843,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4594,7 +3879,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
@@ -4630,9 +3915,48 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "新手村 節目",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2026-11-06",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-11-06T12:00",
+   "endDateTime": "2026-12-31T12:00",
+   "sessions": [
+    {
+     "date": "2026-11-06",
+     "startTime": "12:00",
+     "endTime": "12:00",
+     "venue": "臺中國家歌劇院中劇院"
+    }
+   ],
+   "timeText": "12:00 開始",
+   "venue": "臺中國家歌劇院中劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2039242432009113601",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
   },
   {
    "category": "燈飾",
@@ -4662,7 +3986,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4694,7 +4018,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4725,7 +4049,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/tipcp.tw",
@@ -4762,7 +4086,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4794,7 +4118,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4825,7 +4149,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4856,7 +4180,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -4888,7 +4212,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4917,7 +4241,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4948,7 +4272,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100067193526955",
@@ -4986,7 +4310,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/profile.php?id=100064506377025",
@@ -5024,7 +4348,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/PuyanLibrary",
@@ -5062,7 +4386,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.facebook.com/yuanlinlibrary",
@@ -5071,37 +4395,6 @@
    "tags": [
     "室內"
    ],
-   "openDaysNote": null
-  },
-  {
-   "title": "2026第30屆桃城美展",
-   "city": "嘉義",
-   "category": "展覽",
-   "startDate": "2026-12-03",
-   "endDate": "2026-12-27",
-   "timeText": null,
-   "venue": "嘉義文化創意產業園區",
-   "feeText": "免費",
-   "description": "藝術創作者以不同媒材、攝影與雕塑探索生活與自然，12/27最後一天。",
-   "tags": [
-    "室內"
-   ],
-   "sourceName": "wekengo.tw",
-   "sourceUrl": "https://www.wekengo.tw/city/chiayi/weekend?when=all",
-   "sourceKind": "info",
-   "isPier2": false,
-   "county": null,
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
    "openDaysNote": null
   },
   {
@@ -5131,7 +4424,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5162,7 +4455,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -5194,7 +4487,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5225,7 +4518,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -5256,7 +4549,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5287,7 +4580,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5323,7 +4616,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5355,7 +4648,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5384,7 +4677,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -5416,122 +4709,92 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
   {
-   "title": "高雄聖誕生活節・聖誕黃金週演唱會與市集",
-   "city": "高雄",
-   "category": "音樂",
-   "startDate": "2026-12-19",
-   "endDate": "2026-12-27",
-   "timeText": "演唱會晚間演出；市集平日17:00-21:30、週末14:30開始（12/25市集不營業）",
-   "venue": "高雄中央公園",
-   "feeText": null,
-   "description": "32組歌手樂團接力，12/24滅火器、12/26 ABAO阿爆、12/27美秀集團；百攤聖誕市集。",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "sourceName": "businessweekly.com.tw",
-   "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3023609",
-   "sourceKind": "info",
-   "isPier2": false,
-   "lineup": [
-    "滅火器",
-    "美秀集團",
-    "ABAO阿爆",
-    "宇宙人",
-    "Tizzy Bac",
-    "拍謝少年",
-    "許富凱",
-    "Gummy B",
-    "等32組"
-   ],
-   "schedule": [
-    "12/21（一）17:50 DJ MR. GIN、19:10 馬克SAVAGE.M、20:30 李英宏",
-    "12/22（二）17:50 邱淑蟬、19:10 吳汶芳、20:30 Tizzy Bac",
-    "12/23（三）18:10 粗大Band、19:20 無妄合作社、20:30 宇宙人",
-    "12/24（四）18:10 拍謝少年、19:20 PiA吳蓓雅、20:30 滅火器",
-    "12/25（五）聖誕節限定活動（無演唱會）",
-    "12/26（六）15:50 逆行後室、17:00 INFERNAL CHAOS、18:10 漂流出口、19:20 大象體操、20:30 ABAO阿爆",
-    "12/27（日）15:50 蕨鳴子、17:00 等阮返來、18:10 羊駝小姐、19:20 公館青少年、20:30 美秀集團"
-   ],
-   "county": "高雄市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "title": "森之市「森誕小村」聖誕市集",
+   "title": "2027龍崎光節：空山祭《山息共鳴》",
    "city": "台南",
-   "category": "市集",
-   "startDate": "2026-12-24",
-   "endDate": "2026-12-27",
-   "timeText": "每日14:00-20:00",
-   "venue": "水交社文化園區戶外園區",
-   "feeText": "免費入場",
-   "description": "超過300組品牌與創作者，設計選物、手作、咖啡甜點與聖誕燈飾。",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "sourceName": "lantis.tw",
-   "sourceUrl": "https://lantis.tw/tainan-mori-christmas-village-2026/",
-   "sourceKind": "info",
-   "isPier2": false,
    "county": "臺南市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
+   "district": "龍崎區",
+   "address": "臺南市龍崎區崎頂里新市子49號",
+   "category": "燈飾",
+   "startDate": "2026-12-19",
+   "endDate": "2027-02-14",
+   "startDateTime": "2026-12-19T18:00",
+   "endDateTime": "2027-02-14T21:20",
+   "sessions": [
+    {
+     "date": "2026-12-19",
+     "startTime": "18:00",
+     "endTime": "21:20",
+     "venue": "臺南市龍崎區虎形山公園"
+    }
+   ],
+   "timeText": "18:00 開始",
+   "venue": "臺南市龍崎區虎形山公園",
+   "feeText": null,
+   "description": null,
    "organizer": null,
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.964720477089752,
+    120.35983632656705
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2119633545334366208",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
    "openDaysNote": null
   },
   {
-   "category": "市集",
-   "city": "台中",
-   "description": "聖誕村市集25至30攤，12/25有Ugly Sweater Party，串聯勤美術館、誠品與草悟道光之道。",
-   "endDate": "2026-12-27",
-   "feeText": "免費入場",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://content.talmudhotel.com.tw/9836/",
-   "startDate": "2026-12-25",
-   "tags": [
-    "傍晚",
-    "好拍照"
+   "title": "2027龍崎光節：空山祭《山息共鳴》無限卡及無限卡組",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "龍崎區",
+   "address": "臺南市龍崎區崎頂里新市子49號",
+   "category": "燈飾",
+   "startDate": "2026-12-19",
+   "endDate": "2027-02-14",
+   "startDateTime": "2026-12-19T18:00",
+   "endDateTime": "2027-02-14T21:20",
+   "sessions": [
+    {
+     "date": "2026-12-19",
+     "startTime": "18:00",
+     "endTime": "21:20",
+     "venue": "臺南市龍崎區虎形山公園"
+    }
    ],
-   "timeText": "15:00–22:00",
-   "title": "勤美草悟聖誕村市集",
-   "venue": "PARK2草悟廣場",
-   "county": "臺中市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
+   "timeText": "18:00 開始",
+   "venue": "臺南市龍崎區虎形山公園",
+   "feeText": null,
+   "description": null,
    "organizer": null,
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.964720477089752,
+    120.35983632656705
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2119963012313812993",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚",
+    "好拍照"
+   ],
    "openDaysNote": null
   },
   {
@@ -5561,79 +4824,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "title": "小日市集冬日祭典",
-   "city": "嘉義",
-   "category": "市集",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-27",
-   "timeText": "首日13:00開始，每日時段未公布",
-   "venue": "遠東百貨嘉義店陽光廣場",
-   "feeText": null,
-   "description": "冬季生活風格、特色品牌與節慶購物主題市集。",
-   "tags": [],
-   "sourceName": "udn.com",
-   "sourceUrl": "https://udn.com/news/story/124378/9918483?from=searchresult",
-   "sourceKind": "info",
-   "isPier2": false,
-   "county": null,
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "高雄",
-   "description": "17公尺粉紅聖誕樹旁有15組藝人免費演出。",
-   "endDate": "2026-12-27",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "gliserland.com",
-   "sourceUrl": "https://www.gliserland.com/2026-%e9%ab%98%e9%9b%84-%e8%81%96%e8%aa%95%e7%af%80-%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c%e4%b8%ad%e5%a4%ae%e5%85%ac%e5%9c%92%e8%81%96%e8%aa%95%e7%94%9f%e6%b4%bb%e7%af%80%e3%80%81%e9%ab%98/",
-   "startDate": "2026-12-25",
-   "tags": [
-    "好拍照"
-   ],
-   "timeText": null,
-   "title": "2026高流聖誕趴 KMC XMAS",
-   "venue": "高雄流行音樂中心",
-   "lineup": [
-    "麋先生MIXER",
-    "洪佩瑜",
-    "鼓鼓呂思緯",
-    "魏嘉瑩",
-    "小男孩樂團",
-    "babyMINT",
-    "等15組"
-   ],
-   "schedule": [
-    "12/25（五）16:00 Juice Boy、17:00 someshiit山姆、18:00 FunkyMo、19:00 巴大雄、20:00 麋先生",
-    "12/26（六）16:00 babyMINT、17:00 Sabrina胡恂舞、18:00 打倒三明治、19:00 小男孩樂團、20:00 洪佩瑜",
-    "12/27（日）16:00 鄒序、17:00 西屯純愛組、18:00 魏嘉瑩、19:00 hue、20:00 鼓鼓呂思緯"
-   ],
-   "county": "高雄市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5664,40 +4855,134 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
   {
-   "title": "衛武營黃昏市集－遇見冬日「聖誕夢」",
+   "title": "為愛而生",
    "city": "高雄",
-   "category": "市集",
-   "startDate": "2026-12-25",
-   "endDate": "2026-12-27",
-   "timeText": null,
-   "venue": "衛武營國家藝術文化中心",
-   "feeText": null,
-   "description": "冬季童話小鎮主題，藝術裝置、特色品牌、手作與節慶美食。",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "sourceName": "gliserland.com",
-   "sourceUrl": "https://www.gliserland.com/12-25%e3%80%8112-26%e3%80%8112-27-%e9%ab%98%e9%9b%84%e9%80%b1%e6%9c%ab%e6%b4%bb%e5%8b%95%e6%8e%a8%e8%96%a6%ef%bd%9c2026%e9%ab%98%e9%9b%84%e8%81%96%e8%aa%95%e7%94%9f%e6%b4%bb%e7%af%80%e3%80%81%e9%ab%98/",
-   "sourceKind": "info",
-   "isPier2": false,
    "county": "高雄市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2026-12-28",
+   "endDate": "2026-12-28",
+   "startDateTime": "2026-12-28T19:30",
+   "endDateTime": "2026-12-28T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-28",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
    "organizer": null,
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2104822363661111297",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026許志瑜鋼琴獨奏會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2026-12-28",
+   "endDate": "2026-12-28",
+   "startDateTime": "2026-12-28T19:30",
+   "endDateTime": "2026-12-28T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-28",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2108030035545325569",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "烈焰與幻影 – 黃佳瑩鋼琴獨奏會",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2026-12-29",
+   "endDate": "2026-12-29",
+   "startDateTime": "2026-12-29T19:00",
+   "endDateTime": "2026-12-29T20:30",
+   "sessions": [
+    {
+     "date": "2026-12-29",
+     "startTime": "19:00",
+     "endTime": "20:30",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "19:00 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125781856103006209",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -5707,13 +4992,13 @@
    "district": null,
    "address": "臺中市40453 臺中市北區館前路一號",
    "category": "展覽",
-   "startDate": "2026-12-27",
+   "startDate": "2026-12-29",
    "endDate": "2028-12-31",
-   "startDateTime": "2026-12-27T09:00",
+   "startDateTime": "2026-12-29T09:00",
    "endDateTime": "2028-12-31T17:00",
    "sessions": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-29",
      "startTime": "09:00",
      "endTime": "17:00",
      "venue": "人類文化廳二樓"
@@ -5727,7 +5012,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     24.157234,
     120.66606
@@ -5740,71 +5025,206 @@
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
-   "category": "音樂",
-   "city": "嘉義",
-   "description": "嘉義愛樂管弦樂團演出的新年音樂會。",
-   "endDate": "2026-12-27",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "linego.me",
-   "sourceUrl": "https://www.linego.me/news/6795",
-   "startDate": "2026-12-27",
-   "tags": [
-    "室內",
-    "傍晚"
-   ],
-   "timeText": "晚上",
-   "title": "2027嘉義新年音樂會",
-   "venue": "嘉義縣表演藝術中心",
-   "county": null,
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "title": "「拾」品樂十週年音樂會",
+   "title": "《被遺忘的浪漫：新世界》2026 蔡宗言小提琴演奏會",
    "city": "高雄",
    "county": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區河西路99號",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
    "category": "音樂",
-   "startDate": "2026-12-27",
-   "endDate": "2026-12-27",
-   "startDateTime": "2026-12-27T19:00",
-   "endDateTime": "2026-12-27T21:00",
+   "startDate": "2026-12-29",
+   "endDate": "2026-12-29",
+   "startDateTime": "2026-12-29T19:30",
+   "endDateTime": "2026-12-29T21:30",
    "sessions": [
     {
-     "date": "2026-12-27",
-     "startTime": "19:00",
-     "endTime": "21:00",
-     "venue": "高雄市音樂館演奏廳"
+     "date": "2026-12-29",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心表演廳"
     }
    ],
-   "timeText": "19:00 開始",
-   "venue": "高雄市音樂館演奏廳",
-   "feeText": "500",
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
    "description": null,
    "organizer": null,
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2101997879263174657",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "音樂方程式",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2026-12-30",
+   "endDate": "2026-12-30",
+   "startDateTime": "2026-12-30T19:30",
+   "endDateTime": "2026-12-30T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-30",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2105917797508464641",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2026-12-30",
+   "endDate": "2026-12-30",
+   "startDateTime": "2026-12-30T19:00",
+   "endDateTime": "2026-12-30T19:50",
+   "sessions": [
+    {
+     "date": "2026-12-30",
+     "startTime": "19:00",
+     "endTime": "19:50",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "19:00 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "老歌神韻風華再現音樂會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2026-12-30",
+   "endDate": "2026-12-30",
+   "startDateTime": "2026-12-30T19:30",
+   "endDateTime": "2026-12-30T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-30",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2105958106013474816",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "《從詩到歌：男高音的聲音旅程》",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區河西路99號",
+   "category": "音樂",
+   "startDate": "2026-12-30",
+   "endDate": "2026-12-30",
+   "startDateTime": "2026-12-30T19:30",
+   "endDateTime": "2026-12-30T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-30",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "高雄市音樂館"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "高雄市音樂館",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.6276246,
     120.2868631
    ],
    "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
+   "sourceUrl": "https://www.opentix.life/program/2118601205040037889",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
@@ -5848,7 +5268,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5880,7 +5300,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5919,8 +5339,90 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "2026 NTT歲末音樂會《那麼派—動靜皆宜樂舞派對》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-31T19:30",
+   "endDateTime": "2026-12-31T21:45",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "startTime": "19:30",
+     "endTime": "21:45",
+     "venue": "臺中國家歌劇院大劇院"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院大劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2100846261949403137",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "夏舞璀璨 舞耀貳拾",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區學士路98號",
+   "category": "其他",
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-31T19:30",
+   "endDateTime": "2026-12-31T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "臺中市中山堂"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中市中山堂",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.155298,
+    120.682756
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2075136958149140481",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -5950,7 +5452,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -5999,7 +5501,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6050,7 +5552,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6082,8 +5584,88 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-31T15:00",
+   "endDateTime": "2026-12-31T15:50",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "startTime": "15:00",
+     "endTime": "15:50",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-31T19:00",
+   "endDateTime": "2026-12-31T19:50",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "startTime": "19:00",
+     "endTime": "19:50",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "19:00 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -6121,7 +5703,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6160,7 +5742,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6201,7 +5783,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6241,7 +5823,7 @@
    "organizer": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6288,7 +5870,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6319,7 +5901,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6350,8 +5932,50 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "2026 陳品任低音提琴獨奏會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2026-12-31",
+   "endDate": "2026-12-31",
+   "startDateTime": "2026-12-31T19:30",
+   "endDateTime": "2026-12-31T21:30",
+   "sessions": [
+    {
+     "date": "2026-12-31",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2072980781115437057",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -6381,7 +6005,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6412,7 +6036,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -6453,7 +6077,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
@@ -6489,7 +6113,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6520,13 +6144,175 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027寶寶互動劇場：《聲音長出來了》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市民生路4-17號",
+   "category": "親子",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-01",
+   "startDateTime": "2027-01-01T14:00",
+   "endDateTime": "2027-01-01T14:40",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "14:00",
+     "endTime": "14:40",
+     "venue": "屏東演藝廳音樂廳"
+    }
+   ],
+   "timeText": "14:00 開始",
+   "venue": "屏東演藝廳音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6633696,
+    120.5061328
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2117856354799542273",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027寶寶互動劇場：《聲音長出來了》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市民生路4-17號",
+   "category": "親子",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-01",
+   "startDateTime": "2027-01-01T16:00",
+   "endDateTime": "2027-01-01T16:40",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "16:00",
+     "endTime": "16:40",
+     "venue": "屏東演藝廳音樂廳"
+    }
+   ],
+   "timeText": "16:00 開始",
+   "venue": "屏東演藝廳音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6633696,
+    120.5061328
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2117856354799542273",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-01",
+   "startDateTime": "2027-01-01T15:00",
+   "endDateTime": "2027-01-01T15:50",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "15:00",
+     "endTime": "15:50",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-01",
+   "startDateTime": "2027-01-01T17:30",
+   "endDateTime": "2027-01-01T18:20",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "17:30",
+     "endTime": "18:20",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "17:30 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -6554,7 +6340,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -6585,8 +6371,49 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
+   "openDaysNote": null
+  },
+  {
+   "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-01",
+   "startDateTime": "2027-01-01T14:30",
+   "endDateTime": "2027-01-01T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-01",
+     "startTime": "14:30",
+     "endTime": "16:30",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2085334193336229889",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
    "openDaysNote": null
   },
   {
@@ -6616,13 +6443,176 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "巔峰重逢 柴一與貝九",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T14:30",
+   "endDateTime": "2027-01-02T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "14:30",
+     "endTime": "16:30",
+     "venue": "臺中國家歌劇院大劇院"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "臺中國家歌劇院大劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2082346375042473985",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "陣頭劇場《守破離》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T16:00",
+   "endDateTime": "2027-01-02T17:00",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "16:00",
+     "endTime": "17:00",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "16:00 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125767392604741633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "陣頭劇場《守破離》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:30",
+   "endDateTime": "2027-01-02T20:30",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30",
+     "endTime": "20:30",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125767392604741633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "親子公益音樂劇《部落英雄 大冒險2.0》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "親子",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:00",
+   "endDateTime": "2027-01-02T21:00",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:00",
+     "endTime": "21:00",
+     "venue": "臺中國家歌劇院中劇院"
+    }
+   ],
+   "timeText": "19:00 開始",
+   "venue": "臺中國家歌劇院中劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2099712528911405057",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -6652,7 +6642,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.986726,
     120.196627
@@ -6663,6 +6653,696 @@
    "isPier2": false,
    "tags": [],
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T15:00",
+   "endDateTime": "2027-01-02T15:50",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "15:00",
+     "endTime": "15:50",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T17:30",
+   "endDateTime": "2027-01-02T18:20",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "17:30",
+     "endTime": "18:20",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "17:30 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:30",
+   "endDateTime": "2027-01-02T20:20",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30",
+     "endTime": "20:20",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "《鋒劍．吞六國》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市民生路4-17號",
+   "category": "其他",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:30",
+   "endDateTime": "2027-01-02T21:00",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30",
+     "endTime": "21:00",
+     "venue": "屏東演藝廳實驗劇場"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "屏東演藝廳實驗劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6633696,
+    120.5061328
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2118632825987301377",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區河西路99號",
+   "category": "音樂",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:30",
+   "endDateTime": "2027-01-02T21:30",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "高雄市音樂館"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "高雄市音樂館",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6276246,
+    120.2868631
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2108010089152028673",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "【奧影流光】高雄之音管樂團第54場定期音樂會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:30",
+   "endDateTime": "2027-01-02T21:00",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30",
+     "endTime": "21:00",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2108036054516785153",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "福爾摩沙指揮選粹系列II-脈動Pulse",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區光遠路161號",
+   "category": "音樂",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-02",
+   "startDateTime": "2027-01-02T19:30",
+   "endDateTime": "2027-01-02T21:30",
+   "sessions": [
+    {
+     "date": "2027-01-02",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "大東文化藝術中心"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "大東文化藝術中心",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6247642,
+    120.3634355
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2110639893261393921",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T14:30",
+   "endDateTime": "2027-01-03T16:50",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "14:30",
+     "endTime": "16:50",
+     "venue": "臺中國家歌劇院大劇院"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "臺中國家歌劇院大劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2099675200914427904",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "It’s Musical Time",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區學士路98號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T15:00",
+   "endDateTime": "2027-01-03T16:40",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "15:00",
+     "endTime": "16:40",
+     "venue": "臺中市中山堂"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "臺中市中山堂",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.155298,
+    120.682756
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2113186316375109633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "陣頭劇場《守破離》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T10:30",
+   "endDateTime": "2027-01-03T11:30",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "10:30",
+     "endTime": "11:30",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "10:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125767392604741633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "陣頭劇場《守破離》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T13:00",
+   "endDateTime": "2027-01-03T14:00",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "13:00",
+     "endTime": "14:00",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "13:00 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125767392604741633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "陣頭劇場《守破離》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T16:00",
+   "endDateTime": "2027-01-03T17:00",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "16:00",
+     "endTime": "17:00",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "16:00 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125767392604741633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "陣頭劇場《守破離》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T19:30",
+   "endDateTime": "2027-01-03T20:30",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "19:30",
+     "endTime": "20:30",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125767392604741633",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "親子公益音樂劇《部落英雄 大冒險2.0》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "親子",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T14:30",
+   "endDateTime": "2027-01-03T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "14:30",
+     "endTime": "16:30",
+     "venue": "臺中國家歌劇院中劇院"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "臺中國家歌劇院中劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2099712528911405057",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T15:00",
+   "endDateTime": "2027-01-03T15:50",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "15:00",
+     "endTime": "15:50",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
+   "category": "其他",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T17:30",
+   "endDateTime": "2027-01-03T18:20",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "17:30",
+     "endTime": "18:20",
+     "venue": "屏東縣民公園大草原區"
+    }
+   ],
+   "timeText": "17:30 開始",
+   "venue": "屏東縣民公園大草原區",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.65773276620858,
+    120.49561502373288
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "台灣獨奏家交響樂團－2027新年音樂會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-03",
+   "endDate": "2027-01-03",
+   "startDateTime": "2027-01-03T14:30",
+   "endDateTime": "2027-01-03T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": "14:30",
+     "endTime": "16:30",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2101892767593082880",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
   },
   {
    "title": "希望盛典・新・英雄再現",
@@ -6691,13 +7371,387 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.624172,
     120.3422105
    ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "《共響》2027欣築樂系統 × 校際直笛合奏團聯合音樂會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-06",
+   "endDate": "2027-01-06",
+   "startDateTime": "2027-01-06T19:00",
+   "endDateTime": "2027-01-06T20:30",
+   "sessions": [
+    {
+     "date": "2027-01-06",
+     "startTime": "19:00",
+     "endTime": "20:30",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "19:00 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2132385576023711745",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "【2027衛武營小時光】相聲失控《原「聲」ㄅㄧㄢˋ態》",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "其他",
+   "startDate": "2027-01-06",
+   "endDate": "2027-01-06",
+   "startDateTime": "2027-01-06T20:00",
+   "endDateTime": "2027-01-06T21:00",
+   "sessions": [
+    {
+     "date": "2027-01-06",
+     "startTime": "20:00",
+     "endTime": "21:00",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "20:00 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2117232676192620545",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "詩與歌",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-07",
+   "endDate": "2027-01-07",
+   "startDateTime": "2027-01-07T19:30",
+   "endDateTime": "2027-01-07T21:00",
+   "sessions": [
+    {
+     "date": "2027-01-07",
+     "startTime": "19:30",
+     "endTime": "21:00",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2098318032117485569",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "行過山河 ‧ 遇見星空",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-07",
+   "endDate": "2027-01-07",
+   "startDateTime": "2027-01-07T19:30",
+   "endDateTime": "2027-01-07T21:30",
+   "sessions": [
+    {
+     "date": "2027-01-07",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2114001967207419904",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027風動室內樂團《無限》ACG交響音樂會",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區學士路98號",
+   "category": "音樂",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-08",
+   "startDateTime": "2027-01-08T19:30",
+   "endDateTime": "2027-01-08T21:10",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "臺中市中山堂"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中市中山堂",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.155298,
+    120.682756
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2068970591988879361",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "職男人生3-達成激笑",
+   "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
+   "category": "其他",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-08",
+   "startDateTime": "2027-01-08T19:30",
+   "endDateTime": "2027-01-08T21:10",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "嘉義縣表演藝術中心演藝廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "嘉義縣表演藝術中心演藝廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.5441881,
+    120.4320497
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2115367404998193153",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "NSO黃俊文與好朋友們《浪漫迴廊》 (雲林場)",
+   "city": "雲林",
+   "county": "雲林縣",
+   "district": "西螺鎮",
+   "address": "雲林縣西螺鎮中山路229巷12號",
+   "category": "音樂",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-08",
+   "startDateTime": "2027-01-08T15:30",
+   "endDateTime": "2027-01-08T17:00",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "startTime": "15:30",
+     "endTime": "17:00",
+     "venue": "聲泊廳"
+    }
+   ],
+   "timeText": "15:30 開始",
+   "venue": "聲泊廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.7986074,
+    120.4567583
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2116094886586388481",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "NTSO榮光與信念—水藍，蔣啟真與國臺交",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-08",
+   "startDateTime": "2027-01-08T19:30",
+   "endDateTime": "2027-01-08T21:30",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2079143354259632129",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "激情義大利 -- 與李斯特同遊",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-08",
+   "startDateTime": "2027-01-08T19:30",
+   "endDateTime": "2027-01-08T21:20",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "startTime": "19:30",
+     "endTime": "21:20",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2112397802711756801",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
@@ -6733,13 +7787,134 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     22.6276246,
     120.2868631
    ],
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JAG0MK",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027風動室內樂團《無限》宮崎駿動畫音樂精選",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區學士路98號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T14:30",
+   "endDateTime": "2027-01-09T16:10",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "14:30",
+     "endTime": "16:10",
+     "venue": "臺中市中山堂"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "臺中市中山堂",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.155298,
+    120.682756
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2068951869855346689",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027風動室內樂團《無限》電影配樂音樂會",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "北區",
+   "address": "臺中市北區學士路98號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T19:30",
+   "endDateTime": "2027-01-09T21:10",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "臺中市中山堂"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中市中山堂",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.155298,
+    120.682756
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2069253113025007617",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "NTSO榮光與信念—水藍，蔣啟真與國臺交",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T19:30",
+   "endDateTime": "2027-01-09T21:30",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "臺中國家歌劇院大劇院"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院大劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2079143354259632129",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [
@@ -6774,7 +7949,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
     24.1234884,
     120.6769368
@@ -6789,46 +7964,735 @@
    "openDaysNote": null
   },
   {
-   "title": "駁二舊事倉庫：集結舊事 鑑往知來",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區8鄰大勇路1號",
-   "category": "燈飾",
-   "startDate": "2026-01-01",
-   "endDate": "2026-12-31",
-   "startDateTime": "2026-01-01T10:00",
-   "endDateTime": "2026-12-31T18:00",
+   "title": "給孩子們的室內樂——木韻悠揚",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "親子",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T13:30",
+   "endDateTime": "2027-01-09T14:25",
    "sessions": [
     {
-     "date": "2026-01-01",
-     "startTime": "10:00",
-     "endTime": "18:00",
-     "venue": "高雄市駁二藝術特區"
+     "date": "2027-01-09",
+     "startTime": "13:30",
+     "endTime": "14:25",
+     "venue": "臺中國家歌劇院小劇場"
     }
    ],
-   "timeText": "10:00 開始",
-   "venue": "高雄市駁二藝術特區",
+   "timeText": "13:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
    "feeText": null,
-   "description": "集結舊事 鑑往知來── 從福爾摩沙、打狗、鹽埕到駁二，自漁鹽、製糖、工業到藝文，將這一塊濱海地帶的人文歷史與核心價值，以各種創意手法濃縮在駁二「舊事倉庫」裡。 以地洞影片為駁二歷史揭開序幕，帶我們回到三百年前的福爾摩沙小漁村，在海底洋流的空間氛圍中，打狗的發展一幕幕以新舊交融的影",
-   "organizer": "高雄市政府文化局",
+   "description": null,
+   "organizer": null,
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": [
-    22.6199666,
-    120.2816536
+    24.1626492,
+    120.6403028
    ],
    "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
+   "sourceUrl": "https://www.opentix.life/program/2118628850600804353",
    "sourceKind": "official",
-   "isPier2": true,
+   "isPier2": false,
    "tags": [
-    "傍晚",
-    "好拍照"
+    "室內"
    ],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
+   "openDaysNote": null
+  },
+  {
+   "title": "給孩子們的室內樂——木韻悠揚",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "親子",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T16:00",
+   "endDateTime": "2027-01-09T16:55",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "16:00",
+     "endTime": "16:55",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "16:00 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2118628850600804353",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027 汪奕聞鋼琴獨奏會 ─ 貝多芬逝世200週年系列",
+   "city": "台南",
+   "county": "臺南市",
+   "district": "中西區",
+   "address": "臺南市中西區永華一街59號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T14:30",
+   "endDateTime": "2027-01-09T16:00",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "14:30",
+     "endTime": "16:00",
+     "venue": "涴莎藝術展演中心-藝術館A"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "涴莎藝術展演中心-藝術館A",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.9902883,
+    120.1890952
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2125863999089233921",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "職男人生3-達成激笑",
+   "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
+   "category": "其他",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T15:00",
+   "endDateTime": "2027-01-09T16:40",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "15:00",
+     "endTime": "16:40",
+     "venue": "嘉義縣表演藝術中心演藝廳"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "嘉義縣表演藝術中心演藝廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.5441881,
+    120.4320497
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2115367404998193153",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "職男人生3-達成激笑",
+   "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
+   "category": "其他",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T19:30",
+   "endDateTime": "2027-01-09T21:10",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "嘉義縣表演藝術中心演藝廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "嘉義縣表演藝術中心演藝廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.5441881,
+    120.4320497
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2115367404998193153",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "當我們一起走過",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市民生路4-17號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T14:00",
+   "endDateTime": "2027-01-09T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "14:00",
+     "endTime": "16:30",
+     "venue": "屏東演藝廳音樂廳"
+    }
+   ],
+   "timeText": "14:00 開始",
+   "venue": "屏東演藝廳音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6633696,
+    120.5061328
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2130591376126324736",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "上西園掌中劇團《古城會》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "恆春鎮",
+   "address": "屏東縣恆春鎮東門路1巷18號1樓",
+   "category": "其他",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T14:30",
+   "endDateTime": "2027-01-09T16:00",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "14:30",
+     "endTime": "16:00",
+     "venue": "恆春文化中心劇場館表演廳"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "恆春文化中心劇場館表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.00657,
+    120.74813
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2127728757512794112",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2026年三秀園雅集-聽風藝術節《冬之旅》",
+   "city": "雲林",
+   "county": "雲林縣",
+   "district": "大埤鄉",
+   "address": "雲林縣大埤鄉怡然村怡然路26號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T15:00",
+   "endDateTime": "2027-01-09T16:00",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "15:00",
+     "endTime": "16:00",
+     "venue": "雲林縣三秀園"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "雲林縣三秀園",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.63577770200044,
+    120.40371253002196
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2077295238766981121",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "星耀百老匯",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T19:30",
+   "endDateTime": "2027-01-09T21:10",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "19:30",
+     "endTime": "21:10",
+     "venue": "衛武營國家藝術文化中心音樂廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心音樂廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2100532931097804801",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "【十載弦音】巫采蓉胡琴獨奏會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鹽埕區",
+   "address": "高雄市鹽埕區河西路99號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T14:30",
+   "endDateTime": "2027-01-09T16:00",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "14:30",
+     "endTime": "16:00",
+     "venue": "高雄市音樂館"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "高雄市音樂館",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6276246,
+    120.2868631
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2114896588664922112",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "跟著琴鍵去旅行－顏竹君&顏齊慧雙鋼琴音樂會",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-09",
+   "startDateTime": "2027-01-09T19:30",
+   "endDateTime": "2027-01-09T21:30",
+   "sessions": [
+    {
+     "date": "2027-01-09",
+     "startTime": "19:30",
+     "endTime": "21:30",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2118170040822145025",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "台灣獨奏家交響樂團－2027新年音樂會",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T14:30",
+   "endDateTime": "2027-01-10T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "14:30",
+     "endTime": "16:30",
+     "venue": "臺中國家歌劇院大劇院"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "臺中國家歌劇院大劇院",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2101892767593082880",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027 穆貝爾鋼琴獨奏會：莫札特 X 史克里亞賓",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "音樂",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T14:30",
+   "endDateTime": "2027-01-10T16:20",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "14:30",
+     "endTime": "16:20",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2122169001320763393",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "職男人生3-達成激笑",
+   "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
+   "category": "其他",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T15:00",
+   "endDateTime": "2027-01-10T16:40",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "15:00",
+     "endTime": "16:40",
+     "venue": "嘉義縣表演藝術中心演藝廳"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "嘉義縣表演藝術中心演藝廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.5441881,
+    120.4320497
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2115367404998193153",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "重生 布袋戲音樂劇",
+   "city": "嘉義",
+   "county": "嘉義縣",
+   "district": "民雄鄉",
+   "address": "嘉義縣民雄鄉建國路二段265號",
+   "category": "其他",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T14:00",
+   "endDateTime": "2027-01-10T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "14:00",
+     "endTime": "16:30",
+     "venue": "嘉義縣表演藝術中心實驗劇場"
+    }
+   ],
+   "timeText": "14:00 開始",
+   "venue": "嘉義縣表演藝術中心實驗劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    23.5441881,
+    120.4320497
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2117448495120871425",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "屏東演藝廳《沙龍音樂會》",
+   "city": "屏東",
+   "county": "屏東縣",
+   "district": "屏東市",
+   "address": "屏東縣屏東市民生路4-17號",
+   "category": "音樂",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T11:00",
+   "endDateTime": "2027-01-10T12:00",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "11:00",
+     "endTime": "12:00",
+     "venue": "屏東演藝廳音樂廳 大廳"
+    }
+   ],
+   "timeText": "11:00 開始",
+   "venue": "屏東演藝廳音樂廳 大廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6636099,
+    120.5062157
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2013173153050226689",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "2027 許凱閔室內音樂會『音樂旅行』",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區三多一路1號",
+   "category": "音樂",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T14:30",
+   "endDateTime": "2027-01-10T16:30",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "14:30",
+     "endTime": "16:30",
+     "venue": "衛武營國家藝術文化中心表演廳"
+    }
+   ],
+   "timeText": "14:30 開始",
+   "venue": "衛武營國家藝術文化中心表演廳",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6230179238508,
+    120.342434118507
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2095784978943721473",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內"
+   ],
+   "openDaysNote": null
+  },
+  {
+   "title": "就是愛炫5－華韻流彩",
+   "city": "高雄",
+   "county": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區光遠路161號",
+   "category": "音樂",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "startDateTime": "2027-01-10T15:00",
+   "endDateTime": "2027-01-10T16:40",
+   "sessions": [
+    {
+     "date": "2027-01-10",
+     "startTime": "15:00",
+     "endTime": "16:40",
+     "venue": "大東文化藝術中心"
+    }
+   ],
+   "timeText": "15:00 開始",
+   "venue": "大東文化藝術中心",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
+   "coord": [
+    22.6247642,
+    120.3634355
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2120799522899263489",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": null
   },
   {
    "category": "市集",
@@ -6857,7 +8721,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2026-12-27T08:33:28+08:00",
+   "lastConfirmedAt": "2026-12-28T08:36:28+08:00",
    "coord": null,
    "openDaysNote": null
   }
