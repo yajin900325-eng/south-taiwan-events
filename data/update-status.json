@@ -1,15 +1,15 @@
 {
- "checkedAt": "2026-12-30T08:35:30+08:00",
+ "checkedAt": "2026-12-31T08:34:26+08:00",
  "sources": [
   {
    "name": "文化部 iCulture 全國藝文活動開放資料",
    "ok": true,
-   "fetched": 227,
+   "fetched": 223,
    "categories": {
     "1": {
      "ok": true,
-     "rows": 330,
-     "kept": 43
+     "rows": 325,
+     "kept": 40
     },
     "5": {
      "ok": true,
@@ -23,18 +23,18 @@
     },
     "6": {
      "ok": true,
-     "rows": 248,
+     "rows": 245,
      "kept": 150
     },
     "4": {
      "ok": true,
-     "rows": 39,
+     "rows": 37,
      "kept": 7
     },
     "2": {
      "ok": true,
-     "rows": 135,
-     "kept": 20
+     "rows": 132,
+     "kept": 19
     },
     "3": {
      "ok": true,
@@ -48,34 +48,34 @@
     },
     "15": {
      "ok": true,
-     "rows": 14,
+     "rows": 13,
      "kept": 4
     }
    },
    "errors": [],
-   "checkedAt": "2026-12-30T08:35:30+08:00"
+   "checkedAt": "2026-12-31T08:34:26+08:00"
   },
   {
    "name": "人工查證種子 data/curated.json",
    "ok": true,
    "fetched": 47,
    "errors": [],
-   "checkedAt": "2026-12-30T08:35:30+08:00"
+   "checkedAt": "2026-12-31T08:34:26+08:00"
   }
  ],
- "windowStart": "2026-12-30",
- "windowEnd": "2027-01-12",
+ "windowStart": "2026-12-31",
+ "windowEnd": "2027-01-13",
  "result": "updated",
- "lastSuccessAt": "2026-12-30T08:35:30+08:00",
- "total": 231,
+ "lastSuccessAt": "2026-12-31T08:34:26+08:00",
+ "total": 229,
  "counts": {
-  "台中": 40,
+  "台中": 39,
   "彰化": 32,
   "南投": 19,
   "雲林": 8,
   "嘉義": 15,
   "台南": 40,
   "高雄": 52,
-  "屏東": 25
+  "屏東": 24
  }
 }
