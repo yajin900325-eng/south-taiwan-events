@@ -1,27 +1,27 @@
 {
- "updatedAt": "2027-01-01T08:37:27+08:00",
- "windowStart": "2027-01-01",
- "windowEnd": "2027-01-14",
+ "updatedAt": "2027-01-02T08:34:38+08:00",
+ "windowStart": "2027-01-02",
+ "windowEnd": "2027-01-15",
  "counts": {
-  "台中": 27,
-  "彰化": 2,
-  "南投": 2,
-  "雲林": 6,
-  "嘉義": 14,
-  "台南": 16,
-  "高雄": 31,
-  "屏東": 17
+  "台中": 26,
+  "彰化": 0,
+  "南投": 0,
+  "雲林": 3,
+  "嘉義": 12,
+  "台南": 15,
+  "高雄": 27,
+  "屏東": 10
  },
  "sources": [
   {
    "name": "文化部 iCulture 全國藝文活動開放資料",
    "ok": true,
-   "fetched": 72
+   "fetched": 68
   },
   {
    "name": "人工查證種子 data/curated.json",
    "ok": true,
-   "fetched": 45
+   "fetched": 27
   }
  ],
  "events": [
@@ -52,7 +52,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/fantastic/",
@@ -90,7 +90,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://web3.nmns.edu.tw/Exhibits/114/2025earths-treasures/",
@@ -128,7 +128,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -159,7 +159,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -191,7 +191,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -223,7 +223,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -255,7 +255,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -287,7 +287,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -318,7 +318,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -349,7 +349,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -381,7 +381,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -410,7 +410,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -441,7 +441,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -472,7 +472,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -503,7 +503,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6414306,
     120.3225512
@@ -545,7 +545,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -576,7 +576,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -607,43 +607,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "嘉義",
-   "description": "11國16團隊與5位國際音樂大師帶來百場演出。",
-   "endDate": "2027-01-01",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "cna.com.tw",
-   "sourceUrl": "https://www.cna.com.tw/postwrite/chi/453402",
-   "startDate": "2026-12-18",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "室內與戶外音樂會場次時間不一",
-   "title": "2026嘉義市國際管樂節",
-   "venue": "嘉義市音樂廳、中正公園及文化公園",
-   "lineup": [
-    "11國16個管樂團隊",
-    "5位國際音樂大師"
-   ],
-   "schedule": [
-    "12/18–1/1 室內音樂會、戶外演出與城市巡演，百場演出"
-   ],
-   "county": null,
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -675,7 +639,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -704,7 +668,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
@@ -736,7 +700,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -767,7 +731,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.964720477089752,
     120.35983632656705
@@ -809,7 +773,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.964720477089752,
     120.35983632656705
@@ -851,7 +815,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -882,178 +846,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "南投",
-   "description": "全台最高海拔跨年，海拔1,750公尺高山星空煙火。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "official",
-   "sourceName": "南投旅遊網",
-   "sourceUrl": "https://travel.nantou.gov.tw/news-press/%e2%9c%a8%f0%9f%8e%86-2027-%e6%b8%85%e5%a2%83%e9%8a%80%e6%b2%b3%e8%b7%a8%e5%b9%b4%e7%a5%ad%ef%bd%9c%e4%b8%80%e8%b5%b7%e5%9c%a8%e6%98%9f%e7%a9%ba%e4%b8%8e%e8%bf%8e%e6%8e%a52027%ef%bc%81-%f0%9f%8e%86/",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "timeText": "18:00起（結束時間未公布）",
-   "title": "清境銀河跨年祭",
-   "venue": "清境農場遊客休閒中心（清境統一商場）",
-   "lineup": [
-    "草屯囝仔（壓軸）",
-    "王艷薇",
-    "李杰明",
-    "莊蕎嫣",
-    "隨性樂團Random",
-    "等阮返來",
-    "IRIS賴儀雯",
-    "巴蕯庭Tavalai",
-    "秉篆秉辰",
-    "伊斯昂原住民文化藝術團"
-   ],
-   "schedule": [
-    "18:00起演出，跨年倒數至2027年（逐組節目表未公布）"
-   ],
-   "county": "南投縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "燈飾",
-   "city": "南投",
-   "description": "雙碼頭同步施放約3分鐘湖景煙火。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://strolltimes.com/events/festival/new-years-eve-2027/",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "timeText": "00:00煙火",
-   "title": "日月潭跨年煙火",
-   "venue": "日月潭水社／伊達邵碼頭",
-   "county": "南投縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "台中",
-   "description": "20組卡司跨年演出，180秒、1,888發高空煙火。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "official",
-   "sourceName": "臺中觀光旅遊網",
-   "sourceUrl": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10512",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "timeText": "18:00–翌日01:00（19:00起轉播）",
-   "title": "台中最強跨年夜",
-   "venue": "水湳中央公園",
-   "lineup": [
-    "周湯豪",
-    "孫淑媚",
-    "TRASH",
-    "理想混蛋",
-    "美秀集團",
-    "GENBLUE幻藍小熊",
-    "icyball冰球樂團",
-    "ARKis",
-    "公館青少年",
-    "陳忻玥",
-    "等20組"
-   ],
-   "schedule": [
-    "主持：阿KEN、蔡尚樺",
-    "理想混蛋開場、周湯豪倒數前壓軸、美秀集團倒數後第一唱",
-    "00:00 高空煙火180秒（逐組登台時間官方未公布）"
-   ],
-   "county": "臺中市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "台中",
-   "description": "麗寶渡假區跨年演唱會，300秒摩天輪煙火。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://www.nownews.com/news/6903842",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "timeText": "21:00–翌日01:00",
-   "title": "2027包你發麗寶跨年演唱會",
-   "venue": "麗寶渡假區第二停車場",
-   "lineup": [
-    "孫淑媚",
-    "理想混蛋",
-    "icyball冰球樂團",
-    "怕胖團",
-    "Karencici",
-    "公館青少年",
-    "PALLAS",
-    "F.F.O",
-    "Breaking Bad Crew"
-   ],
-   "schedule": [
-    "主持：小龜",
-    "Breaking Bad Crew開場、孫淑媚倒數前、怕胖團與公館青少年倒數後壓軸",
-    "00:00 300秒摩天輪煙火（逐組時間未公布）"
-   ],
-   "county": "臺中市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -1084,617 +877,9 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "台南",
-   "description": "14組海內外陣容演出，玖壹壹壓軸跨年。",
-   "endDate": "2027-01-01",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "smiletaiwan.cw.com.tw",
-   "sourceUrl": "https://smiletaiwan.cw.com.tw/article/9692",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "18:00至翌日00:30",
-   "title": "台南好Young跨年晚會",
-   "venue": "永華市政中心西側廣場",
-   "lineup": [
-    "Solar頌樂",
-    "玖壹壹（壓軸）",
-    "SHIN WON HO申原昊",
-    "艾怡良",
-    "邱鋒澤",
-    "陳華",
-    "小宇宋念宇",
-    "康康",
-    "Dwagie",
-    "AcQUA源少年",
-    "ARKis",
-    "Saturnday",
-    "曾瑋中",
-    "Dena"
-   ],
-   "schedule": [
-    "18:00–00:30 跨年晚會，玖壹壹壓軸跨年",
-    "主持：吳建恆、徐凱希"
-   ],
-   "county": "臺南市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "嘉義",
-   "description": "9m88、白安等演出，並有90攤特色市集。",
-   "endDate": "2027-01-01",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "ftvnews.com.tw",
-   "sourceUrl": "https://www.ftvnews.com.tw/news/detail/2026C17W0546",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "18:00至翌日00:30",
-   "title": "2027嘉義市跨年晚會",
-   "venue": "嘉義市立體育場",
-   "lineup": [
-    "9m88",
-    "U:NUS",
-    "羅時豐",
-    "梁文音",
-    "白安",
-    "張文綺",
-    "Sabrina胡恂舞",
-    "香蕉哥哥",
-    "禾羽",
-    "Saturnday",
-    "RAY黃霆睿",
-    "Angie安吉",
-    "ACE",
-    "BK&Vigoz",
-    "金志遙",
-    "SVETA心動女孩",
-    "Milly楊婷婭"
-   ],
-   "schedule": [
-    "主持：陳明珠、劉傑中",
-    "18:00–00:30 跨年晚會，9m88壓軸（出場順序以官方公告為準）"
-   ],
-   "county": null,
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "燈飾",
-   "city": "屏東",
-   "description": "大鵬灣跨年540秒煙火，海灣夜空倒數。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "第三方整理",
-   "sourceUrl": "https://yummylist.tw/south-taiwan-new-year-eve-2027/",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "timeText": "00:00煙火",
-   "title": "大鵬灣跨年煙火",
-   "venue": "大鵬灣",
-   "county": "屏東縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "屏東",
-   "description": "屏東跨年主場，16組卡司、市集18:00起。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://www.nownews.com/news/6897516",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "19:00–翌日00:30",
-   "title": "歌舞昇屏 High歌之夜（屏東跨年晚會）",
-   "venue": "屏東縣立體育館前方草皮（仁愛路）",
-   "lineup": [
-    "李聖傑",
-    "龍大Set（高爾宣OSN、PIZZALI、黃祝賢儒、林可綸）",
-    "FEniX",
-    "閻奕格",
-    "曹雅雯",
-    "羅文裕",
-    "舞炯恩",
-    "戴曉君",
-    "洪暐哲",
-    "林亭翰",
-    "小樂吳思賢",
-    "Juice Boy",
-    "莊馨蒂"
-   ],
-   "schedule": [
-    "主持：陳漢典、DJ凱莉",
-    "18:00起市集、19:00–00:30晚會（逐組順序未公布）"
-   ],
-   "county": "屏東縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "屏東",
-   "description": "大鵬灣賽車場跨年演出。",
-   "endDate": "2027-01-01",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://www.rti.org.tw/news?uid=3&pid=1059491",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "17:30–翌日00:30",
-   "title": "東潮光年・潮向2027（大鵬灣跨年）",
-   "venue": "大鵬灣國際賽車場",
-   "lineup": [
-    "羅時豐",
-    "賴銘偉",
-    "黃美珍",
-    "熊仔",
-    "法克遊",
-    "羊米人",
-    "後山霓虹",
-    "山咩二重奏",
-    "即將成真火舞團",
-    "楊靜",
-    "江志豐",
-    "在地社團"
-   ],
-   "schedule": [
-    "17:30–00:30（逐組順序未公布）"
-   ],
-   "county": "屏東縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "彰化",
-   "description": "秀蘭瑪雅、小男孩樂團等演出，在地展演與家電摸彩。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://applealmond.com/posts/336620",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "19:30起",
-   "title": "2027彰化市跨年晚會",
-   "venue": "彰化市旭光西路",
-   "lineup": [
-    "秀蘭瑪雅",
-    "小男孩樂團",
-    "黃挺瑋",
-    "陳佩賢",
-    "陳宇祥",
-    "康庭瑋",
-    "ZORN"
-   ],
-   "schedule": [
-    "19:30–21:50 在地團體演出",
-    "21:50–22:15 市長及貴賓致詞",
-    "22:15–00:30 藝人接力＋倒數（小男孩樂團、瑋瑋黃挺瑋陪倒數）",
-    "00:30–01:00 摸彩（主持人與逐組時間未公布）"
-   ],
-   "county": "彰化縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "彰化",
-   "description": "羅時豐、Kimberley陳芳語、吳汶芳等演出，結合市集、抽獎與購物節。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://www.ctee.com.tw/news/20261223701791-431401",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "19:00–翌日01:00",
-   "title": "2027田中鎮跨年晚會",
-   "venue": "高鐵彰化站廣場",
-   "lineup": [
-    "羅時豐",
-    "Kimberley陳芳語",
-    "吳汶芳",
-    "申力安",
-    "吳勇濱",
-    "林琇琪",
-    "鄺澤東",
-    "吳秉辰",
-    "Hot Shock樂團",
-    "U＆I你我樂團",
-    "你阿伯樂團"
-   ],
-   "schedule": [
-    "主持：陳大天、小倩",
-    "摸彩20:00封箱；購物節1/1–1/3每日10:00–20:00",
-    "逐組登台時間未公布"
-   ],
-   "county": "彰化縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "雲林",
-   "description": "蕭秉治、陳勢安、理想混蛋等演出，210秒跨年煙火。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://news.ltn.com.tw/news/life/breakingnews/5685424",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "19:00–00:40",
-   "title": "2027雲林跨年晚會 Holy High音浪全開",
-   "venue": "斗六膨鼠森林公園",
-   "lineup": [
-    "蕭秉治",
-    "陳勢安",
-    "理想混蛋",
-    "小男孩樂團",
-    "李千娜",
-    "卓文萱",
-    "李子森",
-    "阿跨面",
-    "BK"
-   ],
-   "schedule": [
-    "主持：無尊、法比",
-    "蕭秉治開場、陳勢安倒數前壓軸、理想混蛋跨年後壓軸",
-    "00:00 210秒煙火；縣府YouTube直播（逐組時間未公布）"
-   ],
-   "county": "雲林縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "雲林",
-   "description": "888秒煙火、600架無人機與摩天輪跨年。",
-   "endDate": "2027-01-01",
-   "feeText": "需購票入園（全日優惠票499元）",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://applealmond.com/posts/336278",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚",
-    "好拍照"
-   ],
-   "timeText": "19:20起",
-   "title": "劍湖山世界跨年夜狂歡",
-   "venue": "劍湖山世界",
-   "lineup": [
-    "翁立友",
-    "李子森",
-    "杜忻恬",
-    "林姍",
-    "陳淑萍",
-    "Ray黃霆睿",
-    "琳誼Ring",
-    "蕭玉芬",
-    "朱宇青",
-    "安勍",
-    "Dance Force舞朝",
-    "築夢者"
-   ],
-   "schedule": [
-    "主持：王妃、阿健",
-    "19:20 Dance Force舞朝、19:40 安勍、20:00 林姍、20:30 陳淑萍、20:50 築夢者",
-    "21:00 蕭玉芬、21:30 朱宇青、22:20 琳誼Ring、22:40 Ray黃霆睿、23:00 翁立友",
-    "23:54起888秒大秀（600架柯南無人機＋摩天輪／千米煙火）、00:10 李子森"
-   ],
-   "county": "雲林縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "雲林",
-   "description": "西螺大橋下草坪跨年演出。",
-   "endDate": "2027-01-01",
-   "feeText": "免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://news.ltn.com.tw/news/life/breakingnews/5685424",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "19:00起",
-   "title": "西螺羊漾紅跨年晚會",
-   "venue": "西螺大橋下草坪",
-   "lineup": [
-    "MOMO家族",
-    "琳娜",
-    "吳美琳",
-    "荒山亮",
-    "KIRIS",
-    "林珊",
-    "王茉聿",
-    "陳孟賢",
-    "郭書瑤"
-   ],
-   "schedule": [
-    "19:00起（逐組順序未公布）"
-   ],
-   "county": "雲林縣",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "音樂",
-   "city": "高雄",
-   "description": "FLOW、TRASH、宇宙人等11組藝人接力演出。",
-   "endDate": "2027-01-01",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "applealmond.com",
-   "sourceUrl": "https://applealmond.com/posts/336233",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "19:00開始",
-   "title": "2027雄嗨趴－高雄跨年晚會",
-   "venue": "高雄夢時代前時代大道",
-   "lineup": [
-    "FLOW（日本）",
-    "TRASH",
-    "宇宙人",
-    "彭佳慧",
-    "孫淑媚",
-    "許富凱",
-    "Bii畢書盡",
-    "Janice閻奕格",
-    "Ozone",
-    "HUR+",
-    "台鋼雄鷹Wing Stars"
-   ],
-   "schedule": [
-    "19:00起演出，00:00倒數後亞灣跨年花火",
-    "主持：木木林葦妮、黃偉晉",
-    "FLOW與TRASH跨國限定合作"
-   ],
-   "county": "高雄市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "市集",
-   "city": "高雄",
-   "description": "80家青創攤車與130攤傳統市集陪民眾跨年。",
-   "endDate": "2027-01-01",
-   "feeText": null,
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "taiwannews.com.tw",
-   "sourceUrl": "https://www.taiwannews.com.tw/zh/news/6481358",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "16:00至翌日01:00",
-   "title": "今晚不關燈・高雄跨年青創市集",
-   "venue": "時代大道周邊",
-   "county": "高雄市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "category": "其他",
-   "city": "高雄",
-   "description": "7分鐘無人機展演與999秒跨年煙火（無跨年演唱會卡司）。",
-   "endDate": "2027-01-01",
-   "feeText": "指定觀賞區免費",
-   "isPier2": false,
-   "sourceKind": "info",
-   "sourceName": "媒體整理",
-   "sourceUrl": "https://news.ltn.com.tw/news/life/breakingnews/5685080",
-   "startDate": "2026-12-31",
-   "tags": [
-    "傍晚"
-   ],
-   "timeText": "23:52至翌日00:17",
-   "title": "紫耀義大・樂享飛揚",
-   "venue": "義大世界",
-   "schedule": [
-    "18:00 義守大學校園6大免費觀賞區開放",
-    "23:52–23:59 無人機展演7分鐘",
-    "00:00 施放999秒煙火"
-   ],
-   "county": "高雄市",
-   "district": null,
-   "address": null,
-   "startDateTime": null,
-   "endDateTime": null,
-   "sessions": null,
-   "organizer": null,
-   "lineup": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
-   "city": "台中",
-   "county": "臺中市",
-   "district": null,
-   "address": "臺中市40453 臺中市北區館前路一號",
-   "category": "展覽",
-   "startDate": "2027-01-01",
-   "endDate": "2028-12-31",
-   "startDateTime": "2027-01-01T09:00",
-   "endDateTime": "2028-12-31T17:00",
-   "sessions": [
-    {
-     "date": "2027-01-01",
-     "startTime": "09:00",
-     "endTime": "17:00",
-     "venue": "人類文化廳二樓"
-    }
-   ],
-   "timeText": "09:00 開始",
-   "venue": "人類文化廳二樓",
-   "feeText": "全票100元，半票70元。",
-   "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!",
-   "organizer": "國立自然科學博物館",
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": [
-    24.157234,
-    120.66606
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://event.moc.gov.tw/",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "category": "展覽",
@@ -1723,7 +908,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -1754,7 +939,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.992064,
     120.203953
@@ -1795,7 +980,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://www.chimeimuseum.org/special-exhibition/68a68f0a422a6/68a68fa1d1a3b",
@@ -1831,7 +1016,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -1862,175 +1047,13 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [],
-   "openDaysNote": null
-  },
-  {
-   "title": "2027寶寶互動劇場：《聲音長出來了》",
-   "city": "屏東",
-   "county": "屏東縣",
-   "district": "屏東市",
-   "address": "屏東縣屏東市民生路4-17號",
-   "category": "親子",
-   "startDate": "2027-01-01",
-   "endDate": "2027-01-01",
-   "startDateTime": "2027-01-01T14:00",
-   "endDateTime": "2027-01-01T14:40",
-   "sessions": [
-    {
-     "date": "2027-01-01",
-     "startTime": "14:00",
-     "endTime": "14:40",
-     "venue": "屏東演藝廳音樂廳"
-    }
-   ],
-   "timeText": "14:00 開始",
-   "venue": "屏東演藝廳音樂廳",
-   "feeText": null,
-   "description": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": [
-    22.6633696,
-    120.5061328
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.opentix.life/program/2117856354799542273",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ],
-   "openDaysNote": null
-  },
-  {
-   "title": "2027寶寶互動劇場：《聲音長出來了》",
-   "city": "屏東",
-   "county": "屏東縣",
-   "district": "屏東市",
-   "address": "屏東縣屏東市民生路4-17號",
-   "category": "親子",
-   "startDate": "2027-01-01",
-   "endDate": "2027-01-01",
-   "startDateTime": "2027-01-01T16:00",
-   "endDateTime": "2027-01-01T16:40",
-   "sessions": [
-    {
-     "date": "2027-01-01",
-     "startTime": "16:00",
-     "endTime": "16:40",
-     "venue": "屏東演藝廳音樂廳"
-    }
-   ],
-   "timeText": "16:00 開始",
-   "venue": "屏東演藝廳音樂廳",
-   "feeText": null,
-   "description": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": [
-    22.6633696,
-    120.5061328
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.opentix.life/program/2117856354799542273",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ],
-   "openDaysNote": null
-  },
-  {
-   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
-   "city": "屏東",
-   "county": "屏東縣",
-   "district": "屏東市",
-   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
-   "category": "其他",
-   "startDate": "2027-01-01",
-   "endDate": "2027-01-01",
-   "startDateTime": "2027-01-01T15:00",
-   "endDateTime": "2027-01-01T15:50",
-   "sessions": [
-    {
-     "date": "2027-01-01",
-     "startTime": "15:00",
-     "endTime": "15:50",
-     "venue": "屏東縣民公園大草原區"
-    }
-   ],
-   "timeText": "15:00 開始",
-   "venue": "屏東縣民公園大草原區",
-   "feeText": null,
-   "description": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": [
-    22.65773276620858,
-    120.49561502373288
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [],
-   "openDaysNote": null
-  },
-  {
-   "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
-   "city": "屏東",
-   "county": "屏東縣",
-   "district": "屏東市",
-   "address": "屏東縣屏東市工業六路 (近屏東工業區，對應園區3號出入口與共融遊戲場區域)",
-   "category": "其他",
-   "startDate": "2027-01-01",
-   "endDate": "2027-01-01",
-   "startDateTime": "2027-01-01T17:30",
-   "endDateTime": "2027-01-01T18:20",
-   "sessions": [
-    {
-     "date": "2027-01-01",
-     "startTime": "17:30",
-     "endTime": "18:20",
-     "venue": "屏東縣民公園大草原區"
-    }
-   ],
-   "timeText": "17:30 開始",
-   "venue": "屏東縣民公園大草原區",
-   "feeText": null,
-   "description": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": [
-    22.65773276620858,
-    120.49561502373288
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.opentix.life/program/2112852375396478976",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "傍晚"
-   ],
    "openDaysNote": null
   },
   {
@@ -2063,7 +1086,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -2094,49 +1117,8 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
-   "openDaysNote": null
-  },
-  {
-   "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
-   "city": "高雄",
-   "county": "高雄市",
-   "district": "鳳山區",
-   "address": "高雄市鳳山區三多一路1號",
-   "category": "音樂",
-   "startDate": "2027-01-01",
-   "endDate": "2027-01-01",
-   "startDateTime": "2027-01-01T14:30",
-   "endDateTime": "2027-01-01T16:30",
-   "sessions": [
-    {
-     "date": "2027-01-01",
-     "startTime": "14:30",
-     "endTime": "16:30",
-     "venue": "衛武營國家藝術文化中心音樂廳"
-    }
-   ],
-   "timeText": "14:30 開始",
-   "venue": "衛武營國家藝術文化中心音樂廳",
-   "feeText": null,
-   "description": null,
-   "organizer": null,
-   "lineup": null,
-   "schedule": null,
-   "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
-   "coord": [
-    22.6230179238508,
-    120.342434118507
-   ],
-   "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.opentix.life/program/2085334193336229889",
-   "sourceKind": "official",
-   "isPier2": false,
-   "tags": [
-    "室內"
-   ],
    "openDaysNote": null
   },
   {
@@ -2166,7 +1148,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "sourceName": "文化部全國藝文活動資訊系統",
    "sourceUrl": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
@@ -2202,7 +1184,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2241,7 +1223,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2282,7 +1264,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2324,7 +1306,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2339,39 +1321,39 @@
    "openDaysNote": null
   },
   {
-   "title": "魔幻琺瑯/七宝烧體驗課程",
-   "city": "台南",
-   "county": "臺南市",
+   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
+   "city": "台中",
+   "county": "臺中市",
    "district": null,
-   "address": "臺南市西門路一段６８９巷５９號",
-   "category": "親子",
+   "address": "臺中市40453 臺中市北區館前路一號",
+   "category": "展覽",
    "startDate": "2027-01-02",
-   "endDate": "2029-12-30",
-   "startDateTime": null,
-   "endDateTime": null,
+   "endDate": "2028-12-31",
+   "startDateTime": "2027-01-02T09:00",
+   "endDateTime": "2028-12-31T17:00",
    "sessions": [
     {
      "date": "2027-01-02",
-     "startTime": null,
-     "endTime": null,
-     "venue": "藍晒圖文創園區"
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "venue": "人類文化廳二樓"
     }
    ],
-   "timeText": null,
-   "venue": "藍晒圖文創園區",
-   "feeText": "1000↑",
-   "description": "琺瑯工藝/Enamel Process 琺瑯器即金屬胎琺瑯器，是一種集金屬製作與琺瑯釉料加工處理為一體的複合性工藝製品。它既具備金屬貴重、堅固的特點，又具備琺瑯釉料晶瑩、光滑及適用於裝飾的特點。 依據金屬胎琺瑯器在金屬加工工藝和琺瑯釉料具體處理方法上的不同，一般可將金屬胎琺瑯器分",
-   "organizer": "築好玩藝",
+   "timeText": "09:00 開始",
+   "venue": "人類文化廳二樓",
+   "feeText": "全票100元，半票70元。",
+   "description": "想要了解東海岸舊石器時代八仙洞，新石器時代的卑南、麒麟文化及中部大坌坑、牛罵頭、大馬璘、營埔及番仔園文化嗎?科博館更新常設展區，推出《古代人說故事》，展覽內容生動活潑，並以動畫影像剪輯及多媒體互動方式呈現，除了認識歷史課本寫的考古學是什麼外，更能讓您親身體驗臺灣古代人的生活方式!",
+   "organizer": "國立自然科學博物館",
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
-    22.986726,
-    120.196627
+    24.157234,
+    120.66606
    ],
    "sourceName": "文化部全國藝文活動資訊系統",
-   "sourceUrl": "https://www.facebook.com/pg/juhauwanyi/events/",
+   "sourceUrl": "https://event.moc.gov.tw/",
    "sourceKind": "official",
    "isPier2": false,
    "tags": [],
@@ -2404,7 +1386,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.65773276620858,
     120.49561502373288
@@ -2443,7 +1425,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.65773276620858,
     120.49561502373288
@@ -2484,7 +1466,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.65773276620858,
     120.49561502373288
@@ -2525,7 +1507,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6633696,
     120.5061328
@@ -2567,7 +1549,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6276246,
     120.2868631
@@ -2608,7 +1590,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -2650,7 +1632,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6247642,
     120.3634355
@@ -2691,7 +1673,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2730,7 +1712,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.155298,
     120.682756
@@ -2769,7 +1751,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2810,7 +1792,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2851,7 +1833,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2892,7 +1874,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2934,7 +1916,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -2945,6 +1927,45 @@
    "isPier2": false,
    "tags": [],
    "openDaysNote": null
+  },
+  {
+   "title": "魔幻琺瑯/七宝烧體驗課程",
+   "city": "台南",
+   "county": "臺南市",
+   "district": null,
+   "address": "臺南市西門路一段６８９巷５９號",
+   "category": "親子",
+   "startDate": "2027-01-03",
+   "endDate": "2029-12-30",
+   "startDateTime": null,
+   "endDateTime": null,
+   "sessions": [
+    {
+     "date": "2027-01-03",
+     "startTime": null,
+     "endTime": null,
+     "venue": "藍晒圖文創園區"
+    }
+   ],
+   "timeText": null,
+   "venue": "藍晒圖文創園區",
+   "feeText": "1000↑",
+   "description": "琺瑯工藝/Enamel Process 琺瑯器即金屬胎琺瑯器，是一種集金屬製作與琺瑯釉料加工處理為一體的複合性工藝製品。它既具備金屬貴重、堅固的特點，又具備琺瑯釉料晶瑩、光滑及適用於裝飾的特點。 依據金屬胎琺瑯器在金屬加工工藝和琺瑯釉料具體處理方法上的不同，一般可將金屬胎琺瑯器分",
+   "organizer": "築好玩藝",
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
+   "coord": [
+    22.986726,
+    120.196627
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.facebook.com/pg/juhauwanyi/events/",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [],
+   "openDaysNote": "長期展覽，實際開放日與休館日依場館公告"
   },
   {
    "title": "2026屏東野馬戲 - FOCASA馬戲團《魔幻森林》",
@@ -2973,7 +1994,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.65773276620858,
     120.49561502373288
@@ -3012,7 +2033,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.65773276620858,
     120.49561502373288
@@ -3053,7 +2074,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -3094,7 +2115,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.624172,
     120.3422105
@@ -3136,7 +2157,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -3178,7 +2199,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -3220,7 +2241,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -3262,7 +2283,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -3304,7 +2325,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.155298,
     120.682756
@@ -3345,7 +2366,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.5441881,
     120.4320497
@@ -3387,7 +2408,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.7986074,
     120.4567583
@@ -3426,7 +2447,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -3468,7 +2489,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -3510,7 +2531,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6276246,
     120.2868631
@@ -3551,7 +2572,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.155298,
     120.682756
@@ -3590,7 +2611,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.155298,
     120.682756
@@ -3631,7 +2652,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -3672,7 +2693,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1234884,
     120.6769368
@@ -3713,7 +2734,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -3754,7 +2775,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -3795,7 +2816,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.9902883,
     120.1890952
@@ -3834,7 +2855,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.5441881,
     120.4320497
@@ -3875,7 +2896,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.5441881,
     120.4320497
@@ -3917,7 +2938,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6633696,
     120.5061328
@@ -3958,7 +2979,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.00657,
     120.74813
@@ -3999,7 +3020,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.63577770200044,
     120.40371253002196
@@ -4043,7 +3064,7 @@
    "sessions": null,
    "organizer": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   },
@@ -4074,7 +3095,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -4116,7 +3137,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6276246,
     120.2868631
@@ -4155,7 +3176,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -4197,7 +3218,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -4236,7 +3257,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     24.1626492,
     120.6403028
@@ -4277,7 +3298,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.5441881,
     120.4320497
@@ -4318,7 +3339,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     23.5441881,
     120.4320497
@@ -4359,7 +3380,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6636099,
     120.5062157
@@ -4400,7 +3421,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6230179238508,
     120.342434118507
@@ -4441,7 +3462,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": [
     22.6247642,
     120.3634355
@@ -4451,6 +3472,48 @@
    "sourceKind": "official",
    "isPier2": false,
    "tags": [],
+   "openDaysNote": null
+  },
+  {
+   "title": "秦瑀謙個人畢業製作《四時序》",
+   "city": "台中",
+   "county": "臺中市",
+   "district": "西屯區",
+   "address": "臺中市西屯區惠來路二段101號",
+   "category": "其他",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-15",
+   "startDateTime": "2027-01-15T19:30",
+   "endDateTime": "2027-01-15T20:45",
+   "sessions": [
+    {
+     "date": "2027-01-15",
+     "startTime": "19:30",
+     "endTime": "20:45",
+     "venue": "臺中國家歌劇院小劇場"
+    }
+   ],
+   "timeText": "19:30 開始",
+   "venue": "臺中國家歌劇院小劇場",
+   "feeText": null,
+   "description": null,
+   "organizer": null,
+   "lineup": null,
+   "schedule": null,
+   "status": "正常",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
+   "coord": [
+    24.1626492,
+    120.6403028
+   ],
+   "sourceName": "文化部全國藝文活動資訊系統",
+   "sourceUrl": "https://www.opentix.life/program/2132298755651858432",
+   "sourceKind": "official",
+   "isPier2": false,
+   "tags": [
+    "室內",
+    "傍晚"
+   ],
    "openDaysNote": null
   },
   {
@@ -4480,7 +3543,7 @@
    "lineup": null,
    "schedule": null,
    "status": "正常",
-   "lastConfirmedAt": "2027-01-01T08:37:27+08:00",
+   "lastConfirmedAt": "2027-01-02T08:34:38+08:00",
    "coord": null,
    "openDaysNote": null
   }
